@@ -2,7 +2,7 @@
 
 _Wiki as of 15 December 2026. Stable line: **Iron Admiral 1.2.77.10**. Beta line: **1.2.78-beta.1002**._
 
-_Reference: Iron Admiral 1.2.78-beta.1001 (DIP_GG_Fixes 1.11.2267) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1002 (DIP_GG_Fixes 1.11.2269) / stable 1.2.77.9, 15 November 2026._
 
 Iron Admiral is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game 1.3.5, TweaksAndFixes 3.21.1 and MelonLoader 0.6.6. It adds a battle and campaign AI that fights back, a deeper economy, fog of war, occupation and independence mechanics, series production, division, torpedo and gun orders in battle, and a historical overhaul of ballistics, penetration, damage, gun performance and ship weights.
 
@@ -11,6 +11,7 @@ I develop the mod alone; this wiki is where I keep the player-facing documentati
 ## Pages
 
 - **[Installation](Installation)** — one-click installer, setup script, Mods-only zip, updating, uninstalling, troubleshooting.
+  - Video guide: [How to install Iron Admiral (with only a vanilla 1.7 to start with)](https://www.youtube.com/watch?v=BFPT2m2GOTk)
 - **[In-game help](In-game-help)** — the chapter "Iron Admiral — new mechanics" of the game's built-in Help, regenerated from the newest beta at every release.
 - **[Campaign guide](Campaign-guide)** and **[Feature overview](Feature-overview)** — mirrors of the repository documents.
 - **Comparisons** (kept current with every beta; each table names the build it describes): [Differences from DIP](Differences-from-DIP), [Differences from vanilla](Differences-from-vanilla), [Differences from SMS](Differences-from-SMS).

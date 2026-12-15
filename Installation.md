@@ -1,10 +1,12 @@
 # Installation
 
-_Reference: Iron Admiral 1.2.78-beta.1001 (DIP_GG_Fixes 1.11.2267) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1002 (DIP_GG_Fixes 1.11.2269) / stable 1.2.77.9, 15 November 2026._
 
 Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam, Windows): MelonLoader 0.6.6, TweaksAndFixes 3.21.1, the DIP The Great Game 1.3.5 data with all changes, the DIP_GG_Fixes add-on and its source code. Close the game before installing. Internet access is needed during installation and on the first launch.
 
 Downloads: [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66) (stable) · [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (stable marked *latest*, betas marked *pre-release*).
+
+**Video guide:** [How to install Iron Admiral (with only a vanilla 1.7 to start with)](https://www.youtube.com/watch?v=BFPT2m2GOTk) - a step-by-step installation starting from a clean game, by the YouTube channel *Ultimate Admiral Dreadnoughts Carriers 1.7*. The written steps below follow the same order.
 
 ## A. One-click install (recommended)
 
