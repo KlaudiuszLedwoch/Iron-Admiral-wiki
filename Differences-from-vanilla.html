@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Differences from vanilla &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Differences-from-vanilla">this page on GitHub</a> &middot; <a href="Differences-from-vanilla.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
+stable 1.2.77.10 / beta 1.2.78-beta.1017</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -349,6 +349,21 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </ul>
 </li>
 <li>
+<a href="Running-Iron-Admiral-on-macOS.html">Running Iron Admiral on macOS with Apple Silicon</a>
+<ul>
+<li><a href="Running-Iron-Admiral-on-macOS.html#mac-setup-010--experimental-preview">Mac Setup 0.1.0 • experimental preview</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#manual-installation">Manual installation</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#tested-versions">Tested versions</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#1-set-up-windows-steam">1. Set up Windows Steam</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#2-update-the-wrappers-graphics-libraries">2. Update the wrapper's graphics libraries</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#3-install-the-windows-dependencies">3. Install the Windows dependencies</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#4-load-melonloader">4. Load MelonLoader</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#5-install-or-update-iron-admiral">5. Install or update Iron Admiral</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#6-launch-and-verify">6. Launch and verify</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#troubleshooting-and-rollback">Troubleshooting and rollback</a></li>
+</ul>
+</li>
+<li>
 <a href="Videos.html">Videos</a>
 <ul>
 <li><a href="Videos.html#installation-guide">Installation guide</a></li>
@@ -412,7 +427,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </tr>
 </tbody>
 </table>
-<p><em>Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">Battle: ballistics, accuracy, damage</h2><a id="battle-ballistics-accuracy-damage" class="anchor" aria-label="Permalink: Battle: ballistics, accuracy, damage" href="#battle-ballistics-accuracy-damage"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <table>
 <thead>
@@ -497,7 +512,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </tr>
 </tbody>
 </table>
-<p><em>Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">Battle: AI and orders</h2><a id="battle-ai-and-orders" class="anchor" aria-label="Permalink: Battle: AI and orders" href="#battle-ai-and-orders"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <table>
 <thead>
@@ -554,7 +569,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </tr>
 </tbody>
 </table>
-<p><em>Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">Campaign</h2><a id="campaign" class="anchor" aria-label="Permalink: Campaign" href="#campaign"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <table>
 <thead>
@@ -709,7 +724,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </tr>
 </tbody>
 </table>
-<p><em>Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">Sources</h2><a id="sources" class="anchor" aria-label="Permalink: Sources" href="#sources"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>The vanilla side comes from the base game's own data files compared file by file with DIP 1.3.5; the Iron Admiral side from the <a href="Changelog-EN.html">changelog</a> and the <a href="In-game-help.html">in-game help</a>, which lists the vanilla value next to the DIP and Iron Admiral values wherever I know it.</p>
 </main></div></body></html>

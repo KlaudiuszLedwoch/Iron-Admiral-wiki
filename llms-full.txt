@@ -10,9 +10,9 @@ Source: https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki (mirror https://kl
 
 # Iron Admiral - mod for Ultimate Admiral: Dreadnoughts
 
-_Wiki as of 16 December 2026. Stable line: **Iron Admiral 1.2.77.10**. Beta line: **1.2.78-beta.1016**._
+_Wiki as of 16 December 2026. Stable line: **Iron Admiral 1.2.77.10**. Beta line: **1.2.78-beta.1017**._
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 Iron Admiral is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game 1.3.5, TweaksAndFixes 3.21.1 and MelonLoader 0.6.6. It adds a battle and campaign AI that fights back, a deeper economy, fog of war, occupation and independence mechanics, series production, division, torpedo and gun orders in battle, and a historical overhaul of ballistics, penetration, damage, gun performance and ship weights.
 
@@ -21,6 +21,7 @@ I develop the mod alone; this wiki is where I keep the player-facing documentati
 ## Pages
 
 - **[Installation](Installation)** — one-click installer, setup script, Mods-only zip, updating, uninstalling, troubleshooting.
+  - [Mac Setup preview and manual installation](Running-Iron-Admiral-on-macOS) — Apple Silicon, Sikarugir and D3DMetal.
   - Video guide: [How to install Iron Admiral (with only a vanilla 1.7 to start with)](https://www.youtube.com/watch?v=BFPT2m2GOTk)
 - **[In-game help](In-game-help)** — the chapter "Iron Admiral — new mechanics" of the game's built-in Help, regenerated from the newest beta at every release.
 - **[Campaign guide](Campaign-guide)** and **[Feature overview](Feature-overview)** — mirrors of the repository documents.
@@ -108,9 +109,9 @@ Sources: [NavWeaps - Nathan Okun's articles on armour and penetration](https://n
 
 # Beta testing
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
-_Current beta: **1.2.78-beta.1016** (16 December 2026). Download: [GitHub pre-release](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
+_Current beta: **1.2.78-beta.1017** (16 December 2026). Download: [GitHub pre-release](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
 
 Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` saved right after the problem; the log contains the mod's own battle summaries (hit rates, ballistics, hit types, damage by place, generator times), which is what I calibrate from.
 
@@ -1589,6 +1590,7 @@ Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` s
 | 1.2.78-beta.1014 | Help: catapult spotters and dive bombers (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.78-beta.1015 | Help: questions from players (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.78-beta.1016 | Cheaper barrel elevation, help answers in place (changelog: [EN](Changelog-EN)) | new - reports welcome |
+| 1.2.78-beta.1017 | Cheaper carriers, melonloader 0.7.3 installer (changelog: [EN](Changelog-EN)) | new - reports welcome |
 
 ## Earlier betas, now in the stable line
 
@@ -1663,7 +1665,7 @@ Point-blank action at 0.2 km, 80% hit chance; the enemy cruiser's panel is fully
 
 # Campaign guide
 
-_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 16 December 2026. Stable: 1.2.77.10, beta: 1.2.78-beta.1016. The repository file is the source of truth._
+_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 16 December 2026. Stable: 1.2.77.10, beta: 1.2.78-beta.1017. The repository file is the source of truth._
 
 
 _Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.77.10; latest beta: 1.2.78-beta.827. Updated with every release._
@@ -2567,7 +2569,7 @@ Iron Admiral is built on **DIP The Great Game 1.3.5** (with TweaksAndFixes). I k
 | Refits | Same refit economy as the base game | Kept; a ship already above the current displacement limit can be refitted; treaty-era refit allowance | stable since 1.2.21 |
 | Fire spread, torpedo-tube explosions, torpedo flooding | DIP values | Kept - closer to the record than the base game | stable since 1.2.69 |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Ballistics, accuracy and damage
 
@@ -2589,7 +2591,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Aiming at close range | Base game aiming | With a flat trajectory gunners aim AP at the waterline | stable since 1.2.74 |
 | Hit log | - | Every hit logged with calibre, result, place struck and damage; battle summary | stable since 1.2.71; damage actually dealt: beta only (1.2.75-beta.2) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Ship weights and designs
 
@@ -2603,7 +2605,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Shippack designs | Not included | Included, with technologies unknown to DIP removed | stable since 1.2.47 |
 | Custom battles | Pregenerated step tries designs made for removed technologies | Historical classes first, the broken pregenerated step off by default | stable since 1.2.52 |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## AI and orders in battle
 
@@ -2621,7 +2623,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Prizes | Base game handling | Captured by the winner, with their design | stable since 1.2.24 |
 | Dispatches | - | Short reports above the ships; crews' voices | stable since 1.2.54 (voices since 1.2.74); in each navy's own language: beta only (1.2.75-beta.3) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Campaign, economy and politics
 
@@ -2650,7 +2652,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Admiral command limit | - | 12 ships until 1909, 16 from 1910, 24 from 1930; ships beyond it shoot worse and obey orders late (better crews halve both) | stable since 1.2.77 |
 | Control zone | 20-100 km by tonnage (as in DIP) | Grows with the speed of the slowest ship and the shortest range in the force, up to 300 km | stable since 1.2.77 |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Naval aviation
 
@@ -2665,7 +2667,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Cost of carriers | Base game cost | 3 times the build cost, 5 times the upkeep | beta only (since 1.2.78-beta.165) |
 | Carriers on the map | - | Carrier strikes on enemy forces and ports within the air group's radius | beta only (since 1.2.78-beta.179) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Submarines and mines
 
@@ -2674,7 +2676,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Submarines | Abstract campaign submarines only | Submarine designer (submarine hulls, tubes, deck guns); historical submarine and anti-submarine data; submarines in battle as a test feature | beta only, experimental switches (since 1.2.78-beta.41) |
 | Mines | - | Minefields in the campaign, mine technologies (added to older saves), minelayers | beta only (since 1.2.78-beta.188) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Armour and survivability
 
@@ -2685,7 +2687,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Upper works | One value for all ships | Upper works armour by ship type; HE against turrets judged by the plate | beta only (since 1.2.78-beta.176) |
 | Capsizing | Base game | Battleships capsize more readily after heavy flooding | beta only (since 1.2.78-beta.169) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Battle presentation and weather
 
@@ -2697,7 +2699,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Ships | Base game look | Weathered steel, rust that grows with time at sea since the last port call, navy-specific paint; funnel smoke by engine, power, speed and wind | beta only (since 1.2.78-beta.312) |
 | Screenshots | - | Close-up and aircraft-view screenshots from the F10 panel | beta only (since 1.2.78-beta.277) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Campaign additions in the beta
 
@@ -2711,7 +2713,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Task forces | Base game orders | Return to port, fleet operations, names; AI forces gather before they attack | beta only (since 1.2.78-beta.132) |
 | Bailouts | Base game | Every further bailout costs more naval prestige | beta only (since 1.2.78-beta.299) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.10, 17 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 17 November 2026._
 
 ## Sources
 
@@ -2740,7 +2742,7 @@ SMS is another large overhaul of Ultimate Admiral: Dreadnoughts. The two mods ca
 | Warning about badly placed parts | Shown when a design is launched | No warning in the designer; parts out of place are put back on loaded ships | stable since 1.2.69 |
 | AI designs in custom battles | Predefined designs; the light cruisers in the test carried no torpedo tubes | Historical classes first, then shared designs, then the AI designer; AI light cruisers carried torpedoes in the recorded test (some with older torpedoes than available) | stable since 1.2.52 |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Battle AI and orders
 
@@ -2753,7 +2755,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Fire on the lead ship | AI concentrated on the leading ship | The same tendency was seen in the recorded Iron Admiral test | - |
 | Battle speed | Up to x10 | Up to x10 | - |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Damage and crews
 
@@ -2765,7 +2767,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Identification | Enemy ship names shown in the battle report from first detection | Detected ships are unidentified until a ship closes in; then a probable type that can be wrong | stable since 1.2.31 |
 | Dispatches | Not seen in the recording | Short reports above the ships, crews' voices; each navy in its own language | stable since 1.2.54; languages: beta only (1.2.75-beta.3) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Sources
 
@@ -2793,7 +2795,7 @@ Iron Admiral = DIP The Great Game 1.3.5 + my own layer. Compared with the unmodd
 | Ship designs supplied | The game's pregenerated designs | Historical classes rebuilt from real ships (180 classes of 14 navies in the beta since 1.2.75-beta.4; 147 classes of 11 navies in the stable line), plus the Shippack designs | Iron Admiral | stable since 1.2.48 |
 | Minor nations | Base game map | Historical territories restored, stronger minors | Iron Admiral | stable since 1.2.0 |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Battle: ballistics, accuracy, damage
 
@@ -2810,7 +2812,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Ship weights | Game weights | Machinery, fuel and secondary mounts by the period's real ships | Iron Admiral | stable since 1.2.69 |
 | Hit log and battle report | - | Hit log for both sides, battle report panel | Iron Admiral | report since 1.2.50, hit log since 1.2.71; damage actually dealt in the log: beta only (1.2.75-beta.2) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Battle: AI and orders
 
@@ -2823,7 +2825,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Fog of war in battle | Game spotting | Ships detected first, identified later; night, weather and smoke shorten identification | Iron Admiral | stable since 1.2.31 |
 | Dispatches | - | Short reports above the ships, crews' voices | Iron Admiral | stable since 1.2.54; in each navy's language: beta only (1.2.75-beta.3) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Campaign
 
@@ -2850,7 +2852,7 @@ _Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.
 | Admiral command limit | - | 12 ships until 1909, 16 from 1910, 24 from 1930; ships beyond it shoot worse and obey orders late (better crews halve both) | Iron Admiral | beta only (1.2.77) |
 | Control zone | 20-100 km by tonnage | Grows with the speed of the slowest ship and the shortest range in the force, up to 300 km | Iron Admiral | beta only (1.2.77) |
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
 
 ## Sources
 
@@ -2864,7 +2866,7 @@ The vanilla side comes from the base game's own data files compared file by file
 
 # Feature overview (EN / PL)
 
-_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 16 December 2026. Stable: 1.2.77.10, beta: 1.2.78-beta.1016. The repository file is the source of truth._
+_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 16 December 2026. Stable: 1.2.77.10, beta: 1.2.78-beta.1017. The repository file is the source of truth._
 
 ```text
 Iron Admiral 1.2.77.10 (DIP_GG_Fixes 1.11.8654) - CO DAJE TEN MOD
@@ -3354,7 +3356,7 @@ biblioteki tylko wtedy, gdy zmienia się biblioteka.
 
 Dwa pliki do pobrania: Iron_Admiral_1.2.77.10_Nexus.zip (instalator; MelonLoader
 pobierany z oficjalnego wydania) i Iron_Admiral_1.2.77.10_Mods_only.zip (sam folder
-Mods dla osób z działającym MelonLoaderem 0.6.6).
+Mods dla osób z działającym MelonLoaderem 0.7.3 lub 0.6.6).
 
 
 ============================================================================
@@ -3845,7 +3847,7 @@ when the DLL does.
 
 Two downloads: Iron_Admiral_1.2.77.10_Nexus.zip (installer; MelonLoader fetched from
 the official release) and Iron_Admiral_1.2.77.10_Mods_only.zip (the Mods folder only,
-for those already running MelonLoader 0.6.6).
+for those already running MelonLoader 0.7.3 or 0.6.6).
 ```
 
 
@@ -3959,7 +3961,7 @@ No commitment is needed. One good video or one clear guide chapter already helps
 
 # Historical classes
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 _This page is generated at every release from the class pack and the builder report; edit the sources, not the page._
 
@@ -3989,7 +3991,7 @@ Columns: each comparison shows **historical / in game**. The in-game figures com
 | United States | 16 | 13 |
 | **Total** | **228** | **208** |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## How close the designs are
 
@@ -4017,7 +4019,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 4 x 6 in | n/a / 51 | 11443 / 11443 | 28.0 / 28.0 | main battery 4 x 6 in instead of 8 x 5 in |
 | Carrier Mk5 | cv | 1943 | beta only (since 1.2.78-beta.21) | 8 x 4 in / 12 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | 2 surplus gun mount(s) removed (carrier); main battery 12 x 4 in instead of 8 x 4 in; carrier: 6 torpedo mount(s), 1 surplus funnel(s) and 0 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## China
 
@@ -4033,7 +4035,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Carrier Mk4 | cv | 1939 | beta only (since 1.2.78-beta.18) | 8 x 5 in / 3 x 5 in | n/a / 51 | 11443 / 12580 | 28.0 / 28.0 | main battery 3 x 5 in instead of 8 x 5 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed |
 | Carrier Mk5 | cv | 1943 | beta only (since 1.2.78-beta.18) | 8 x 4 in / 12 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | 1 surplus gun mount(s) removed (carrier); main battery 12 x 4 in instead of 8 x 4 in; carrier: 4 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## France
 
@@ -4075,7 +4077,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Joffre | cv | 1938 | beta only (since 1.2.78-beta.21) | 0 x 0 in / 6 x 6 in | 105 / 0 | 18000 / 18395 | 33.5 / 33.5 | main battery 6 x 6 in instead of 0 x 0 in; carrier: 10 torpedo mount(s), 3 surplus funnel(s) and 0 empty barbette(s) removed; range reduced to low |
 | Carrier Mk5 | cv | 1943 | beta only (since 1.2.78-beta.21) | 0 x 0 in / 2 x 6 in | n/a / 51 | 16510 / 15760 | 24.0 / 24.0 | main battery 2 x 6 in instead of 0 x 0 in; carrier: 2 torpedo mount(s), 0 surplus funnel(s) and 0 empty barbette(s) removed; funnel heavy_ca_funnel_1_ca on a mount |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Germany
 
@@ -4112,7 +4114,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Admiral Hipper | Heavy/armoured cruiser | 1939 | stable since 1.2.53 | 8 x 8 in / 9 x 8 in | 80 / 80 | 16170 / 16170 | 32.0 / 32.0 | main battery 9 x 8 in instead of 8 x 8 in |
 | Jade | cv | 1942 | beta only (since 1.2.78-beta.21) | 8 x 4.1 in / 6 x 4 in | 51 / 51 | 18160 / 18160 | 21.0 / 21.0 | main battery 6 x 4 in instead of 8 x 4.1 in; carrier: 3 torpedo mount(s), 0 surplus funnel(s) and 1 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Greece
 
@@ -4121,7 +4123,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Elli (ex-Fei Hung) | Light cruiser | 1914 | stable since 1.2.53 | 2 x 6 in / 2 x 6 in | n/a / 153 | 2600 / 2600 | 20.0 / 20.0 | - |
 | Vasilefs Konstantinos | Battleship | 1914 | stable since 1.2.48 | 10 x 13 in / 10 x 13 in | 250 / 250 | 25000 / 25000 | 20.0 / 20.0 | - |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Italy
 
@@ -4145,7 +4147,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 6 x 6 in | n/a / 51 | 11443 / 11443 | 28.0 / 28.0 | main calibre approximated 5 -> 4.9 in (largest gun available 4 in); main battery 6 x 6 in instead of 8 x 4.915748 in |
 | Aquila (1941) | cv | 1941 | beta only (since 1.2.78-beta.18) | 8 x 5.3 in / 8 x 6 in | n/a / 51 | 23500 / 17380 | 30.0 / 30.0 | template repaired (6 change(s)); main calibre approximated 5.3 -> 4.9 in (largest gun available 4 in); main battery 8 x 6 in instead of 8 x 4.915748 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Japan
 
@@ -4176,7 +4178,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Shokaku | cv | 1941 | beta only (since 1.2.78-beta.18) | 16 x 5 in / 11 x 6 in | 165 / 95 | 32105 / 14550 | 34.5 / 34.5 | main battery 11 x 6 in instead of 16 x 5 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed; range reduced to low; 2 secondary gun mount(s) removed for weight; armour thinned to 57% |
 | Agano | Light cruiser | 1942 | stable since 1.2.53 | 6 x 6 in / 6 x 6 in | 60 / 37 | 6652 / 7046 | 35.0 / 35.0 | armour thinned to 61% |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Netherlands
 
@@ -4185,7 +4187,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Holland | Light cruiser | 1898 | stable since 1.2.53 | 2 x 6 in / 2 x 6 in | n/a / 100 | 3970 / 3970 | 20.0 / 20.0 | armour thinned to 94% |
 | Java | Light cruiser | 1925 | stable since 1.2.53 | 10 x 6 in / 8 x 6 in | 75 / 62 | 6670 / 6670 | 30.0 / 30.0 | main battery 8 x 6 in instead of 10 x 6 in; armour thinned to 83% |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Portugal
 
@@ -4195,7 +4197,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Dom Carlos I (Cândido Reis 1910 | Light cruiser | 1898 | stable since 1.2.53 | 4 x 6 in / n/a | n/a | 4186 / n/a | 22.0 / n/a | built before the builder report was kept |
 | São Gabriel | Light cruiser | 1899 | stable since 1.2.53 | 2 x 6 in / n/a | n/a | 1771 / n/a | 17.5 / n/a | built before the builder report was kept |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Russia
 
@@ -4220,7 +4222,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 9 x 6 in | n/a / 51 | 11443 / 12510 | 28.0 / 28.0 | 1 surplus gun mount(s) removed (carrier); main battery 9 x 6 in instead of 8 x 5 in |
 | Carrier Mk5 | cv | 1943 | beta only (since 1.2.78-beta.21) | 8 x 4 in / 15 x 6 in | n/a / 51 | 16510 / 15442 | 24.0 / 24.0 | 3 surplus gun mount(s) removed (carrier); main battery 15 x 6 in instead of 8 x 4 in; carrier: 10 torpedo mount(s), 0 surplus funnel(s) and 0 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Scandinavia
 
@@ -4230,7 +4232,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Viking | Light cruiser | 1891 | stable since 1.2.75-beta.4 | 2 x 6 in / 2 x 6 in | n/a / 55 | 1120 / 1120 | 15.0 / 15.0 | - |
 | Frithjof | Light cruiser | 1896 | stable since 1.2.75-beta.4 | 2 x 5 in / 2 x 5 in | n/a / 68 | 1360 / 1360 | 15.0 / 15.0 | - |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Spain
 
@@ -4247,7 +4249,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Carrier Mk4 | cv | 1939 | beta only (since 1.2.78-beta.18) | 8 x 5 in / 3 x 6 in | n/a / 51 | 11443 / 12171 | 28.0 / 28.0 | main battery 3 x 6 in instead of 8 x 5 in; carrier: 6 torpedo mount(s) and 0 surplus funnel(s) removed |
 | Carrier Mk5 | cv | 1943 | beta only (since 1.2.78-beta.18) | 8 x 4 in / 2 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | main battery 2 x 4 in instead of 8 x 4 in; carrier: 6 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## United Kingdom
 
@@ -4299,7 +4301,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | Implacable | cv | 1944 | beta only (since 1.2.78-beta.21) | 8 x 4.5 in / 8 x 6 in | 114 / 114 | 32110 / 17081 | 32.5 / 32.5 | main battery 8 x 6 in instead of 8 x 4.5 in; carrier: 2 torpedo mount(s), 1 surplus funnel(s) and 0 empty barbette(s) removed |
 | Vanguard | Battleship | 1946 | stable since 1.2.48 | 8 x 15 in / 8 x 15 in | 356 / 356 | 44500 / 44878 | 30.0 / 30.0 | - |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## United States
 
@@ -4322,7 +4324,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 | North Carolina (BB-55) | Battleship | 1941 | stable since 1.2.75-beta.4 | 9 x 16 in / 9 x 16 in | 305 / 269 | 36600 / 36600 | 28.0 / 28.0 | armour thinned to 88% |
 | Essex | cv | 1942 | beta only (since 1.2.78-beta.18) | 12 x 5 in / 15 x 6 in | 102 / 102 | 27066 / 16513 | 33.0 / 33.0 | 1 surplus gun mount(s) removed (carrier); main battery 15 x 6 in instead of 12 x 5 in; carrier: 4 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Not in the pack yet
 
@@ -4330,7 +4332,7 @@ _Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 
 - 141 classes could not be built within the game's limits yet (no hull or parts that take the historical layout, or too heavy even with the thinnest armour). The builder keeps trying them as the hull and part data improve.
 - Destroyers, torpedo boats, carriers and submarines are not in the pack yet.
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290), 16 December 2026; stable line 1.2.77.10. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 
 
@@ -4420,7 +4422,7 @@ F10 switches: *ImmuneZone* (the display) and *ImmuneZoneAi* (the AI's use of it)
 
 # In-game help: Iron Admiral - new mechanics
 
-_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.10, 16 December 2026._
+_Reference: Iron Admiral 1.2.78-beta.1017 (DIP_GG_Fixes 1.11.2290) / stable 1.2.77.10, 16 December 2026._
 
 _This page mirrors the chapter **Iron Admiral - new mechanics** of the game's built-in Help (main menu / Esc -> Help), 81 sections, as they stand in the newest beta. It is generated from `payload/Mods/help.csv` and `English.lng` in the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral) at every release; a chapter added in a beta may not be in the stable line yet._
 
@@ -6420,9 +6422,11 @@ Continued from the previous chapter.
 
 # Installation
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026._
+**Playing on an Apple Silicon Mac?** Follow the [Mac Setup preview and manual installation guide](Running-Iron-Admiral-on-macOS) for Sikarugir, Windows Steam and D3DMetal.
 
-Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam, Windows): MelonLoader 0.6.6, TweaksAndFixes 3.21.1, the DIP The Great Game 1.3.5 data with all changes, the DIP_GG_Fixes add-on and its source code. Close the game before installing. Internet access is needed during installation and on the first launch.
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026._
+
+Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam, Windows): MelonLoader 0.7.3, TweaksAndFixes 3.21.1, the DIP The Great Game 1.3.5 data with all changes, the DIP_GG_Fixes add-on and its source code. Close the game before installing. Internet access is needed during installation and on the first launch.
 
 Downloads: [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66) (stable) · [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (stable marked *latest*, betas marked *pre-release*).
 
@@ -6435,8 +6439,8 @@ Downloads: [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mo
 3. Close the game.
 4. Double-click **Install.bat**. It runs installer\Install.ps1, a plain-text PowerShell script you can read first. No exe. The script:
    - finds the game through Steam (or asks for the folder);
-   - moves the current Mods folder (and MelonLoader, if it is not 0.6.6) to <game folder>\Iron_Admiral_backup\<date>\;
-   - downloads the official MelonLoader.x64.zip v0.6.6 from the [LavaGang GitHub release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.6.6) when 0.6.6 is not already installed, verifies its SHA-256 and aborts on a mismatch;
+   - moves the current Mods folder (and MelonLoader, if it is not 0.7.3) to <game folder>\Iron_Admiral_backup\<date>\;
+   - downloads the official MelonLoader.x64.zip v0.7.3 from the [LavaGang GitHub release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3) when 0.7.3 is not already installed (an older MelonLoader, such as 0.6.6, is upgraded), verifies its SHA-256 and aborts on a mismatch;
    - installs MelonLoader and the mod files.
 
    A black console window shows the progress; wait until it says it is done and press a key. **Do not click inside the window while it works**: a click switches it to text selection, the title then starts with *Select* (in other languages e.g. *Wybierz*, *Auswählen*) and the installer stops and waits. If that happened, click into the window once and press **Esc** (or Enter) - *Select* disappears from the title and the installer goes on. If it asks for the game folder: Steam > right-click the game > *Manage* > *Browse local files*, copy the path from the address bar and paste it. If it stops with an error, send a screenshot of the window on [Discord](https://discord.gg/EgKHjQ5DB).
@@ -6445,7 +6449,7 @@ Downloads: [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mo
 
 ## B. One-file setup script (everything in one go)
 
-Install-IronAdmiral.ps1 (repository root and Nexus zip) installs the .NET 6 runtime, the VC++ Redistributable, MelonLoader 0.6.6 and the latest Iron Admiral in one run; the old Mods folder is kept as Mods_backup_<date>.
+Install-IronAdmiral.ps1 (repository root and Nexus zip) installs the .NET 6 runtime, the VC++ Redistributable, MelonLoader 0.7.3 and the latest Iron Admiral in one run; the old Mods folder is kept as Mods_backup_<date>.
 
 1. Close the game.
 2. Right-click Install-IronAdmiral.ps1 > *Run with PowerShell*, or in a console:
@@ -6454,12 +6458,12 @@ Install-IronAdmiral.ps1 (repository root and Nexus zip) installs the .NET 6 runt
 
 ## C. Mods-only zip (MelonLoader installed by hand)
 
-Use this when you already have MelonLoader 0.6.6, or the installer cannot set it up.
+Use this when you already have MelonLoader 0.7.3 (0.6.6 also works), or the installer cannot set it up.
 
 1. Close the game.
 2. Install the [.NET Desktop Runtime 6.0 (Windows x64)](https://dotnet.microsoft.com/download/dotnet/6.0) (or `winget install Microsoft.DotNet.DesktopRuntime.6`).
 3. Install the [Microsoft Visual C++ Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
-4. Download MelonLoader.x64.zip from the official [MelonLoader 0.6.6 release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.6.6) (Assets). Only 0.6.6 is tested; TweaksAndFixes 3.21.1 needs it.
+4. Download MelonLoader.x64.zip from the official [MelonLoader 0.7.3 release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3) (Assets). 0.7.3 is the tested version; 0.6.6 still works.
 5. Unzip it straight into the game folder (Steam: right-click the game > *Manage* > *Browse local files*), so that the MelonLoader folder, version.dll and dobby.dll sit next to Ultimate Admiral Dreadnoughts.exe.
 6. Start the game once (a few minutes, internet needed), then close it.
 7. Unzip Iron_Admiral_<version>_Mods_only.zip into the game folder so that <game folder>\Mods\TweaksAndFixes.dll exists.
@@ -6467,7 +6471,7 @@ Use this when you already have MelonLoader 0.6.6, or the installer cannot set it
 
 ## D. Updating
 
-- Current versions: stable **1.2.77.10**, beta **1.2.78-beta.1016**.
+- Current versions: stable **1.2.77.10**, beta **1.2.78-beta.1017**.
 - The game tells you when a newer version exists (in-game updater, F10 panel). The updater follows the line of the package you installed; the *Beta updates* switch in the F10 panel follows the beta line instead of the stable one.
 - By hand: install the new zip the same way; the installer backs up the previous Mods folder.
 - The beta is published only on [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (pre-release) and through the in-game updater, not on Nexus. See [Beta testing](Beta-testing).
@@ -6479,10 +6483,10 @@ Use this when you already have MelonLoader 0.6.6, or the installer cannot set it
 
 ## F. Troubleshooting
 
-- **".NET 6.0 runtime" error at game start:** MelonLoader 0.6.6 runs on .NET 6. Install the [.NET Desktop Runtime 6.0 (Windows x64)](https://dotnet.microsoft.com/download/dotnet/6.0). The installer checks this since version 1.2.14.
+- **".NET 6.0 runtime" error at game start:** MelonLoader 0.7.3 (like 0.6.6) runs on .NET 6. Install the [.NET Desktop Runtime 6.0 (Windows x64)](https://dotnet.microsoft.com/download/dotnet/6.0). The installer checks this since version 1.2.14.
 - **Mods-only zip extracted as loose files named Mods\...:** some unpackers did this with zips up to 1.2.13; use 1.2.14 or newer, or create the Mods folder yourself.
 - **The game starts without the mod:** check that <game folder>\Mods\TweaksAndFixes.dll and DIP_GG_Fixes.dll exist and that version.dll sits next to the game exe. The version label in the lower right corner of the main menu shows the installed Iron Admiral version.
-- **Reporting a problem:** attach <game folder>\MelonLoader\Latest.log saved right after the problem, on the [Nexus Posts tab](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66?tab=posts) or in [GitHub Issues](https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues).
+- **Log lines:** under MelonLoader 0.7.3 the mod's lines in Latest.log start with [DIP GG Fixes] instead of [DIP_GG_Fixes]; this is normal. attach <game folder>\MelonLoader\Latest.log saved right after the problem, on the [Nexus Posts tab](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66?tab=posts) or in [GitHub Issues](https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues).
 - Iron Admiral is a modification; do not report issues with the modded game to Game-Labs.
 
 The full README is in the package and in the repository: [README_EN.txt](https://github.com/KlaudiuszLedwoch/Iron-Admiral/blob/main/README_EN.txt) · [README_PL.txt](https://github.com/KlaudiuszLedwoch/Iron-Admiral/blob/main/README_PL.txt) (Polish).
@@ -6498,7 +6502,7 @@ The full README is in the package and in the repository: [README_EN.txt](https:/
 
 # Licence and contributions
 
-_Mirror of `NOTICE.md, CONTRIBUTING.md, LICENSE` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 16 December 2026. Stable: 1.2.77.10, beta: 1.2.78-beta.1016. The repository file is the source of truth._
+_Mirror of `NOTICE.md, CONTRIBUTING.md, LICENSE` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 16 December 2026. Stable: 1.2.77.10, beta: 1.2.78-beta.1017. The repository file is the source of truth._
 
 # Third-party components
 
@@ -7154,6 +7158,156 @@ With it the mod's own effects stay as they are (F10 defaults).
 ## 7. Known effects on the interface
 
 ReShade works on the whole finished picture, so colour effects also tint the game's and the mod's panels (order tiles, dispatch log, F10). Depth effects leave the panels alone when the depth buffer is set correctly (section 3). The overlay key (Home) does not clash with any Iron Admiral key.
+
+
+
+---
+
+<!-- page: Running-Iron-Admiral-on-macOS -->
+
+# Running Iron Admiral on macOS with Apple Silicon
+
+_Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289). Mac launch tested on stable 1.2.77.10, 16 December 2026._
+
+This guide covers the Windows Steam edition of **Ultimate Admiral: Dreadnoughts (UAD)** with **Iron Admiral**. Sikarugir packages Wine, Windows Steam and the game in a Mac app. Apple's D3DMetal translates the game's Direct3D 11 graphics calls to Metal.
+
+**Tested result** — The game reached the main menu on macOS Tahoe 26.6.2. The game process loaded D3DMetal 4.0 beta 4, and MelonLoader reported Iron Admiral 1.2.77.10. Large battles and long campaigns have not been tested.
+
+## Mac Setup 0.1.0 • experimental preview
+
+**[Download Iron Admiral Mac Setup for Apple Silicon (.dmg, 1.1 MB)](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases/download/v1.2.77.10/Iron-Admiral-Mac-Setup-0.1.0.dmg)** · [Release files](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases/tag/v1.2.77.10) · [Manual setup](#tested-versions)
+
+> **Back up your campaign saves before testing.** An older campaign crashed during loading on a separate setup using Iron Admiral 1.2.78-beta.1016 and MelonLoader 0.7.3. That setup reached the main menu first. The cause is unknown. This installer uses stable **1.2.77.10** and **MelonLoader 0.6.6**. Loading existing campaigns is unverified on this combination too. Use an empty slot for testing and take care with Steam Cloud.
+
+Use Setup for a **new installation**. It creates `~/Applications/Iron Admiral Mac.app` and leaves other wrappers in place. If UAD already works in another wrapper, the manual update instructions in step 5 below let you keep that Steam session.
+
+**Requirements** — Apple Silicon, macOS 15 or later, [Rosetta](https://support.apple.com/en-us/102527), internet access and your own [Steam copy of UAD](https://store.steampowered.com/app/1069660/). Allow about 20 GB of free space. You need to sign in to Windows Steam in the new wrapper. Enter credentials only in Steam.
+
+### First installation
+
+1. Download the disk image. The app has an ad hoc signature and **is not notarized by Apple**. macOS may block it. Review [Apple's security guidance](https://support.apple.com/en-us/102445) and verify the download before deciding whether to run it. You can inspect the source inside the DMG or use the manual guide below. Keep Gatekeeper and SIP enabled.
+2. Drag **Iron Admiral Setup** to Applications and eject the disk image. Quit all Wine apps and keep them closed during installation. Open **Iron Admiral Setup** and click **Install**. The first run can take several minutes.
+3. **Base game.** Click **Open Windows Steam**, sign in and install UAD in the default Windows Steam library. Start UAD once. At the main menu, quit UAD, choose **Steam → Exit** in Windows Steam and wait for the wrapper to close.
+4. **MelonLoader.** Reopen **Iron Admiral Setup**, choose **Continue**, then **Launch UAD**. Let MelonLoader generate its files with internet access. At the main menu quit UAD and exit Windows Steam again.
+5. **Iron Admiral.** Reopen **Iron Admiral Setup** and click **Continue** to install the mod. Choose **Play**. For future sessions, double-click **Iron Admiral Mac.app** in your user's Applications folder. Check the log as described in step 6 below.
+
+Setup downloads the [Sikarugir template](https://github.com/Sikarugir-App/Template/releases/tag/v1.0) (1.0.31, including D3DMetal 4.0 beta 4), [Wine engine](https://github.com/Sikarugir-App/Engines/releases/tag/v1.0) (WS12WineSikarugir11.0_1), Microsoft runtimes, Windows Steam, MelonLoader and Iron Admiral from their publishers. Each download is checked against a pinned SHA-256 digest. The game, account files and saves are excluded. Review upstream terms before installation. Use on Apple hardware for personal, non-commercial evaluation.
+
+**Download SHA-256**
+
+```text
+96dc2d35f1c061538f16e93ab60aec501ca7204e06dbb5acde2f21f3fcad5c6a
+```
+
+**What was tested.** The clean wrapper, runtime installers and Steam installation were tested locally. Loader and mod file placement were tested with a simulated game folder. A separate existing wrapper reached the main menu. A full fresh installation through Steam sign-in, campaign loading and battles has not been verified.
+
+**If Setup stops**, quit other Wine apps, wait for their processes to close and reopen Setup. Check `~/Library/Application Support/Iron Admiral Mac Setup/setup.log`. If a publisher changes a file, Setup stops on a checksum mismatch. Use an updated installer or the manual guide. Reopening Setup after installation checks the latest stable version on GitHub without applying it. Never share your entire wrapper or unredacted account files.
+
+## Manual installation
+
+## Tested versions
+
+| Component | Version or setting |
+| --- | --- |
+| Mac | Apple Silicon, macOS 26.6.2 |
+| Wine engine | Sikarugir Wine 11.0 |
+| Graphics | Apple GPTK 4.0 beta 4, D3DMetal enabled, DXVK disabled |
+| Windows runtimes | .NET Desktop Runtime 6.0.36 x64 and Visual C++ Redistributable x64 |
+| Mod loader | MelonLoader 0.6.6 x64 |
+| Mod | Iron Admiral 1.2.77.10, DIP_GG_Fixes 1.11.8654, TweaksAndFixes 3.21.1 |
+
+**Use MelonLoader 0.6.6 for this setup.** The separate beta test with 0.7.3 is described above. Microsoft has [ended support for .NET 6](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core). This setup uses it for MelonLoader 0.6.6.
+
+## 1. Set up Windows Steam
+
+**Already playing UAD in Sikarugir?** Keep your existing wrapper and Steam session. Skip to step 2. If you only want to update Iron Admiral on a working installation, skip to step 5.
+
+1. Install [Sikarugir Creator](https://github.com/Sikarugir-App/Creator/releases) and create a wrapper with the Wine 11.0 engine. This guide calls it `Iron Admiral.app`.
+2. Enable **D3DMetal** and disable **DXVK** in the wrapper settings.
+3. Run the [Windows Steam installer](https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe) inside the wrapper. Sign in and install [Ultimate Admiral: Dreadnoughts](https://store.steampowered.com/app/1069660/).
+4. Launch the unmodded game once. Exit the game and use **Steam → Exit** in Windows Steam.
+
+The tested setup uses Windows Steam inside Wine. You can keep the macOS Steam client installed. Running the game through macOS Steam alone has not been verified.
+
+## 2. Update the wrapper's graphics libraries
+
+Quit the wrapper before changing files. Back up the wrapper and your saves first. Keep backups outside the app.
+
+1. Download [Game Porting Toolkit from Apple](https://developer.apple.com/games/game-porting-toolkit/) and mount **Evaluation environment for Windows games 4.0 beta 4**. Check the included Read Me for your release.
+2. In Finder, right-click the wrapper and choose **Show Package Contents**. Open `Contents/SharedSupport/renderer/d3dmetal/`. If that directory is missing, stop and check the wrapper version.
+3. Copy the original `external` and `wine` directories to a backup folder. Keep the originals in place for the merge.
+4. Merge the contents of the mounted image's `redist/lib/` into the wrapper's `d3dmetal/` directory. Replace matching files and preserve unrelated files. Avoid creating an extra `lib` directory.
+
+For the exact app name and location used here, run this in Terminal **after making the backup**. Change the first line if your app lives elsewhere.
+
+```bash
+app="$HOME/Applications/Iron Admiral.app"
+src="/Volumes/Evaluation environment for Windows games 4.0 beta 4/redist/lib"
+dst="$app/Contents/SharedSupport/renderer/d3dmetal"
+if [ -d "$src/external/D3DMetal.framework" ] && [ -d "$src/wine" ] &&
+   [ -d "$dst/external" ] && [ -d "$dst/wine" ]; then
+  ditto "$src" "$dst" &&
+  plutil -extract CFBundleShortVersionString raw "$dst/external/D3DMetal.framework/Resources/Info.plist"
+else
+  echo "Check the mounted image and wrapper paths. No files copied."
+fi
+```
+
+The expected result is `4.0b4`. This checks the installed framework version. SIP and Gatekeeper stayed enabled throughout testing.
+
+## 3. Install the Windows dependencies
+
+Run both Windows installers **inside the same wrapper as UAD**. Skip any components already installed there.
+
+- [.NET Desktop Runtime 6.0.36](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) — choose Windows x64 under Desktop Runtime.
+- [Microsoft Visual C++ Redistributable x64](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+
+## 4. Load MelonLoader
+
+1. In Windows Steam, right-click UAD and select **Manage → Browse local files**. From Finder, the default path inside the wrapper is `Contents/SharedSupport/prefix/drive_c/Program Files (x86)/Steam/steamapps/common/Ultimate Admiral Dreadnoughts/`. The game folder contains `Ultimate Admiral Dreadnoughts.exe`. Quit Windows Steam before editing files.
+2. Download `MelonLoader.x64.zip` from [MelonLoader 0.6.6](https://github.com/LavaGang/MelonLoader/releases/tag/v0.6.6). Extract its contents directly into the game folder. Both `version.dll` and the `MelonLoader` folder should sit beside the game executable.
+3. Add the following line to **CLI Custom Commands** in Sikarugir. If you already set `WINEDLLOVERRIDES`, append `version=n,b` to the existing value, separated by a semicolon.
+
+```bash
+export WINEDLLOVERRIDES="version=n,b"
+```
+
+Start UAD with internet access. Allow several minutes for MelonLoader to generate support files. Once the main menu appears, quit the game.
+
+## 5. Install or update Iron Admiral
+
+1. Back up your campaign saves. Move the current `Mods` folder, if present, outside the game directory.
+2. Download the **Mods Only** archive from the [tested release](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases/tag/v1.2.77.10). For newer builds, check the [current installation notes](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation).
+3. Place the extracted `Mods` folder beside the game executable. Check the layout below. A nested `Mods/Mods/` directory prevents correct loading.
+
+```text
+Ultimate Admiral Dreadnoughts/
+├── Ultimate Admiral Dreadnoughts.exe
+├── version.dll
+├── MelonLoader/
+└── Mods/
+    ├── DIP_GG_Fixes.dll
+    ├── TweaksAndFixes.dll
+    └── IRON_ADMIRAL_VERSION.txt
+```
+
+## 6. Launch and verify
+
+To launch UAD by double-clicking the wrapper, use these Sikarugir settings for a default Steam installation.
+
+| Field | Value |
+| --- | --- |
+| Program Name and Path | `/Program Files (x86)/Steam/Steam.exe` |
+| Program Flags | `-applaunch 1069660` |
+
+Double-click the app in Finder. Steam starts inside Wine and launches UAD. Open `MelonLoader/Latest.log` in the game folder and check the timestamp. Look for `MelonLoader v0.6.6`, `TAF-3.21.1` and the `DIP_GG_Fixes` update line. For the tested release, the installed and loaded DIP_GG_Fixes versions should both read `1.11.8654`.
+
+## Troubleshooting and rollback
+
+- **Steam runs without a window.** Quit the wrapper completely and double-click it in Finder. This worked on the test Mac. Disabling the Steam browser sandbox did not help.
+- **No new MelonLoader log.** Check the location of `version.dll`, the Wine override and the Windows x64 Desktop Runtime in the same wrapper.
+- **MelonLoader starts without Iron Admiral.** Check that both mod DLLs are directly inside `Mods`.
+- **Problems after updating.** Quit the game and wrapper. Move the new folders aside and restore the original folders from backup. Restore saves only if needed. Keep a copy of newer saves before replacing them.
 
 
 

@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beta testing - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Current beta: 1.2.78-beta.1016 . Download: GitHub pre-release or the Beta updates switch in the F10 panel ."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Beta-testing.html">
+<title>Beta testing - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Current beta: 1.2.78-beta.1017 . Download: GitHub pre-release or the Beta updates switch in the F10 panel ."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Beta-testing.html">
 <link rel="alternate" type="text/markdown" href="Beta-testing.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Beta testing &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Beta-testing">this page on GitHub</a> &middot; <a href="Beta-testing.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
+stable 1.2.77.10 / beta 1.2.78-beta.1017</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -349,6 +349,21 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </ul>
 </li>
 <li>
+<a href="Running-Iron-Admiral-on-macOS.html">Running Iron Admiral on macOS with Apple Silicon</a>
+<ul>
+<li><a href="Running-Iron-Admiral-on-macOS.html#mac-setup-010--experimental-preview">Mac Setup 0.1.0 • experimental preview</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#manual-installation">Manual installation</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#tested-versions">Tested versions</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#1-set-up-windows-steam">1. Set up Windows Steam</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#2-update-the-wrappers-graphics-libraries">2. Update the wrapper's graphics libraries</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#3-install-the-windows-dependencies">3. Install the Windows dependencies</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#4-load-melonloader">4. Load MelonLoader</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#5-install-or-update-iron-admiral">5. Install or update Iron Admiral</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#6-launch-and-verify">6. Launch and verify</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#troubleshooting-and-rollback">Troubleshooting and rollback</a></li>
+</ul>
+</li>
+<li>
 <a href="Videos.html">Videos</a>
 <ul>
 <li><a href="Videos.html#installation-guide">Installation guide</a></li>
@@ -361,8 +376,8 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 </ul>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><div class="markdown-heading"><h1 class="heading-element">Beta testing</h1><a id="beta-testing" class="anchor" aria-label="Permalink: Beta testing" href="#beta-testing"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288) / stable 1.2.77.9, 15 November 2026.</em></p>
-<p><em>Current beta: <strong>1.2.78-beta.1016</strong> (16 December 2026). Download: <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">GitHub pre-release</a> or the <em>Beta updates</em> switch in the F10 panel (the beta is not on Nexus).</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289) / stable 1.2.77.9, 15 November 2026.</em></p>
+<p><em>Current beta: <strong>1.2.78-beta.1017</strong> (16 December 2026). Download: <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">GitHub pre-release</a> or the <em>Beta updates</em> switch in the F10 panel (the beta is not on Nexus).</em></p>
 <p>Reports: the Nexus Posts tab or GitHub Issues. Attach <code>MelonLoader\Latest.log</code> saved right after the problem; the log contains the mod's own battle summaries (hit rates, ballistics, hit types, damage by place, generator times), which is what I calibrate from.</p>
 <p><strong>Two lines.</strong> Until 1.2.74 (25 October 2026) every release went to the beta and the stable line together while the damage model was being finished; 1.2.74 was the last joint release and carries everything listed below up to 1.2.74-beta.11. Since 26 October new features go to the beta only; the stable line gets bug fixes and the features that have spent three days in the beta without reported problems.</p>
 <div class="markdown-heading"><h2 class="heading-element">What the 1.2.75 betas change (beta only)</h2><a id="what-the-1275-betas-change-beta-only" class="anchor" aria-label="Permalink: What the 1.2.75 betas change (beta only)" href="#what-the-1275-betas-change-beta-only"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -7715,6 +7730,11 @@ stable 1.2.77.10 / beta 1.2.78-beta.1016</p>
 <tr>
 <td>1.2.78-beta.1016</td>
 <td>Cheaper barrel elevation, help answers in place (changelog: <a href="Changelog-EN.html">EN</a>)</td>
+<td>new - reports welcome</td>
+</tr>
+<tr>
+<td>1.2.78-beta.1017</td>
+<td>Cheaper carriers, melonloader 0.7.3 installer (changelog: <a href="Changelog-EN.html">EN</a>)</td>
 <td>new - reports welcome</td>
 </tr>
 </tbody>

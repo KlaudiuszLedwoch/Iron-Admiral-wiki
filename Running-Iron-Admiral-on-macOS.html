@@ -1,0 +1,534 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Running Iron Admiral on macOS - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="This guide covers the Windows Steam edition of Ultimate Admiral: Dreadnoughts  with Iron Admiral. Sikarugir packages Wine, Windows Steam and the game in a..."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Running-Iron-Admiral-on-macOS.html">
+<link rel="alternate" type="text/markdown" href="Running-Iron-Admiral-on-macOS.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
+.wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
+main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #d0d7de;padding:4px 10px}pre{background:#f6f8fa;padding:12px;overflow:auto}pre.long{white-space:pre-wrap}
+img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font-size:14px}
+@media(max-width:800px){.wrap{display:block}nav{border-right:0;border-bottom:1px solid #d0d7de}main{padding:16px}}
+@media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
+<header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Running Iron Admiral on macOS &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Running-Iron-Admiral-on-macOS">this page on GitHub</a> &middot; <a href="Running-Iron-Admiral-on-macOS.md">Markdown</a></header>
+<div class="wrap"><nav><p><strong>Iron Admiral</strong>
+stable 1.2.77.10 / beta 1.2.78-beta.1017</p>
+<p><strong>Start</strong></p>
+<ul>
+<li>
+<a href="index.html">Home</a>
+<ul>
+<li><a href="index.html#pages">Pages</a></li>
+<li><a href="index.html#downloads-and-links">Downloads and links</a></li>
+<li><a href="index.html#two-lines">Two lines</a></li>
+</ul>
+</li>
+<li>
+<a href="Installation.html">Installation</a>
+<ul>
+<li><a href="Installation.html#a-one-click-install-recommended">A. One-click install (recommended)</a></li>
+<li><a href="Installation.html#b-one-file-setup-script-everything-in-one-go">B. One-file setup script (everything in one go)</a></li>
+<li><a href="Installation.html#c-mods-only-zip-melonloader-installed-by-hand">C. Mods-only zip (MelonLoader installed by hand)</a></li>
+<li><a href="Installation.html#d-updating">D. Updating</a></li>
+<li><a href="Installation.html#e-uninstall">E. Uninstall</a></li>
+<li><a href="Installation.html#f-troubleshooting">F. Troubleshooting</a></li>
+</ul>
+</li>
+<li>
+<a href="Reporting-problems.html">Reporting problems</a>
+<ul>
+<li><a href="Reporting-problems.html#1-create-the-report">1. Create the report</a></li>
+<li><a href="Reporting-problems.html#2-add-it-on-github">2. Add it on GitHub</a></li>
+<li><a href="Reporting-problems.html#github-limits">GitHub limits</a></li>
+</ul>
+</li>
+<li>
+<a href="Beta-testing.html">Beta testing</a>
+<ul>
+<li><a href="Beta-testing.html#what-the-1275-betas-change-beta-only">What the 1.2.75 betas change (beta only)</a></li>
+<li><a href="Beta-testing.html#earlier-betas-now-in-the-stable-line">Earlier betas, now in the stable line</a></li>
+<li><a href="Beta-testing.html#what-the-1269-betas-changed-in-the-stable-line-since-1269">What the 1.2.69 betas changed (in the stable line since 1.2.69)</a></li>
+<li><a href="Beta-testing.html#what-i-am-watching-newest-beta">What I am watching (newest beta)</a></li>
+<li><a href="Beta-testing.html#what-i-watched-in-the-1269-betas">What I watched in the 1.2.69 betas</a></li>
+<li><a href="Beta-testing.html#screenshots-from-the-test-sessions">Screenshots from the test sessions</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Playing</strong></p>
+<ul>
+<li>
+<a href="Campaign-guide.html">Campaign guide</a>
+<ul>
+<li><a href="Campaign-guide.html#1-battles-the-enemy-no-longer-waits-to-be-picked-off">1. Battles: the enemy no longer waits to be picked off</a></li>
+<li><a href="Campaign-guide.html#2-crews-surrender-and-prizes">2. Crews, surrender and prizes</a></li>
+<li><a href="Campaign-guide.html#3-building-ships-think-in-classes-not-in-single-ships">3. Building ships: think in classes, not in single ships</a></li>
+<li><a href="Campaign-guide.html#4-money-the-ai-saves-up--and-so-should-you">4. Money: the AI saves up – and so should you</a></li>
+<li><a href="Campaign-guide.html#5-treasury-crisis-inflation-and-credit">5. Treasury crisis, inflation and credit</a></li>
+<li><a href="Campaign-guide.html#6-diplomacy-expansion-and-minor-nations">6. Diplomacy, expansion and minor nations</a></li>
+<li><a href="Campaign-guide.html#7-choosing-what-you-play-with">7. Choosing what you play with</a></li>
+<li><a href="Campaign-guide.html#8-a-short-checklist-for-a-new-campaign">8. A short checklist for a new campaign</a></li>
+<li><a href="Campaign-guide.html#9-fog-of-war-you-see-what-your-scouts-see">9. Fog of war: you see what your scouts see</a></li>
+<li><a href="Campaign-guide.html#10-angle-your-armour">10. Angle your armour</a></li>
+<li><a href="Campaign-guide.html#11-buying-and-selling-ships">11. Buying and selling ships</a></li>
+<li><a href="Campaign-guide.html#12-custom-battles-where-the-ships-come-from">12. Custom battles: where the ships come from</a></li>
+<li><a href="Campaign-guide.html#13-fleet-battle-doctrine-who-attacks-first-and-how-each-navy-fights">13. Fleet battle doctrine: who attacks first, and how each navy fights</a></li>
+<li><a href="Campaign-guide.html#14-new-in-the-1276-betas">14. New in the 1.2.76 betas</a></li>
+<li><a href="Campaign-guide.html#15-war-and-peace-invasions-and-torpedoes-1277-betas">15. War and peace, invasions and torpedoes (1.2.77 betas)</a></li>
+<li><a href="Campaign-guide.html#16-economy-armies-nations-and-fleets-1277-betas-34-78">16. Economy, armies, nations and fleets (1.2.77 betas 34-78)</a></li>
+<li><a href="Campaign-guide.html#17-carrier-aviation-1278-betas">17. Carrier aviation (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#18-battle-weather">18. Battle weather</a></li>
+<li><a href="Campaign-guide.html#19-gunnery-ranging-and-scattering">19. Gunnery: ranging and scattering</a></li>
+<li><a href="Campaign-guide.html#20-battle-replays-1278-betas">20. Battle replays (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#21-ports-submarines-and-battle-groups-1278-betas">21. Ports, submarines and battle groups (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#22-changes-of-early-december-2026-betas-795-827">22. Changes of early December 2026 (betas 795-827)</a></li>
+<li><a href="Campaign-guide.html#23-your-own-music-1278-beta952">23. Your own music (1.2.78-beta.952)</a></li>
+<li><a href="Campaign-guide.html#24-ship-register-designs-for-sale-and-war-on-a-nation-that-gives-way-1278-beta953">24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)</a></li>
+<li><a href="Campaign-guide.html#25-oil-coal-and-the-fuel-market-1278-betas-968-976">25. Oil, coal and the fuel market (1.2.78 betas 968-976)</a></li>
+</ul>
+</li>
+<li>
+<a href="In-game-help.html">In-game help</a>
+<ul>
+<li><a href="In-game-help.html#1-iron-admiral---what-is-different">1. Iron Admiral - what is different</a></li>
+<li><a href="In-game-help.html#2-battle-ai---how-the-enemy-fights">2. Battle AI - how the enemy fights</a></li>
+<li><a href="In-game-help.html#3-your-ships-in-battle">3. Your ships in battle</a></li>
+<li><a href="In-game-help.html#4-crews-surrender-and-prizes">4. Crews, surrender and prizes</a></li>
+<li><a href="In-game-help.html#5-campaign-ai-and-diplomacy">5. Campaign AI and diplomacy</a></li>
+<li><a href="In-game-help.html#6-minor-nations-and-conquest">6. Minor nations and conquest</a></li>
+<li><a href="In-game-help.html#7-treasury-crisis">7. Treasury crisis</a></li>
+<li><a href="In-game-help.html#8-inflation-credit-and-growth">8. Inflation, credit and growth</a></li>
+<li><a href="In-game-help.html#9-series-production---how-to-order-ships">9. Series production - how to order ships</a></li>
+<li><a href="In-game-help.html#10-research-ships-and-technology">10. Research, ships and technology</a></li>
+<li><a href="In-game-help.html#11-treasury-panel-reports-and-settings">11. Treasury panel, reports and settings</a></li>
+<li><a href="In-game-help.html#12-fog-of-war">12. Fog of war</a></li>
+<li><a href="In-game-help.html#13-custom-battles-where-the-ships-come-from">13. Custom battles: where the ships come from</a></li>
+<li><a href="In-game-help.html#14-division-orders-in-battle">14. Division orders in battle</a></li>
+<li><a href="In-game-help.html#15-ballistics-from-physics-and-technology">15. Ballistics from physics and technology</a></li>
+<li><a href="In-game-help.html#16-occupied-lands---decisions">16. Occupied lands - decisions</a></li>
+<li><a href="In-game-help.html#17-lost-territory">17. Lost territory</a></li>
+<li><a href="In-game-help.html#18-technology-diffusion-and-catch-up">18. Technology diffusion and catch-up</a></li>
+<li><a href="In-game-help.html#19-the-ais-ship-designs">19. The AI's ship designs</a></li>
+<li><a href="In-game-help.html#20-ship-trade-and-refits-for-buyers">20. Ship trade and refits for buyers</a></li>
+<li><a href="In-game-help.html#21-ai-divisions-in-battle---spacing-and-doctrine">21. AI divisions in battle - spacing and doctrine</a></li>
+<li><a href="In-game-help.html#22-torpedo-settings-and-targets-in-battle">22. Torpedo settings and targets in battle</a></li>
+<li><a href="In-game-help.html#23-air-strikes-and-naval-aviation">23. Air strikes and naval aviation</a></li>
+<li><a href="In-game-help.html#24-your-designs-and-their-service-record">24. Your designs and their service record</a></li>
+<li><a href="In-game-help.html#25-shared-designs-exchange-and-your-name">25. Shared designs exchange and your name</a></li>
+</ul>
+</li>
+<li>
+<a href="Naval-aviation.html">Naval aviation</a>
+<ul>
+<li><a href="Naval-aviation.html#spotting-aircraft">Spotting aircraft</a></li>
+<li><a href="Naval-aviation.html#air-strikes-in-the-campaign">Air strikes in the campaign</a></li>
+<li><a href="Naval-aviation.html#dive-bombers">Dive bombers</a></li>
+<li><a href="Naval-aviation.html#aircraft-and-anti-aircraft-fire-in-battle">Aircraft and anti-aircraft fire in battle</a></li>
+<li><a href="Naval-aviation.html#pilots-training-and-aces-beta439">Pilots, training and aces (beta.439)</a></li>
+<li><a href="Naval-aviation.html#budget-and-number-of-aircraft-beta108">Budget and number of aircraft (beta.108)</a></li>
+<li><a href="Naval-aviation.html#carriers-as-ships">Carriers as ships</a></li>
+<li><a href="Naval-aviation.html#carrier-designer-and-mount-places-betas-863-872">Carrier designer and mount places (betas 863-872)</a></li>
+<li><a href="Naval-aviation.html#changes-of-early-december-2026-betas-795-828">Changes of early December 2026 (betas 795-828)</a></li>
+<li><a href="Naval-aviation.html#screenshots">Screenshots</a></li>
+<li><a href="Naval-aviation.html#switches">Switches</a></li>
+</ul>
+</li>
+<li>
+<a href="Penetration-table.html">Penetration table</a>
+<ul>
+<li><a href="Penetration-table.html#measured-in-battle">Measured in battle</a></li>
+<li><a href="Penetration-table.html#torpedoes">Torpedoes</a></li>
+</ul>
+</li>
+<li>
+<a href="Torpedo-table.html">Torpedo table</a>
+<ul>
+<li><a href="Torpedo-table.html#measured-in-battle">Measured in battle</a></li>
+</ul>
+</li>
+<li>
+<a href="Armour-layers.html">Armour layers</a>
+<ul>
+<li><a href="Armour-layers.html#the-question">The question</a></li>
+<li><a href="Armour-layers.html#what-the-game-says-today">What the game says today</a></li>
+<li><a href="Armour-layers.html#what-history-says">What history says</a></li>
+<li><a href="Armour-layers.html#where-layers-do-pay">Where layers do pay</a></li>
+<li><a href="Armour-layers.html#historical-schemes">Historical schemes</a></li>
+<li><a href="Armour-layers.html#what-i-am-preparing-not-in-the-game-yet">What I am preparing (not in the game yet)</a></li>
+</ul>
+</li>
+<li>
+<a href="Immune-zone.html">Immune zone</a>
+<ul>
+<li><a href="Immune-zone.html#why-there-is-a-zone-at-all">Why there is a zone at all</a></li>
+<li><a href="Immune-zone.html#where-you-see-it-in-the-game">Where you see it in the game</a></li>
+<li><a href="Immune-zone.html#what-the-ai-does-with-it">What the AI does with it</a></li>
+<li><a href="Immune-zone.html#how-to-use-it">How to use it</a></li>
+<li><a href="Immune-zone.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Historical-classes.html">Historical classes</a>
+<ul>
+<li><a href="Historical-classes.html#summary-by-navy">Summary by navy</a></li>
+<li><a href="Historical-classes.html#how-close-the-designs-are">How close the designs are</a></li>
+<li><a href="Historical-classes.html#austria-hungary">Austria-Hungary</a></li>
+<li><a href="Historical-classes.html#china">China</a></li>
+<li><a href="Historical-classes.html#france">France</a></li>
+<li><a href="Historical-classes.html#germany">Germany</a></li>
+<li><a href="Historical-classes.html#greece">Greece</a></li>
+<li><a href="Historical-classes.html#italy">Italy</a></li>
+<li><a href="Historical-classes.html#japan">Japan</a></li>
+<li><a href="Historical-classes.html#netherlands">Netherlands</a></li>
+<li><a href="Historical-classes.html#portugal">Portugal</a></li>
+<li><a href="Historical-classes.html#russia">Russia</a></li>
+<li><a href="Historical-classes.html#scandinavia">Scandinavia</a></li>
+<li><a href="Historical-classes.html#spain">Spain</a></li>
+<li><a href="Historical-classes.html#united-kingdom">United Kingdom</a></li>
+<li><a href="Historical-classes.html#united-states">United States</a></li>
+<li><a href="Historical-classes.html#not-in-the-pack-yet">Not in the pack yet</a></li>
+</ul>
+</li>
+<li>
+<a href="Gallery.html">Gallery</a>
+<ul>
+<li><a href="Gallery.html#naval-aviation">Naval aviation</a></li>
+<li><a href="Gallery.html#surface-actions">Surface actions</a></li>
+<li><a href="Gallery.html#interface">Interface</a></li>
+<li><a href="Gallery.html#from-the-players">From the players</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>About the mod</strong></p>
+<ul>
+<li><a href="Feature-overview.html">Feature overview</a></li>
+<li>
+<a href="Differences-from-vanilla.html">Differences from vanilla</a>
+<ul>
+<li><a href="Differences-from-vanilla.html#content">Content</a></li>
+<li><a href="Differences-from-vanilla.html#battle-ballistics-accuracy-damage">Battle: ballistics, accuracy, damage</a></li>
+<li><a href="Differences-from-vanilla.html#battle-ai-and-orders">Battle: AI and orders</a></li>
+<li><a href="Differences-from-vanilla.html#campaign">Campaign</a></li>
+<li><a href="Differences-from-vanilla.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Differences-from-DIP.html">Differences from DIP</a>
+<ul>
+<li><a href="Differences-from-DIP.html#what-i-keep-from-dip">What I keep from DIP</a></li>
+<li><a href="Differences-from-DIP.html#ballistics-accuracy-and-damage">Ballistics, accuracy and damage</a></li>
+<li><a href="Differences-from-DIP.html#ship-weights-and-designs">Ship weights and designs</a></li>
+<li><a href="Differences-from-DIP.html#ai-and-orders-in-battle">AI and orders in battle</a></li>
+<li><a href="Differences-from-DIP.html#campaign-economy-and-politics">Campaign, economy and politics</a></li>
+<li><a href="Differences-from-DIP.html#naval-aviation">Naval aviation</a></li>
+<li><a href="Differences-from-DIP.html#submarines-and-mines">Submarines and mines</a></li>
+<li><a href="Differences-from-DIP.html#armour-and-survivability">Armour and survivability</a></li>
+<li><a href="Differences-from-DIP.html#battle-presentation-and-weather">Battle presentation and weather</a></li>
+<li><a href="Differences-from-DIP.html#campaign-additions-in-the-beta">Campaign additions in the beta</a></li>
+<li><a href="Differences-from-DIP.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Differences-from-SMS.html">Differences from SMS</a>
+<ul>
+<li><a href="Differences-from-SMS.html#ship-design">Ship design</a></li>
+<li><a href="Differences-from-SMS.html#battle-ai-and-orders">Battle AI and orders</a></li>
+<li><a href="Differences-from-SMS.html#damage-and-crews">Damage and crews</a></li>
+<li><a href="Differences-from-SMS.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Development-plan.html">Development plan</a>
+<ul>
+<li><a href="Development-plan.html#now-beta">Now (beta)</a></li>
+<li><a href="Development-plan.html#next-in-this-order">Next, in this order</a></li>
+<li><a href="Development-plan.html#later">Later</a></li>
+<li><a href="Development-plan.html#the-rule-behind-the-historical-overhaul">The rule behind the historical overhaul</a></li>
+<li><a href="Development-plan.html#how-the-plan-is-tested">How the plan is tested</a></li>
+</ul>
+</li>
+<li><a href="Changelog-EN.html">Changelog EN</a></li>
+<li><a href="Changelog-PL.html">Changelog PL</a></li>
+</ul>
+<p><strong>Community</strong></p>
+<ul>
+<li>
+<a href="Shared-designs.html">Shared designs exchange</a>
+<ul>
+<li><a href="Shared-designs.html#how-it-works">How it works</a></li>
+<li><a href="Shared-designs.html#what-it-changes-in-the-game">What it changes in the game</a></li>
+<li><a href="Shared-designs.html#privacy">Privacy</a></li>
+<li><a href="Shared-designs.html#order-of-designs">Order of designs</a></li>
+</ul>
+</li>
+<li>
+<a href="Help-wanted.html">Help wanted</a>
+<ul>
+<li><a href="Help-wanted.html#what-would-help-most">What would help most</a></li>
+<li><a href="Help-wanted.html#how-it-works">How it works</a></li>
+</ul>
+</li>
+<li>
+<a href="Licence.html">Licence</a>
+<ul>
+<li><a href="Licence.html#how-to-contribute">How to contribute</a></li>
+<li><a href="Licence.html#terms-for-contributions">Terms for contributions</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>More</strong></p>
+<ul>
+<li>
+<a href="Changes-5-November-2026.html">Changes of 5 November 2026</a>
+<ul>
+<li><a href="Changes-5-November-2026.html#naval-aviation-and-anti-aircraft-fire">Naval aviation and anti-aircraft fire</a></li>
+<li><a href="Changes-5-November-2026.html#battle">Battle</a></li>
+<li><a href="Changes-5-November-2026.html#campaign-and-economy">Campaign and economy</a></li>
+<li><a href="Changes-5-November-2026.html#background-ship-design">Background ship design</a></li>
+<li><a href="Changes-5-November-2026.html#shared-designs-and-your-name">Shared designs and your name</a></li>
+<li><a href="Changes-5-November-2026.html#windows-and-settings">Windows and settings</a></li>
+<li><a href="Changes-5-November-2026.html#updates">Updates</a></li>
+<li><a href="Changes-5-November-2026.html#tried-and-withdrawn">Tried and withdrawn</a></li>
+</ul>
+</li>
+<li>
+<a href="Citadel.html">Citadel: armour, buoyancy and bulkheads</a>
+<ul>
+<li><a href="Citadel.html#what-the-citadel-is">What the citadel is</a></li>
+<li><a href="Citadel.html#where-the-citadel-is-designer">Where the citadel is (designer)</a></li>
+<li><a href="Citadel.html#how-shells-get-in---penetration">How shells get in - penetration</a></li>
+<li><a href="Citadel.html#reserve-of-buoyancy">Reserve of buoyancy</a></li>
+<li><a href="Citadel.html#transverse-bulkheads">Transverse bulkheads</a></li>
+<li><a href="Citadel.html#longitudinal-bulkheads---list-and-capsizing">Longitudinal bulkheads - list and capsizing</a></li>
+<li><a href="Citadel.html#what-this-means-for-designs">What this means for designs</a></li>
+<li><a href="Citadel.html#assumptions">Assumptions</a></li>
+</ul>
+</li>
+<li>
+<a href="Credits.html">Credits</a>
+<ul>
+<li><a href="Credits.html#design-packs">Design packs</a></li>
+<li><a href="Credits.html#mods-iron-admiral-builds-on">Mods Iron Admiral builds on</a></li>
+<li><a href="Credits.html#players">Players</a></li>
+</ul>
+</li>
+<li>
+<a href="Design-ranking.html">Design ranking</a>
+<ul>
+<li><a href="Design-ranking.html#in-numbers">In numbers</a></li>
+<li><a href="Design-ranking.html#best-of-each-type">Best of each type</a></li>
+<li><a href="Design-ranking.html#most-ships-lost">Most ships lost</a></li>
+<li><a href="Design-ranking.html#how-to-get-your-design-here">How to get your design here</a></li>
+</ul>
+</li>
+<li>
+<a href="Hit-model.html">How a shell finds its way into a ship</a>
+<ul>
+<li><a href="Hit-model.html#the-gun">The gun</a></li>
+<li><a href="Hit-model.html#the-flight">The flight</a></li>
+<li><a href="Hit-model.html#the-impact">The impact</a></li>
+<li><a href="Hit-model.html#the-citadel">The citadel</a></li>
+<li><a href="Hit-model.html#after-the-hit">After the hit</a></li>
+<li><a href="Hit-model.html#for-everyone">For everyone</a></li>
+</ul>
+</li>
+<li>
+<a href="Performance.html">Frame rate - what costs what</a>
+<ul>
+<li><a href="Performance.html#measured-cost-of-the-mods-effects">Measured cost of the mod's effects</a></li>
+<li><a href="Performance.html#game-settings-that-help">Game settings that help</a></li>
+<li><a href="Performance.html#mod-settings-f10">Mod settings (F10)</a></li>
+</ul>
+</li>
+<li>
+<a href="ReShade-guide.html">ReShade with Iron Admiral</a>
+<ul>
+<li><a href="ReShade-guide.html#1-what-the-game-uses">1. What the game uses</a></li>
+<li><a href="ReShade-guide.html#2-installation">2. Installation</a></li>
+<li><a href="ReShade-guide.html#3-depth-buffer---required-for-every-depth-effect">3. Depth buffer - required for every depth effect</a></li>
+<li><a href="ReShade-guide.html#4-iron-admiral-already-draws-these---do-not-double-them">4. Iron Admiral already draws these - do not double them</a></li>
+<li><a href="ReShade-guide.html#5-a-tested-preset">5. A tested preset</a></li>
+<li><a href="ReShade-guide.html#6-frame-rate">6. Frame rate</a></li>
+<li><a href="ReShade-guide.html#7-known-effects-on-the-interface">7. Known effects on the interface</a></li>
+</ul>
+</li>
+<li>
+<a href="Running-Iron-Admiral-on-macOS.html">Running Iron Admiral on macOS with Apple Silicon</a>
+<ul>
+<li><a href="Running-Iron-Admiral-on-macOS.html#mac-setup-010--experimental-preview">Mac Setup 0.1.0 • experimental preview</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#manual-installation">Manual installation</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#tested-versions">Tested versions</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#1-set-up-windows-steam">1. Set up Windows Steam</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#2-update-the-wrappers-graphics-libraries">2. Update the wrapper's graphics libraries</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#3-install-the-windows-dependencies">3. Install the Windows dependencies</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#4-load-melonloader">4. Load MelonLoader</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#5-install-or-update-iron-admiral">5. Install or update Iron Admiral</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#6-launch-and-verify">6. Launch and verify</a></li>
+<li><a href="Running-Iron-Admiral-on-macOS.html#troubleshooting-and-rollback">Troubleshooting and rollback</a></li>
+</ul>
+</li>
+<li>
+<a href="Videos.html">Videos</a>
+<ul>
+<li><a href="Videos.html#installation-guide">Installation guide</a></li>
+<li><a href="Videos.html#carrier-designer-7-december-2026">Carrier designer, 7 December 2026</a></li>
+<li><a href="Videos.html#naval-aviation-6-november-2026">Naval aviation, 6 November 2026</a></li>
+<li><a href="Videos.html#surface-actions-6-november-2026">Surface actions, 6 November 2026</a></li>
+<li><a href="Videos.html#what-you-see-in-the-videos">What you see in the videos</a></li>
+</ul>
+</li>
+</ul>
+<p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
+</nav><main><div class="markdown-heading"><h1 class="heading-element">Running Iron Admiral on macOS with Apple Silicon</h1><a id="running-iron-admiral-on-macos-with-apple-silicon" class="anchor" aria-label="Permalink: Running Iron Admiral on macOS with Apple Silicon" href="#running-iron-admiral-on-macos-with-apple-silicon"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1016 (DIP_GG_Fixes 1.11.2289). Mac launch tested on stable 1.2.77.10, 16 December 2026.</em></p>
+<p>This guide covers the Windows Steam edition of <strong>Ultimate Admiral: Dreadnoughts (UAD)</strong> with <strong>Iron Admiral</strong>. Sikarugir packages Wine, Windows Steam and the game in a Mac app. Apple's D3DMetal translates the game's Direct3D 11 graphics calls to Metal.</p>
+<p><strong>Tested result</strong> — The game reached the main menu on macOS Tahoe 26.6.2. The game process loaded D3DMetal 4.0 beta 4, and MelonLoader reported Iron Admiral 1.2.77.10. Large battles and long campaigns have not been tested.</p>
+<div class="markdown-heading"><h2 class="heading-element">Mac Setup 0.1.0 • experimental preview</h2><a id="mac-setup-010--experimental-preview" class="anchor" aria-label="Permalink: Mac Setup 0.1.0 • experimental preview" href="#mac-setup-010--experimental-preview"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><strong><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases/download/v1.2.77.10/Iron-Admiral-Mac-Setup-0.1.0.dmg">Download Iron Admiral Mac Setup for Apple Silicon (.dmg, 1.1 MB)</a></strong> · <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases/tag/v1.2.77.10">Release files</a> · <a href="#tested-versions">Manual setup</a></p>
+<blockquote>
+<p><strong>Back up your campaign saves before testing.</strong> An older campaign crashed during loading on a separate setup using Iron Admiral 1.2.78-beta.1016 and MelonLoader 0.7.3. That setup reached the main menu first. The cause is unknown. This installer uses stable <strong>1.2.77.10</strong> and <strong>MelonLoader 0.6.6</strong>. Loading existing campaigns is unverified on this combination too. Use an empty slot for testing and take care with Steam Cloud.</p>
+</blockquote>
+<p>Use Setup for a <strong>new installation</strong>. It creates <code>~/Applications/Iron Admiral Mac.app</code> and leaves other wrappers in place. If UAD already works in another wrapper, the manual update instructions in step 5 below let you keep that Steam session.</p>
+<p><strong>Requirements</strong> — Apple Silicon, macOS 15 or later, <a href="https://support.apple.com/en-us/102527" rel="nofollow">Rosetta</a>, internet access and your own <a href="https://store.steampowered.com/app/1069660/" rel="nofollow">Steam copy of UAD</a>. Allow about 20 GB of free space. You need to sign in to Windows Steam in the new wrapper. Enter credentials only in Steam.</p>
+<div class="markdown-heading"><h3 class="heading-element">First installation</h3><a id="first-installation" class="anchor" aria-label="Permalink: First installation" href="#first-installation"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ol>
+<li>Download the disk image. The app has an ad hoc signature and <strong>is not notarized by Apple</strong>. macOS may block it. Review <a href="https://support.apple.com/en-us/102445" rel="nofollow">Apple's security guidance</a> and verify the download before deciding whether to run it. You can inspect the source inside the DMG or use the manual guide below. Keep Gatekeeper and SIP enabled.</li>
+<li>Drag <strong>Iron Admiral Setup</strong> to Applications and eject the disk image. Quit all Wine apps and keep them closed during installation. Open <strong>Iron Admiral Setup</strong> and click <strong>Install</strong>. The first run can take several minutes.</li>
+<li>
+<strong>Base game.</strong> Click <strong>Open Windows Steam</strong>, sign in and install UAD in the default Windows Steam library. Start UAD once. At the main menu, quit UAD, choose <strong>Steam → Exit</strong> in Windows Steam and wait for the wrapper to close.</li>
+<li>
+<strong>MelonLoader.</strong> Reopen <strong>Iron Admiral Setup</strong>, choose <strong>Continue</strong>, then <strong>Launch UAD</strong>. Let MelonLoader generate its files with internet access. At the main menu quit UAD and exit Windows Steam again.</li>
+<li>
+<strong>Iron Admiral.</strong> Reopen <strong>Iron Admiral Setup</strong> and click <strong>Continue</strong> to install the mod. Choose <strong>Play</strong>. For future sessions, double-click <strong>Iron Admiral Mac.app</strong> in your user's Applications folder. Check the log as described in step 6 below.</li>
+</ol>
+<p>Setup downloads the <a href="https://github.com/Sikarugir-App/Template/releases/tag/v1.0">Sikarugir template</a> (1.0.31, including D3DMetal 4.0 beta 4), <a href="https://github.com/Sikarugir-App/Engines/releases/tag/v1.0">Wine engine</a> (WS12WineSikarugir11.0_1), Microsoft runtimes, Windows Steam, MelonLoader and Iron Admiral from their publishers. Each download is checked against a pinned SHA-256 digest. The game, account files and saves are excluded. Review upstream terms before installation. Use on Apple hardware for personal, non-commercial evaluation.</p>
+<p><strong>Download SHA-256</strong></p>
+<pre lang="text"><code>96dc2d35f1c061538f16e93ab60aec501ca7204e06dbb5acde2f21f3fcad5c6a
+</code></pre>
+<p><strong>What was tested.</strong> The clean wrapper, runtime installers and Steam installation were tested locally. Loader and mod file placement were tested with a simulated game folder. A separate existing wrapper reached the main menu. A full fresh installation through Steam sign-in, campaign loading and battles has not been verified.</p>
+<p><strong>If Setup stops</strong>, quit other Wine apps, wait for their processes to close and reopen Setup. Check <code>~/Library/Application Support/Iron Admiral Mac Setup/setup.log</code>. If a publisher changes a file, Setup stops on a checksum mismatch. Use an updated installer or the manual guide. Reopening Setup after installation checks the latest stable version on GitHub without applying it. Never share your entire wrapper or unredacted account files.</p>
+<div class="markdown-heading"><h2 class="heading-element">Manual installation</h2><a id="manual-installation" class="anchor" aria-label="Permalink: Manual installation" href="#manual-installation"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element">Tested versions</h2><a id="tested-versions" class="anchor" aria-label="Permalink: Tested versions" href="#tested-versions"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Version or setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mac</td>
+<td>Apple Silicon, macOS 26.6.2</td>
+</tr>
+<tr>
+<td>Wine engine</td>
+<td>Sikarugir Wine 11.0</td>
+</tr>
+<tr>
+<td>Graphics</td>
+<td>Apple GPTK 4.0 beta 4, D3DMetal enabled, DXVK disabled</td>
+</tr>
+<tr>
+<td>Windows runtimes</td>
+<td>.NET Desktop Runtime 6.0.36 x64 and Visual C++ Redistributable x64</td>
+</tr>
+<tr>
+<td>Mod loader</td>
+<td>MelonLoader 0.6.6 x64</td>
+</tr>
+<tr>
+<td>Mod</td>
+<td>Iron Admiral 1.2.77.10, DIP_GG_Fixes 1.11.8654, TweaksAndFixes 3.21.1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Use MelonLoader 0.6.6 for this setup.</strong> The separate beta test with 0.7.3 is described above. Microsoft has <a href="https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core" rel="nofollow">ended support for .NET 6</a>. This setup uses it for MelonLoader 0.6.6.</p>
+<div class="markdown-heading"><h2 class="heading-element">1. Set up Windows Steam</h2><a id="1-set-up-windows-steam" class="anchor" aria-label="Permalink: 1. Set up Windows Steam" href="#1-set-up-windows-steam"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><strong>Already playing UAD in Sikarugir?</strong> Keep your existing wrapper and Steam session. Skip to step 2. If you only want to update Iron Admiral on a working installation, skip to step 5.</p>
+<ol>
+<li>Install <a href="https://github.com/Sikarugir-App/Creator/releases">Sikarugir Creator</a> and create a wrapper with the Wine 11.0 engine. This guide calls it <code>Iron Admiral.app</code>.</li>
+<li>Enable <strong>D3DMetal</strong> and disable <strong>DXVK</strong> in the wrapper settings.</li>
+<li>Run the <a href="https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe" rel="nofollow">Windows Steam installer</a> inside the wrapper. Sign in and install <a href="https://store.steampowered.com/app/1069660/" rel="nofollow">Ultimate Admiral: Dreadnoughts</a>.</li>
+<li>Launch the unmodded game once. Exit the game and use <strong>Steam → Exit</strong> in Windows Steam.</li>
+</ol>
+<p>The tested setup uses Windows Steam inside Wine. You can keep the macOS Steam client installed. Running the game through macOS Steam alone has not been verified.</p>
+<div class="markdown-heading"><h2 class="heading-element">2. Update the wrapper's graphics libraries</h2><a id="2-update-the-wrappers-graphics-libraries" class="anchor" aria-label="Permalink: 2. Update the wrapper's graphics libraries" href="#2-update-the-wrappers-graphics-libraries"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Quit the wrapper before changing files. Back up the wrapper and your saves first. Keep backups outside the app.</p>
+<ol>
+<li>Download <a href="https://developer.apple.com/games/game-porting-toolkit/" rel="nofollow">Game Porting Toolkit from Apple</a> and mount <strong>Evaluation environment for Windows games 4.0 beta 4</strong>. Check the included Read Me for your release.</li>
+<li>In Finder, right-click the wrapper and choose <strong>Show Package Contents</strong>. Open <code>Contents/SharedSupport/renderer/d3dmetal/</code>. If that directory is missing, stop and check the wrapper version.</li>
+<li>Copy the original <code>external</code> and <code>wine</code> directories to a backup folder. Keep the originals in place for the merge.</li>
+<li>Merge the contents of the mounted image's <code>redist/lib/</code> into the wrapper's <code>d3dmetal/</code> directory. Replace matching files and preserve unrelated files. Avoid creating an extra <code>lib</code> directory.</li>
+</ol>
+<p>For the exact app name and location used here, run this in Terminal <strong>after making the backup</strong>. Change the first line if your app lives elsewhere.</p>
+<div class="highlight highlight-source-shell"><pre>app=<span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$HOME</span>/Applications/Iron Admiral.app<span class="pl-pds">"</span></span>
+src=<span class="pl-s"><span class="pl-pds">"</span>/Volumes/Evaluation environment for Windows games 4.0 beta 4/redist/lib<span class="pl-pds">"</span></span>
+dst=<span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$app</span>/Contents/SharedSupport/renderer/d3dmetal<span class="pl-pds">"</span></span>
+<span class="pl-k">if</span> [ <span class="pl-k">-d</span> <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$src</span>/external/D3DMetal.framework<span class="pl-pds">"</span></span> ] <span class="pl-k">&amp;&amp;</span> [ <span class="pl-k">-d</span> <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$src</span>/wine<span class="pl-pds">"</span></span> ] <span class="pl-k">&amp;&amp;</span>
+   [ <span class="pl-k">-d</span> <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$dst</span>/external<span class="pl-pds">"</span></span> ] <span class="pl-k">&amp;&amp;</span> [ <span class="pl-k">-d</span> <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$dst</span>/wine<span class="pl-pds">"</span></span> ]<span class="pl-k">;</span> <span class="pl-k">then</span>
+  ditto <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$src</span><span class="pl-pds">"</span></span> <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$dst</span><span class="pl-pds">"</span></span> <span class="pl-k">&amp;&amp;</span>
+  plutil -extract CFBundleShortVersionString raw <span class="pl-s"><span class="pl-pds">"</span><span class="pl-smi">$dst</span>/external/D3DMetal.framework/Resources/Info.plist<span class="pl-pds">"</span></span>
+<span class="pl-k">else</span>
+  <span class="pl-c1">echo</span> <span class="pl-s"><span class="pl-pds">"</span>Check the mounted image and wrapper paths. No files copied.<span class="pl-pds">"</span></span>
+<span class="pl-k">fi</span></pre></div>
+<p>The expected result is <code>4.0b4</code>. This checks the installed framework version. SIP and Gatekeeper stayed enabled throughout testing.</p>
+<div class="markdown-heading"><h2 class="heading-element">3. Install the Windows dependencies</h2><a id="3-install-the-windows-dependencies" class="anchor" aria-label="Permalink: 3. Install the Windows dependencies" href="#3-install-the-windows-dependencies"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Run both Windows installers <strong>inside the same wrapper as UAD</strong>. Skip any components already installed there.</p>
+<ul>
+<li>
+<a href="https://dotnet.microsoft.com/en-us/download/dotnet/6.0" rel="nofollow">.NET Desktop Runtime 6.0.36</a> — choose Windows x64 under Desktop Runtime.</li>
+<li><a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" rel="nofollow">Microsoft Visual C++ Redistributable x64</a></li>
+</ul>
+<div class="markdown-heading"><h2 class="heading-element">4. Load MelonLoader</h2><a id="4-load-melonloader" class="anchor" aria-label="Permalink: 4. Load MelonLoader" href="#4-load-melonloader"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ol>
+<li>In Windows Steam, right-click UAD and select <strong>Manage → Browse local files</strong>. From Finder, the default path inside the wrapper is <code>Contents/SharedSupport/prefix/drive_c/Program Files (x86)/Steam/steamapps/common/Ultimate Admiral Dreadnoughts/</code>. The game folder contains <code>Ultimate Admiral Dreadnoughts.exe</code>. Quit Windows Steam before editing files.</li>
+<li>Download <code>MelonLoader.x64.zip</code> from <a href="https://github.com/LavaGang/MelonLoader/releases/tag/v0.6.6">MelonLoader 0.6.6</a>. Extract its contents directly into the game folder. Both <code>version.dll</code> and the <code>MelonLoader</code> folder should sit beside the game executable.</li>
+<li>Add the following line to <strong>CLI Custom Commands</strong> in Sikarugir. If you already set <code>WINEDLLOVERRIDES</code>, append <code>version=n,b</code> to the existing value, separated by a semicolon.</li>
+</ol>
+<div class="highlight highlight-source-shell"><pre><span class="pl-k">export</span> WINEDLLOVERRIDES=<span class="pl-s"><span class="pl-pds">"</span>version=n,b<span class="pl-pds">"</span></span></pre></div>
+<p>Start UAD with internet access. Allow several minutes for MelonLoader to generate support files. Once the main menu appears, quit the game.</p>
+<div class="markdown-heading"><h2 class="heading-element">5. Install or update Iron Admiral</h2><a id="5-install-or-update-iron-admiral" class="anchor" aria-label="Permalink: 5. Install or update Iron Admiral" href="#5-install-or-update-iron-admiral"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ol>
+<li>Back up your campaign saves. Move the current <code>Mods</code> folder, if present, outside the game directory.</li>
+<li>Download the <strong>Mods Only</strong> archive from the <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases/tag/v1.2.77.10">tested release</a>. For newer builds, check the <a href="Installation.html">current installation notes</a>.</li>
+<li>Place the extracted <code>Mods</code> folder beside the game executable. Check the layout below. A nested <code>Mods/Mods/</code> directory prevents correct loading.</li>
+</ol>
+<pre lang="text"><code>Ultimate Admiral Dreadnoughts/
+├── Ultimate Admiral Dreadnoughts.exe
+├── version.dll
+├── MelonLoader/
+└── Mods/
+    ├── DIP_GG_Fixes.dll
+    ├── TweaksAndFixes.dll
+    └── IRON_ADMIRAL_VERSION.txt
+</code></pre>
+<div class="markdown-heading"><h2 class="heading-element">6. Launch and verify</h2><a id="6-launch-and-verify" class="anchor" aria-label="Permalink: 6. Launch and verify" href="#6-launch-and-verify"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>To launch UAD by double-clicking the wrapper, use these Sikarugir settings for a default Steam installation.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Program Name and Path</td>
+<td><code>/Program Files (x86)/Steam/Steam.exe</code></td>
+</tr>
+<tr>
+<td>Program Flags</td>
+<td><code>-applaunch 1069660</code></td>
+</tr>
+</tbody>
+</table>
+<p>Double-click the app in Finder. Steam starts inside Wine and launches UAD. Open <code>MelonLoader/Latest.log</code> in the game folder and check the timestamp. Look for <code>MelonLoader v0.6.6</code>, <code>TAF-3.21.1</code> and the <code>DIP_GG_Fixes</code> update line. For the tested release, the installed and loaded DIP_GG_Fixes versions should both read <code>1.11.8654</code>.</p>
+<div class="markdown-heading"><h2 class="heading-element">Troubleshooting and rollback</h2><a id="troubleshooting-and-rollback" class="anchor" aria-label="Permalink: Troubleshooting and rollback" href="#troubleshooting-and-rollback"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>
+<strong>Steam runs without a window.</strong> Quit the wrapper completely and double-click it in Finder. This worked on the test Mac. Disabling the Steam browser sandbox did not help.</li>
+<li>
+<strong>No new MelonLoader log.</strong> Check the location of <code>version.dll</code>, the Wine override and the Windows x64 Desktop Runtime in the same wrapper.</li>
+<li>
+<strong>MelonLoader starts without Iron Admiral.</strong> Check that both mod DLLs are directly inside <code>Mods</code>.</li>
+<li>
+<strong>Problems after updating.</strong> Quit the game and wrapper. Move the new folders aside and restore the original folders from backup. Restore saves only if needed. Keep a copy of newer saves before replacing them.</li>
+</ul>
+</main></div></body></html>
