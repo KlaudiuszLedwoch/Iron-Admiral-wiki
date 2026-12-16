@@ -118,6 +118,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1015</p>
 <ul>
 <li><a href="Naval-aviation.html#spotting-aircraft">Spotting aircraft</a></li>
 <li><a href="Naval-aviation.html#air-strikes-in-the-campaign">Air strikes in the campaign</a></li>
+<li><a href="Naval-aviation.html#dive-bombers">Dive bombers</a></li>
 <li><a href="Naval-aviation.html#aircraft-and-anti-aircraft-fire-in-battle">Aircraft and anti-aircraft fire in battle</a></li>
 <li><a href="Naval-aviation.html#pilots-training-and-aces-beta439">Pilots, training and aces (beta.439)</a></li>
 <li><a href="Naval-aviation.html#budget-and-number-of-aircraft-beta108">Budget and number of aircraft (beta.108)</a></li>
@@ -360,7 +361,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1015</p>
 </ul>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><div class="markdown-heading"><h1 class="heading-element">Frame rate - what costs what</h1><a id="frame-rate---what-costs-what" class="anchor" aria-label="Permalink: Frame rate - what costs what" href="#frame-rate---what-costs-what"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Reference: Iron Admiral 1.2.78-beta.419, 18 November 2026. The same text is in the game's Help (Esc -&gt; Help -&gt; Iron Admiral - new mechanics -&gt; Frame rate).</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1015, 16 December 2026. The effect measurements below are from beta 419 (18 November 2026).</em></p>
 <div class="markdown-heading"><h2 class="heading-element">Measured cost of the mod's effects</h2><a id="measured-cost-of-the-mods-effects" class="anchor" aria-label="Permalink: Measured cost of the mod's effects" href="#measured-cost-of-the-mods-effects"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>The same battle of 6 ships at 3840x2160, each group of Iron Admiral effects switched on alone (frame rate from the third minute of the battle):</p>
 <table>
@@ -420,10 +421,11 @@ stable 1.2.77.10 / beta 1.2.78-beta.1015</p>
 <li>mod effects off (hull foam, wake, mist, fire glow and others)</li>
 <li>shadows at half distance</li>
 <li>no shadows</li>
-<li>less detail far away, no anti-aliasing</li>
+<li>less detail far away</li>
 <li>the 3D scene drawn at 1920x1080</li>
 <li>the 3D scene drawn at 1280x720</li>
 </ol>
+<p>Your anti-aliasing setting is never changed (since beta 795). Steps 6 and 7 are used only where the graphics API supports dynamic resolution; with DirectX 11 they are skipped, and the log says so.</p>
 <p>The order tiles, squadron cards, labels and windows of the mod are drawn on top at full resolution and stay sharp. Above the upper value (60 fps) for 12 s it steps back up. A step that gives no frames is skipped (resolution steps when the processor is the limit, effect steps when the graphics card is). Everything returns when the battle ends.</p>
 </li>
 <li>
@@ -434,6 +436,9 @@ stable 1.2.77.10 / beta 1.2.78-beta.1015</p>
 </li>
 <li>
 <p>Short of frames in a large battle: <strong>VisualHullFoam</strong> and <strong>VisualWake</strong> off give the most.</p>
+</li>
+<li>
+<p>Off by default since December 2026: <strong>VisualHullCaustic</strong> (light reflected from the water on the hull) and <strong>VisualSeaMist</strong> (the low haze above the wake).</p>
 </li>
 </ul>
 <p>Most of the processor time in a battle goes to the game itself - the number of ships and shells at once. Graphics settings change that only a little.</p>
