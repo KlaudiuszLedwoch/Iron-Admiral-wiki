@@ -2,7 +2,7 @@
 
 **Playing on an Apple Silicon Mac?** Follow the [Mac Setup preview and manual installation guide](Running-Iron-Admiral-on-macOS) for Sikarugir, Windows Steam and D3DMetal.
 
-_Reference: Iron Admiral 1.2.78-beta.1020 (DIP_GG_Fixes 1.11.2293) / stable 1.2.77.9, 15 November 2026._
+_Reference: Iron Admiral 1.2.78-beta.1021 (DIP_GG_Fixes 1.11.2294) / stable 1.2.77.9, 15 November 2026._
 
 Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam, Windows): MelonLoader 0.7.3, TweaksAndFixes 3.21.1, the DIP The Great Game 1.3.5 data with all changes, the DIP_GG_Fixes add-on and its source code. Close the game before installing. Internet access is needed during installation and on the first launch.
 
@@ -49,7 +49,7 @@ Use this when you already have MelonLoader 0.7.3 (0.6.6 also works), or the inst
 
 ## D. Updating
 
-- Current versions: stable **1.2.77.10**, beta **1.2.78-beta.1021**.
+- Current versions: stable **1.2.77.10**, beta **1.2.78-beta.1022**.
 - The game tells you when a newer version exists (in-game updater, F10 panel). The updater follows the line of the package you installed; the *Beta updates* switch in the F10 panel follows the beta line instead of the stable one.
 - By hand: install the new zip the same way; the installer backs up the previous Mods folder.
 - The beta is published only on [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (pre-release) and through the in-game updater, not on Nexus. See [Beta testing](Beta-testing).
