@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / In game help &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/In-game-help">this page on GitHub</a> &middot; <a href="In-game-help.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.77.10 / beta 1.2.78-beta.1030</p>
+stable 1.2.77.10 / beta 1.2.78-beta.1031</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -376,7 +376,7 @@ stable 1.2.77.10 / beta 1.2.78-beta.1030</p>
 </ul>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><div class="markdown-heading"><h1 class="heading-element">In-game help: Iron Admiral - new mechanics</h1><a id="in-game-help-iron-admiral---new-mechanics" class="anchor" aria-label="Permalink: In-game help: Iron Admiral - new mechanics" href="#in-game-help-iron-admiral---new-mechanics"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Reference: Iron Admiral 1.2.78-beta.1030 (DIP_GG_Fixes 1.11.2303) / stable 1.2.77.10, 22 December 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.78-beta.1031 (DIP_GG_Fixes 1.11.2304) / stable 1.2.77.10, 22 December 2026.</em></p>
 <p><em>This page mirrors the chapter <strong>Iron Admiral - new mechanics</strong> of the game's built-in Help (main menu / Esc -&gt; Help), 81 sections, as they stand in the newest beta. It is generated from <code>payload/Mods/help.csv</code> and <code>English.lng</code> in the <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">repository</a> at every release; a chapter added in a beta may not be in the stable line yet.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">1. Iron Admiral - what is different</h2><a id="1-iron-admiral---what-is-different" class="anchor" aria-label="Permalink: 1. Iron Admiral - what is different" href="#1-iron-admiral---what-is-different"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><em>Iron Admiral</em> extends DIP The Great Game with a campaign and battle AI add-on, a deeper economy and historical data changes. This chapter outlines the new mechanics so that you can use them; the full list with reasons is in CHANGELOG_EN.txt in the Mods folder.</p>
@@ -713,8 +713,8 @@ The same model applies to your ships and to the AI's. Every hit is written to th
 <li>in a campaign your nation has researched <em>Shipboard Catapult</em> (Naval Aviation); in a custom battle the battle is in 1922 or later.</li>
 </ul>
 <p>Smaller or older ships carry no aircraft.</p>
-<p><em>How you see it.</em> In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft circles on your side of the target, out of reach of its anti-aircraft guns. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.</p>
-<p><em>What it does.</em> While the aircraft is up it reports the fall of shot beyond what the ship's own control top can see. Hit chance rises from about 12 km and reaches its full bonus at about 18 km: +10% with the catapult, +25% once <em>Aerial Gunnery Spotting</em> is researched (in custom battles from 1925). There is no bonus at night or when no aircraft is up.</p>
+<p><em>How you see it.</em> In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft looks for the enemy: with no enemy known it searches ahead of the ship, 12-18 km out, several aircraft side by side; when your side sees an enemy it goes there and stays in touch; when your ship has a target it circles on your side of it, in poor visibility closer in and all the way round it, out of reach of its anti-aircraft guns; an enemy that is lost is looked for where it was last seen. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.</p>
+<p><em>What it does.</em> While the aircraft can see your ship's target it reports the fall of shot beyond what the ship's own control top can see. Hit chance rises from about 12 km and reaches its full bonus at about 18 km: +10% with the catapult, +25% once <em>Aerial Gunnery Spotting</em> is researched (in custom battles from 1925). There is no bonus at night, when no aircraft is up, or while the target is farther from the aircraft than it can see (up to 20 km, less in poor visibility).</p>
 <p><em>Switches.</em> F10 &gt; Battle AI: NavalAviationSpotting (183) turns the bonus on or off; NavalAviationSpotterPlanes (185) flies the aircraft (off = the bonus without the aircraft).</p>
 <div class="markdown-heading"><h2 class="heading-element">35. Dive bombers</h2><a id="35-dive-bombers" class="anchor" aria-label="Permalink: 35. Dive bombers" href="#35-dive-bombers"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Carrier strike waves include dive bombers where the nation flew them: the United States, Japan, Germany and Britain in the late 1930s, the other nations from 1936 with a small share. In a campaign the period follows your newest carrier aircraft type from the Naval Aviation technologies; in a custom battle it follows the battle year.</p>
@@ -895,7 +895,7 @@ The same model applies to your ships and to the AI's. Every hit is written to th
 [ON] Battleships and cruisers of a nation with the ship catapult launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), custom battles by the year (catapult 1922, spotting 1925)
 [OFF] No spotting aircraft - the hit chance does not depend on catapults and air spotting.</p>
 <p><em>#185 NavalAviationSpotterPlanes</em> (default ON)
-[ON] The spotting aircraft are flown - fired off the catapult before the main battery opens, circling on the own side of the target, back to the ship's wake at dusk, the spotting bonus counts only while the aircraft is up.
+[ON] The spotting aircraft are flown - fired off the catapult before the main battery opens, with no enemy known they search ahead of the ship, then they circle on your side of the ship's target, in poor visibility all the way round it, and at dusk they come back to the ship's wake. The spotting bonus counts only while the aircraft has the target in sight.
 [OFF] No spotting aircraft drawn - the spotting bonus applies without them.</p>
 <p><em>#186 NavalAviationAirRecon</em> (default ON)
 [ON] Aircraft in the air reconnoitre - an enemy ship near a spotting aircraft (up to the visibility, at most 20 km) or a torpedo aircraft (about 10 km) is seen by that side, in daylight.
