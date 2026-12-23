@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / In game help &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/In-game-help">this page on GitHub</a> &middot; <a href="In-game-help.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.1 / beta 1.2.78.1</p>
+stable 1.2.78.2 / beta 1.2.78.2</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -376,7 +376,7 @@ stable 1.2.78.1 / beta 1.2.78.1</p>
 </ul>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><div class="markdown-heading"><h1 class="heading-element">In-game help: Iron Admiral - new mechanics</h1><a id="in-game-help-iron-admiral---new-mechanics" class="anchor" aria-label="Permalink: In-game help: Iron Admiral - new mechanics" href="#in-game-help-iron-admiral---new-mechanics"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026.</em></p>
 <p><em>This page mirrors the chapter <strong>Iron Admiral - new mechanics</strong> of the game's built-in Help (main menu / Esc -&gt; Help), 81 sections, as they stand in the newest beta. It is generated from <code>payload/Mods/help.csv</code> and <code>English.lng</code> in the <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">repository</a> at every release; a chapter added in a beta may not be in the stable line yet.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">1. Iron Admiral - what is different</h2><a id="1-iron-admiral---what-is-different" class="anchor" aria-label="Permalink: 1. Iron Admiral - what is different" href="#1-iron-admiral---what-is-different"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><em>Iron Admiral</em> extends DIP The Great Game with a campaign and battle AI add-on, a deeper economy and historical data changes. This chapter outlines the new mechanics so that you can use them; the full list with reasons is in CHANGELOG_EN.txt in the Mods folder.</p>
@@ -469,9 +469,9 @@ stable 1.2.78.1 / beta 1.2.78.1</p>
 <p><em>Treasury panel</em> - press <em>F8</em> on the campaign map to show or hide it: inflation and its causes this month, what prices, interest, loan and savings mean for your monthly budget, your growth bonus, your credit rating, the series status of ships under construction and a table of the great powers.</p>
 <p><em>Finances window</em> - the Annual inflation and Inflation losses fields show the current figures.</p>
 <p><em>Monthly report</em> - a short treasury summary after each turn with warnings for important events. It can be switched off from the report itself.</p>
-<p><em>Updates</em> - at game start the mod checks for a newer version and offers a Download button; nothing is downloaded without your click.</p>
+<p><em>Updates</em> - at game start the mod checks for a newer version and offers a Download button; the new version is downloaded only after your click, or by itself if you switched that on (F10 227). Missing 3D models and ship designs shared by other players are downloaded at game start (F10 376, 319).</p>
 <p><em>Settings</em> - press <em>F10</em> anywhere in the game to open the mod settings panel: every new mechanic, grouped by battle AI, crews and prizes, campaign AI, economy, diplomacy and information, with an ON/OFF switch and a short description. A click applies and saves at once. Fine tuning of the numbers stays in UserData/MelonPreferences.cfg, section [DIP_GG_Fixes].</p>
-<p><em>Problem report</em> - F10, tab <em>Tools</em>, button <em>Create problem report</em>: one zip on your desktop with the logs, your mod settings and a check of your Mods folder. Attach it to your post when something goes wrong; the mod sends nothing by itself. Optional usage counters stay on your PC - the mod asks once at the first start.</p>
+<p><em>Problem report</em> - F10, tab <em>Tools</em>, button <em>Create problem report</em>: one zip on your desktop with the logs, your mod settings and a check of your Mods folder. Attach it to your post when something goes wrong; the mod does not send the report. Logs, ship designs and battle replays are sent only if you switched that on (F10 158, 637, 488). Optional usage counters stay on your PC - the mod asks once at the first start.</p>
 <p><em>Adding a report on GitHub</em> - 1. sign in at github.com (a free account is enough); 2. open github.com/KlaudiuszLedwoch/Iron-Admiral/issues (F10, Ministry of Spanners: <em>Open GitHub issues</em>) and pick the issue about your problem, or click <em>New issue</em>; 3. write what happened - nation, year, what you did and what you expected; 4. drag the report zip (or MelonLoader/Latest.log) from your desktop into the comment box, or click the attach line under it, and wait until the link to the file appears in the text; 5. click <em>Comment</em> (<em>Create</em> for a new issue). Files up to 25 MB. Nexus and Steam do not take files - attach them on GitHub and post the link there.</p>
 <div class="markdown-heading"><h2 class="heading-element">12. Fog of war</h2><a id="12-fog-of-war" class="anchor" aria-label="Permalink: 12. Fog of war" href="#12-fog-of-war"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><em>Strategic map.</em> Foreign task forces are shown only as well as your reconnaissance allows that month: era (wireless, direction finding, aircraft, radar), your reconnaissance technology and intelligence budget compared with the other powers, distance from your nearest port, and your own task forces nearby - a stationary group patrols a wider area, cruisers and destroyers act as scouts. A force you know well is drawn where it is; one known poorly is drawn in roughly the right place without a route; one nobody has found is not drawn at all.</p>
@@ -569,11 +569,11 @@ stable 1.2.78.1 / beta 1.2.78.1</p>
 <p><em>The best record is preferred.</em> A design with at least 3 battles and a score of 0.55 or more counts as proven and is taken before the historical classes; within each group the better record goes first (switch #181). Score = (won + half the draws + 1) / (battles + 2), less half the share of the class's ships sunk per battle; no record = 0.5.</p>
 <div class="markdown-heading"><h2 class="heading-element">25. Shared designs exchange and your name</h2><a id="25-shared-designs-exchange-and-your-name" class="anchor" aria-label="Permalink: 25. Shared designs exchange and your name" href="#25-shared-designs-exchange-and-your-name"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Ship designs made by players travel between all Iron Admiral players, together with their battle records and the names of their designers.</p>
-<p><em>How a design gets in</em> - switch on <em>Share logs</em> (F10, Ministry of Logs; the game also asks at start). Then each time you close the game your new shared designs and their battle record are sent to the author. Every file is signed and checked: a design must load and build in the game. Accepted designs are added to the exchange.</p>
+<p><em>How a design gets in</em> - switch on <em>Share logs</em> and <em>Share designs</em> (F10 158 and 637; the game also asks in the main menu). Then each design you save in the designer is sent to the author a few seconds later, and the battle record of your designs after each battle. Every file is signed and checked: a design must load and build in the game. Accepted designs and their records are published on GitHub and given to every player.</p>
 <p><em>How you get them</em> - at every game start the mod downloads the designs it does not have yet and adds them to your shared designs (F10: <em>DesignExchange</em>). No new beta is needed.</p>
-<p><em>Your name on your designs</em> - F10, Ministry of Logs: <em>ShareCreditName</em>. Type the name you want to be credited with (2-40 characters). Your designs then show <em>Designed by </em> above their service record, <em>by </em> in the ranking, and you are listed in CREDITS.txt. Without a name your designs carry your anonymous tester number (for example de7f29cb...). When you add a name later, your earlier designs are renamed too.</p>
+<p><em>Your name on your designs</em> - F10, Ministry of News, button <em>Name</em> at <em>Share logs</em> (158). Type the name you want to be credited with (2-40 characters). Your designs then show <em>Designed by </em> above their service record, <em>by </em> in the ranking, and you are listed in CREDITS.txt. Without a name your designs carry your random tester number (for example de7f29cb...). When you add a name later, your earlier designs are renamed too.</p>
 <p><em>What it changes</em> - the AI and the designer rank shared designs by their battle record: designs that win are used more, designs that lose drop out. When the AI has the technologies used in a shared design of the type it needs, it takes that design instead of designing a new ship, so turns and the start of a new campaign are shorter.</p>
-<p>Nothing is sent while <em>Share logs</em> is off. No saves are sent - only logs, designs and battle records; your Windows user name is removed and the files are deleted after 90 days. More: github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Shared-designs</p>
+<p>While one of the two switches is off, no designs and no battle records are sent. Your Windows user name is removed from the logs. The files sent are deleted after 90 days; published designs stay. A saved game or your aircraft places on a carrier go out only when you click the button for it, battle replays only with <em>Share replays</em> on (F10 488); replays may be shown publicly on the mod's Discord and replay page. More: github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Shared-designs</p>
 <div class="markdown-heading"><h2 class="heading-element">26. Credits and licences</h2><a id="26-credits-and-licences" class="anchor" aria-label="Permalink: 26. Credits and licences" href="#26-credits-and-licences"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Iron Admiral builds on the work of other modders. Thank you to all of them.</p>
 <p><em>Dreadnought Improvement Project (DIP) The Great Game</em> - Brother Munro and the DIP team (Rocket and others). Iron Admiral started from DIP. DIP files are used and changed under the Apache License 2.0 published with DIP on GitHub (github.com/brothermunro/Dreadnought-Improvement-Project). The changes are listed on the wiki page Differences vs DIP.</p>
@@ -1790,13 +1790,13 @@ aval rivals\ button shows, for your nation and every great power, its main naval
 [ON] Diagnostics: once a year write the build cost per ton of every great power's ships to the log ([Cost] lines)
 [OFF] No [Cost] lines in the log, the game is not affected either way.</p>
 <div class="markdown-heading"><h2 class="heading-element">80. Settings #154-158: Info &amp; updates (1/2)</h2><a id="80-settings-154-158-info--updates-12" class="anchor" aria-label="Permalink: 80. Settings #154-158: Info &amp; updates (1/2)" href="#80-settings-154-158-info--updates-12"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>Update check, beta channel, problem reports and save compatibility. These chapters explain 10 switches of this tab.</p>
+<p>Update check, beta channel, sharing, problem reports and save compatibility. These chapters explain 11 switches of this tab.</p>
 <p><em>#154 BetaUpdates</em> (default OFF - applies after a game restart)
 [ON] Beta updates (for testers): the update check offers beta versions (new features under test), off = stable versions, also back from a beta to the latest stable. Takes effect at the next start.
 [OFF] The update check offers stable versions only.</p>
 <p><em>#155 CheckForUpdates</em> (default ON - applies after a game restart)
-[ON] At game start fetch the VERSION file of the Iron Admiral GitHub repository (one HTTPS request to raw.githubusercontent.com) and show a message when a newer release exists (1.11.9)
-[OFF] No update check at start.</p>
+[ON] At game start, and every 5 minutes while the game runs, read the version number from the Iron Admiral GitHub repository (raw.githubusercontent.com) and show a message when a newer release exists (1.11.9)
+[OFF] No update check.</p>
 <p><em>#156 CheckOtherMods</em> (default ON)
 [ON] At start, list other mods installed next to Iron Admiral and offer to move them to a backup folder.
 [OFF] Other mods are not listed at start.</p>
@@ -1804,8 +1804,11 @@ aval rivals\ button shows, for your nation and every great power, its main naval
 [ON] While a save loads, ship designs and nations are checked against the installed game data, parts, components, technologies or turret calibres that no longer exist are removed so the save loads (backup of the saves before the first change). Missing hulls are only reported.
 [OFF] A save with parts or technologies that no longer exist may fail to load.</p>
 <p><em>#158 ShareLogs</em> (default OFF)
-[ON] Share logs with the author: battle logs, errors and the session log are sent to help fix and balance the mod (the Windows user name is removed).
-[OFF] Nothing is sent (default).</p>
+[ON] Share logs with the author: battle logs, errors and the session log are sent to help fix and balance the mod and teach the battle AI from the way players fight (the Windows user name is removed; a random tester number and your name, if you typed one, are added).
+[OFF] No logs, designs or battle records are sent (default).</p>
+<p><em>#637 ShareDesigns</em> (default OFF)
+[ON] Works only while ShareLogs is on: each design you save in the designer, and the battle record of your designs after each battle, are sent to the author. Designs that pass the check are published with their record on GitHub and given to every player of the mod, with your name or your random tester number.
+[OFF] Your designs and their battle record stay on your PC (default).</p>
 <div class="markdown-heading"><h2 class="heading-element">81. Settings #159-160, #218-219, #227: Info &amp; updates (2/2)</h2><a id="81-settings-159-160-218-219-227-info--updates-22" class="anchor" aria-label="Permalink: 81. Settings #159-160, #218-219, #227: Info &amp; updates (2/2)" href="#81-settings-159-160-218-219-227-info--updates-22"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Continued from the previous chapter.</p>
 <p><em>#159 UpdateDownloadButton</em> (default ON - applies after a game restart)
@@ -1822,5 +1825,5 @@ aval rivals\ button shows, for your nation and every great power, its main naval
 [OFF] Used only when SaveBackup is on.</p>
 <p><em>#227 UpdateAutoInstall</em> (default OFF)
 [ON] Install a newer Iron Admiral version automatically at game start (the Mods folder of the package, SHA-256 verified) - the game only asks for a restart afterwards, false = the message with the Download button.
-[OFF] A message with the Download button, nothing is downloaded unless clicked.</p>
+[OFF] A message with the Download button, the new version is downloaded only after a click.</p>
 </main></div></body></html>
