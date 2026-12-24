@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.3. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
+<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.4. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
 <link rel="alternate" type="text/markdown" href="Changelog-EN.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog EN &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-EN">this page on GitHub</a> &middot; <a href="Changelog-EN.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.79-beta.3</p>
+stable 1.2.78.2 / beta 1.2.79-beta.4</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -118,6 +118,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.3</p>
 <ul>
 <li><a href="Naval-aviation.html#spotting-aircraft">Spotting aircraft</a></li>
 <li><a href="Naval-aviation.html#air-strikes-in-the-campaign">Air strikes in the campaign</a></li>
+<li><a href="Naval-aviation.html#aerial-torpedoes-by-technology">Aerial torpedoes by technology</a></li>
 <li><a href="Naval-aviation.html#dive-bombers">Dive bombers</a></li>
 <li><a href="Naval-aviation.html#aircraft-and-anti-aircraft-fire-in-battle">Aircraft and anti-aircraft fire in battle</a></li>
 <li><a href="Naval-aviation.html#pilots-training-and-aces-beta439">Pilots, training and aces (beta.439)</a></li>
@@ -377,7 +378,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.3</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.3. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.4. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16441,6 +16442,22 @@ BATTLE
 SETTINGS (F10)
 - Fixed: with the game in a language other than English or German, some texts of the mod showed as codes such as #$IA_Tip_54. They now appear in English.
 - Log sharing (F10 158): an error report now holds the error itself (of the mod, the game or another mod) with the lines of the log around it. An error report or session log that could not be sent goes after a later start (deleted after 14 days or when 158 is off). More is taken out of the logs first: PC name, folder paths, web addresses, access keys. If you already share logs, you are asked once more; until you answer, no log is sent.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1733. IRON ADMIRAL 1.2.79-BETA.4 (DIP_GG_FIXES 1.11.2312) - SAVES, AERIAL TORPEDOES, SALE LIST - 2026-12-24
+--------------------------------------------------------------------------
+
+CAMPAIGN
+- Fixed: closing the game while a campaign was still loading, or right after it, could leave a broken save of 1 byte. The mod had put the previous save back; now no save is written in that moment and the save on the disk stays as it is.
+- When a campaign was not loaded completely, a window now says so and asks to load it again. Nothing you do in such a session can be saved, but the save on the disk stays unchanged.
+- Ship trade window: long rows of the sale list are cut and end with &quot;...&quot;, the whole text stands in the tooltip.
+
+BATTLE
+- In battles where no ship has torpedo tubes, a hit by an aerial torpedo is now calculated like in all other battles: the torpedo protection of the ship that is hit decides. Battleships take more damage there than before, destroyers less.
+
+TEXTS
+- The help and technology texts about aerial torpedoes are now in German in the German game.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
