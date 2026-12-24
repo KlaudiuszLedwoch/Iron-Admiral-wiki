@@ -434,7 +434,8 @@ stable 1.2.78.2 / beta 1.2.79-beta.3</p>
 <li>Download MelonLoader.x64.zip from the official <a href="https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3">MelonLoader 0.7.3 release</a> (Assets). 0.7.3 is the tested version; 0.6.6 still works.</li>
 <li>Unzip it straight into the game folder (Steam: right-click the game &gt; <em>Manage</em> &gt; <em>Browse local files</em>), so that the MelonLoader folder, version.dll and dobby.dll sit next to Ultimate Admiral Dreadnoughts.exe.</li>
 <li>Start the game once (a few minutes, internet needed), then close it.</li>
-<li>Unzip Iron_Admiral__MANUAL_Mods_only.zip into the game folder so that \Mods\TweaksAndFixes.dll exists. With the <em>Nexus Manual</em> file: unzip it anywhere and copy its Mods folder into the game folder.
+<li>Unzip Iron_Admiral_<em>MANUAL_Mods_only.zip into the game folder so that \Mods\TweaksAndFixes.dll exists. With the <em>Nexus Manual</em> file: unzip it anywhere and copy its Mods folder into the game folder.
+<strong>Copy the contents, not the unpacked folder.</strong> The files belong directly in \Mods. A folder such as Mods\Iron_Admiral</em> or Mods\Mods must not be there: the game may then load the old mod file from it, also after later updates.
 </li>
 <li>Start the game.</li>
 </ol>
@@ -454,6 +455,17 @@ stable 1.2.78.2 / beta 1.2.79-beta.3</p>
 <li>Without the backup: delete version.dll, dobby.dll, the MelonLoader folder and the Mods folder from the game folder, then verify the game files in Steam.</li>
 </ol>
 <div class="markdown-heading"><h2 class="heading-element">F. Troubleshooting</h2><a id="f-troubleshooting" class="anchor" aria-label="Permalink: F. Troubleshooting" href="#f-troubleshooting"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element">The game still shows the old behaviour after an update</h3><a id="the-game-still-shows-the-old-behaviour-after-an-update" class="anchor" aria-label="Permalink: The game still shows the old behaviour after an update" href="#the-game-still-shows-the-old-behaviour-after-an-update"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>The label in the main menu shows the new version, but new functions are missing or a repaired fault is still there. The usual reason is an old copy of Iron Admiral inside the Mods folder, for example <code>Mods\Iron_Admiral_1.2.77.10\Mods\DIP_GG_Fixes.dll</code>. It gets there when the unpacked folder itself is copied into Mods instead of its contents. MelonLoader then finds two copies of the mod and can load the old one, even though the update put the new file in place.</p>
+<ol>
+<li>Close the game.</li>
+<li>Open \Mods (Steam: right-click the game &gt; <em>Manage</em> &gt; <em>Browse local files</em>) and search it for DIP_GG_Fixes.dll. There must be exactly one, directly in Mods.
+</li>
+<li>If there is another one in a subfolder, move that whole subfolder (for example Iron_Admiral_1.2.77.10) out of Mods, to the desktop for example. Leave the files directly in Mods where they are.</li>
+<li>Start the game. To check it, open \MelonLoader\Latest.log: the line <em>Melon Assembly loaded</em> must say <code>.\Mods\DIP_GG_Fixes.dll</code>, without a folder in between.
+</li>
+</ol>
+<div class="markdown-heading"><h3 class="heading-element">Other problems</h3><a id="other-problems" class="anchor" aria-label="Permalink: Other problems" href="#other-problems"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
 <li>
 <strong>".NET 6.0 runtime" error at game start:</strong> MelonLoader 0.7.3 (like 0.6.6) runs on .NET 6. Install the <a href="https://dotnet.microsoft.com/download/dotnet/6.0" rel="nofollow">.NET Desktop Runtime 6.0 (Windows x64)</a>. The installer checks this since version 1.2.14.</li>
