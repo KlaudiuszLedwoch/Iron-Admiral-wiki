@@ -1607,6 +1607,7 @@ Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` s
 | 1.2.78-beta.1031 | Spotting aircraft search for the enemy (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.78-beta.1032 | Spotting aircraft: safer way home (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.79-beta.1 | First features after 1.2.78 (changelog: [EN](Changelog-EN)) | new - reports welcome |
+| 1.2.79-beta.2 | Tooltip delay (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.79-beta.3 | Aerial torpedoes by technology (changelog: [EN](Changelog-EN)) | new - reports welcome |
 
 ## Earlier betas, now in the stable line
@@ -6570,7 +6571,7 @@ Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam
 
 GitHub is the place to download at the moment:
 
-- [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (stable marked *latest*, betas marked *pre-release*): Iron_Admiral_<version>_Nexus.zip with Install.bat (section A) and Iron_Admiral_<version>_Mods_only.zip (section C).
+- [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (stable marked *latest*, betas marked *pre-release*): Iron_Admiral_<version>_INSTALLER.zip with Install.bat (section A) and Iron_Admiral_<version>_MANUAL_Mods_only.zip to install by hand (section C). In releases before 1.2.78.2 they are called _Nexus.zip and _Mods_only.zip.
 
 If you already have the *Nexus Manual* or *Mods Only* file from [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66), follow section C; both hold no installer and no scripts.
 
@@ -6578,8 +6579,8 @@ If you already have the *Nexus Manual* or *Mods Only* file from [Nexus Mods](htt
 
 ## A. One-click install (recommended)
 
-1. Download Iron_Admiral_<version>_Nexus.zip from [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases). This file is not on Nexus.
-2. Extract the zip anywhere (not into the game folder). **Install.bat is only in the _Nexus.zip** (not in _Mods_only.zip), and after extracting it sits one folder down: Iron_Admiral_<version>_Nexus\Install.bat.
+1. Download Iron_Admiral_<version>_INSTALLER.zip from [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases). This file is not on Nexus.
+2. Extract the zip anywhere (not into the game folder). **Install.bat is only in the _INSTALLER.zip** (not in _MANUAL_Mods_only.zip), and after extracting it sits one folder down: Iron_Admiral_<version>_INSTALLER\Install.bat.
 3. Close the game.
 4. Double-click **Install.bat**. It runs installer\Install.ps1, a plain-text PowerShell script you can read first. No exe. The script:
    - finds the game through Steam (or asks for the folder);
@@ -6610,7 +6611,7 @@ Use this when you already have MelonLoader 0.7.3 (0.6.6 also works), or the inst
 4. Download MelonLoader.x64.zip from the official [MelonLoader 0.7.3 release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3) (Assets). 0.7.3 is the tested version; 0.6.6 still works.
 5. Unzip it straight into the game folder (Steam: right-click the game > *Manage* > *Browse local files*), so that the MelonLoader folder, version.dll and dobby.dll sit next to Ultimate Admiral Dreadnoughts.exe.
 6. Start the game once (a few minutes, internet needed), then close it.
-7. Unzip Iron_Admiral_<version>_Mods_only.zip into the game folder so that <game folder>\Mods\TweaksAndFixes.dll exists. With the *Nexus Manual* file: unzip it anywhere and copy its Mods folder into the game folder.
+7. Unzip Iron_Admiral_<version>_MANUAL_Mods_only.zip into the game folder so that <game folder>\Mods\TweaksAndFixes.dll exists. With the *Nexus Manual* file: unzip it anywhere and copy its Mods folder into the game folder.
 8. Start the game.
 
 ## D. Updating
@@ -6748,6 +6749,21 @@ Iron Admiral adds aircraft to the battles: spotting seaplanes off the catapults,
 ![A target under attack](images/naval-aviation-shore-wave-run-in.jpg)
 *A battleship under attack by a shore-based wave.*
 
+## Aerial torpedoes by technology
+Since 1.2.79-beta.3 (not in the stable version 1.2.78.2). How hard an aerial torpedo hits and how often it fails depends on the aerial torpedo technology of the nation that flies the aircraft. The rule is the same for the player and the AI. In custom battles the level follows the year of the battle.
+
+| Level | Technology | Warhead (as TNT) | Fail on hitting the water |
+|---|---|---|---|
+| 1 | Experimental Aerial Torpedo | 72 kg | 40% |
+| 2 | 18-inch Aerial Torpedo | 145 kg | 40% |
+| 3 | Modern Aerial Torpedo | 170 kg | 25% |
+| 4 | Air Tail Stabilisers | 170 kg | 15% |
+| 5 | Heavy Aerial Warhead | 225 kg | 15% |
+| 6 | Torpex Filling | 370 kg (247 kg of Torpex) | 15% |
+| 7 | Drag Ring and Shroud Ring | 408 kg (272 kg of Torpex) | 3% |
+
+The warheads follow real torpedoes (NavWeaps). The failure rates of levels 1 to 6 are assumptions of the mod, no source gives them; at the end of the war good runs of the US Mark 13 "approached 100 percent". Of the failed torpedoes about half sink or run cold, the others leave their course. The torpedo protection of the ship hit counts as for ship torpedoes. One case is not right yet: in battles where no ship has torpedo tubes, battleships take too little damage from aerial torpedoes, destroyers and light cruisers too much.
+
 ## Dive bombers
 
 Carrier strike waves include dive bombers where the nation flew them: the United States, Japan, Germany and Britain in the late 1930s, and the other nations from 1936 with a small share. The share of fighters and dive bombers follows each navy's historical air groups. The carrier designer has buttons to set the shares yourself in tenths (CarrierAirMix); AI designs keep the historical mix. Dive bombers come in at about 3,000 m, dive steeply and release at about 600 m. The bomb hits the deck or the upper works, with accuracy from about 15 % in the 1920s to about 35 % around 1940; heavy flak lowers it. General-purpose bombs burst on deck, while later semi-armour-piercing and armour-piercing bombs can go through a deck. An armoured flight deck stops most bombs; a wooden deck lets them into the hangar. Turrets and barbettes are almost immune. Switch: CarrierDiveBombers (F10 341).
@@ -6832,7 +6848,7 @@ Video: [Carrier mount editor](https://youtu.be/_k2ybvMP7-4) (2 min) - setting th
 ## Changes of early December 2026 (betas 795-828)
 
 - **Weather grounds aircraft.** No strike flies in a storm. The wind a strike can still fly in depends on the aviation technology of the nation, not on the calendar year; for the newest aviation in the game the limit is wind force 7 on the Beaufort scale. The same rule holds in custom battles.
-- **Air hits on the hull.** A bomb that gets through the deck, an aerial torpedo, a hangar explosion and a mine now wreck the struck hull section and kill crew. Before beta 804 such a hit on a carrier was lost. How hard these hits are is still being tuned: an aerial torpedo is to do what a ship-launched torpedo with the same warhead does.
+- **Air hits on the hull.** A bomb that gets through the deck, an aerial torpedo, a hangar explosion and a mine now wreck the struck hull section and kill crew. Before beta 804 such a hit on a carrier was lost. How hard an aerial torpedo hits is explained in [Aerial torpedoes by technology](#aerial-torpedoes-by-technology).
 - **Bombs that do not get through the deck** burst on the upper works: one tower, funnel or light gun mount takes part of the damage.
 - **Carrier-only fleets.** When no ship in a battle carries torpedo tubes, the aircraft drop their own aerial torpedoes; waves are no longer cancelled.
 - **Parts on carrier hulls.** Parts that floated above a carrier are lowered onto the carrier model the mod draws.
@@ -7483,12 +7499,12 @@ Since 1.2.77-beta.109. Players' ship designs and their battle records travel bet
 
 ## Privacy
 
-- **Logs** (F10 158): the log of each battle, the last lines after an error and the session log.
+- **Logs** (F10 158): the log of each battle, an error found in the log (of the mod, the game or another mod) with the lines around it and the last lines of the log, and the session log when the game is closed. In the stable version 1.2.78.2 an error report holds only the last lines after an error of the mod.
 - **Designs** (F10 637, only together with 158): each design you save in the designer and the battle record of your designs. Accepted designs and records are published on GitHub, go to every player and stay there.
 - **Replays** (F10 488, also without 158): battles in which a ship was sunk. They may be shown publicly on Discord (#replays) and on the [replay page](https://klaudiuszledwoch.github.io/Iron-Admiral/replays/).
 - **Only when you click:** your newest save with the current log, and the places of your aircraft on a carrier.
 
-All four are off until you say yes or click. The files go to a private Discord channel of mine, each with a random tester number and the name you typed (F10 158), if any. Your Windows user name is removed from the logs. Received files are kept for 90 days.
+All four are off until you say yes or click. The files go to a private Discord channel of mine, each with a random tester number and the name you typed (F10 158), if any. The names of your Windows user and your PC, folder paths, web addresses and access keys are taken out of the logs first (1.2.78.2: only the Windows user name). An error report or session log that could not be sent waits on your PC (the newest 6 at most) and goes after a later start of the game; after 14 days, or if 158 is off by then, it is deleted unsent (since 1.2.79-beta.3). Received files are kept for 90 days.
 
  Downloading the shared designs needs no consent; it reads the public repository, like the update check.
 

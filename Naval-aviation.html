@@ -417,6 +417,63 @@ stable 1.2.78.2 / beta 1.2.79-beta.3</p>
 <em>Some shots are taken from the bridge of a ship in the line.</em></p>
 <p><a target="_blank" rel="noopener noreferrer" href="images/naval-aviation-shore-wave-run-in.jpg"><img src="images/naval-aviation-shore-wave-run-in.jpg" alt="A target under attack" style="max-width: 100%;"></a>
 <em>A battleship under attack by a shore-based wave.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Aerial torpedoes by technology</h2><a id="aerial-torpedoes-by-technology" class="anchor" aria-label="Permalink: Aerial torpedoes by technology" href="#aerial-torpedoes-by-technology"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Since 1.2.79-beta.3 (not in the stable version 1.2.78.2). How hard an aerial torpedo hits and how often it fails depends on the aerial torpedo technology of the nation that flies the aircraft. The rule is the same for the player and the AI. In custom battles the level follows the year of the battle.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Technology</th>
+<th>Warhead (as TNT)</th>
+<th>Fail on hitting the water</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Experimental Aerial Torpedo</td>
+<td>72 kg</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>18-inch Aerial Torpedo</td>
+<td>145 kg</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Modern Aerial Torpedo</td>
+<td>170 kg</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Air Tail Stabilisers</td>
+<td>170 kg</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Heavy Aerial Warhead</td>
+<td>225 kg</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Torpex Filling</td>
+<td>370 kg (247 kg of Torpex)</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Drag Ring and Shroud Ring</td>
+<td>408 kg (272 kg of Torpex)</td>
+<td>3%</td>
+</tr>
+</tbody>
+</table>
+<p>The warheads follow real torpedoes (NavWeaps). The failure rates of levels 1 to 6 are assumptions of the mod, no source gives them; at the end of the war good runs of the US Mark 13 "approached 100 percent". Of the failed torpedoes about half sink or run cold, the others leave their course. The torpedo protection of the ship hit counts as for ship torpedoes. One case is not right yet: in battles where no ship has torpedo tubes, battleships take too little damage from aerial torpedoes, destroyers and light cruisers too much.</p>
 <div class="markdown-heading"><h2 class="heading-element">Dive bombers</h2><a id="dive-bombers" class="anchor" aria-label="Permalink: Dive bombers" href="#dive-bombers"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Carrier strike waves include dive bombers where the nation flew them: the United States, Japan, Germany and Britain in the late 1930s, and the other nations from 1936 with a small share. The share of fighters and dive bombers follows each navy's historical air groups. The carrier designer has buttons to set the shares yourself in tenths (CarrierAirMix); AI designs keep the historical mix. Dive bombers come in at about 3,000 m, dive steeply and release at about 600 m. The bomb hits the deck or the upper works, with accuracy from about 15 % in the 1920s to about 35 % around 1940; heavy flak lowers it. General-purpose bombs burst on deck, while later semi-armour-piercing and armour-piercing bombs can go through a deck. An armoured flight deck stops most bombs; a wooden deck lets them into the hangar. Turrets and barbettes are almost immune. Switch: CarrierDiveBombers (F10 341).</p>
 <div class="markdown-heading"><h2 class="heading-element">Aircraft and anti-aircraft fire in battle</h2><a id="aircraft-and-anti-aircraft-fire-in-battle" class="anchor" aria-label="Permalink: Aircraft and anti-aircraft fire in battle" href="#aircraft-and-anti-aircraft-fire-in-battle"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
@@ -510,7 +567,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.3</p>
 <li>
 <strong>Weather grounds aircraft.</strong> No strike flies in a storm. The wind a strike can still fly in depends on the aviation technology of the nation, not on the calendar year; for the newest aviation in the game the limit is wind force 7 on the Beaufort scale. The same rule holds in custom battles.</li>
 <li>
-<strong>Air hits on the hull.</strong> A bomb that gets through the deck, an aerial torpedo, a hangar explosion and a mine now wreck the struck hull section and kill crew. Before beta 804 such a hit on a carrier was lost. How hard these hits are is still being tuned: an aerial torpedo is to do what a ship-launched torpedo with the same warhead does.</li>
+<strong>Air hits on the hull.</strong> A bomb that gets through the deck, an aerial torpedo, a hangar explosion and a mine now wreck the struck hull section and kill crew. Before beta 804 such a hit on a carrier was lost. How hard an aerial torpedo hits is explained in <a href="#aerial-torpedoes-by-technology">Aerial torpedoes by technology</a>.</li>
 <li>
 <strong>Bombs that do not get through the deck</strong> burst on the upper works: one tower, funnel or light gun mount takes part of the damage.</li>
 <li>
