@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Shared designs &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Shared-designs">this page on GitHub</a> &middot; <a href="Shared-designs.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.78.2</p>
+stable 1.2.78.2 / beta 1.2.79-beta.1</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -382,7 +382,7 @@ stable 1.2.78.2 / beta 1.2.78.2</p>
 <li>
 <strong>You design and fight.</strong> The mod keeps a battle record for every design: battles, wins, draws, losses, ships lost (<code>UserData\IronAdmiral\design_stats.csv</code>).</li>
 <li>
-<strong>You share.</strong> With <em>Share logs</em> on (F10, or the question in the main menu), the mod sends to the author your new shared designs when you save them in the designer (not generated <code>[gen]</code> ones, not those shipped with the mod; at most 30 at a time, each only once), and the battle record of your designs after each battle. <em>F10 &gt; Ministry of Spanners &gt; Share screenshots and designs</em> sends them at once.</li>
+<strong>You share.</strong> With <em>Share logs</em> and <em>Share designs</em> on (F10 158 and 637, or the question in the main menu), the mod sends to the author your new shared designs when you save them in the designer (not generated <code>[gen]</code> ones, not those shipped with the mod; at most 30 at a time, each only once), and the battle record of your designs after each battle. <em>F10 &gt; Ministry of Spanners &gt; Share screenshots and designs</em> puts a zip of your 30 newest designs on your desktop and, with both switches on, also sends it at once. Up to 1.2.78.1 <em>Share logs</em> alone was enough; since 1.2.78.2 designs have their own switch, off until you say yes.</li>
 <li>
 <strong>The author's intake checks every file.</strong> Each shipment carries a signature; files without it are rejected. A design must be a valid <code>.bindesign</code> (size, design id, not a duplicate of a design already in the pack) and is built in the game - a design the game cannot build is moved aside. Battle records must have the known columns and plausible numbers (wins + draws + losses not above battles, at most 200 battles per design per shipment).</li>
 <li>
@@ -393,9 +393,20 @@ stable 1.2.78.2 / beta 1.2.78.2</p>
 <div class="markdown-heading"><h2 class="heading-element">What it changes in the game</h2><a id="what-it-changes-in-the-game" class="anchor" aria-label="Permalink: What it changes in the game" href="#what-it-changes-in-the-game"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><strong>Design quality.</strong> The AI and the designer rank shared designs by their battle record. A design that keeps winning is chosen more often, one that keeps losing less often. The more players share, the more battles stand behind each record and the faster the weak designs drop out. A record is never summed across shipments: the record with more battles is kept, so sending the same file twice changes nothing.</p>
 <p><strong>Turn speed.</strong> When a shared design fits the type, year and technology, the AI takes it instead of generating a new one. Generating designs is one of the slowest parts of the end of turn: in a 1934 test campaign the random ship generator alone took 5.0 s of one turn. Every good shared design for a type and period is a design the AI does not have to generate in that period.</p>
-<p><strong>A challenge with your name on it.</strong> An accepted design keeps its name and is listed with your name in <code>Mods\IronAdmiralDesigns\Community\CREDITS.txt</code> - the name you set in F10 (<em>ShareCreditName</em>), otherwise your anonymous tester id. Its battle record shows how it does against everyone else's designs, in every campaign that uses it.</p>
+<p><strong>A challenge with your name on it.</strong> An accepted design keeps its name and is listed with your name in <code>Mods\IronAdmiralDesigns\Community\CREDITS.txt</code> - the name you set in F10 (<em>ShareCreditName</em>), otherwise your random tester number. Its battle record shows how it does against everyone else's designs, in every campaign that uses it.</p>
 <div class="markdown-heading"><h2 class="heading-element">Privacy</h2><a id="privacy" class="anchor" aria-label="Permalink: Privacy" href="#privacy"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>Nothing is sent while <em>Share logs</em> is off. Only logs, <code>.bindesign</code> files and the battle record are sent - no saves, no other files. Your Windows user name is removed from the logs. Received files are kept for 90 days. Downloading the shared designs needs no consent; it reads the public repository, like the update check.</p>
+<ul>
+<li>
+<strong>Logs</strong> (F10 158): the log of each battle, the last lines after an error and the session log.</li>
+<li>
+<strong>Designs</strong> (F10 637, only together with 158): each design you save in the designer and the battle record of your designs. Accepted designs and records are published on GitHub, go to every player and stay there.</li>
+<li>
+<strong>Replays</strong> (F10 488, also without 158): battles in which a ship was sunk. They may be shown publicly on Discord (#replays) and on the <a href="https://klaudiuszledwoch.github.io/Iron-Admiral/replays/" rel="nofollow">replay page</a>.</li>
+<li>
+<strong>Only when you click:</strong> your newest save with the current log, and the places of your aircraft on a carrier.</li>
+</ul>
+<p>All four are off until you say yes or click. The files go to a private Discord channel of mine, each with a random tester number and the name you typed (F10 158), if any. Your Windows user name is removed from the logs. Received files are kept for 90 days.</p>
+<p>Downloading the shared designs needs no consent; it reads the public repository, like the update check.</p>
 <div class="markdown-heading"><h2 class="heading-element">Order of designs</h2><a id="order-of-designs" class="anchor" aria-label="Permalink: Order of designs" href="#order-of-designs"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Historical classes come first; the players' designs follow them.</p>
 <p>See also the <a href="Design-ranking.html">Design ranking</a> - the best designs by battle record, with their designers.</p>

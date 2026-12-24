@@ -10,9 +10,9 @@ Source: https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki (mirror https://kl
 
 # Iron Admiral - mod for Ultimate Admiral: Dreadnoughts
 
-_Wiki as of 24 December 2026. Stable line: **Iron Admiral 1.2.78.2**. Beta line: **1.2.78.2**._
+_Wiki as of 24 December 2026. Stable line: **Iron Admiral 1.2.78.2**. Beta line: **1.2.79-beta.1**._
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 Iron Admiral is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game 1.3.5, TweaksAndFixes 3.21.1 and MelonLoader 0.6.6. It adds a battle and campaign AI that fights back, a deeper economy, fog of war, occupation and independence mechanics, series production, division, torpedo and gun orders in battle, and a historical overhaul of ballistics, penetration, damage, gun performance and ship weights.
 
@@ -44,7 +44,7 @@ I develop the mod alone; this wiki is where I keep the player-facing documentati
 
 ## Two lines
 
-- **Stable** (branch `main`, 1.2.78.1): bug fixes, and the beta features that have spent three days in the beta without reported problems. Up to 1.2.74 (25 October 2026) both lines were released together while the damage model was being finished; since 26 October they are separate again.
+- **Stable** (branch `main`, 1.2.78.2): bug fixes, and the beta features that have spent three days in the beta without reported problems. Up to 1.2.74 (25 October 2026) both lines were released together while the damage model was being finished; since 26 October they are separate again.
 - **Beta** (branch `beta`, versions like 1.2.78-beta.K; right after a stable release the beta line has the same version): new features and the historical overhaul; several builds a day are normal. The game's F10 panel has a *Beta updates* switch, and the in-game updater tells you when a newer build exists.
 
 Every mechanic has its own switch in the F10 settings panel, so anything you do not like can be turned off without leaving the game.
@@ -109,9 +109,9 @@ Sources: [NavWeaps - Nathan Okun's articles on armour and penetration](https://n
 
 # Beta testing
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
-_Current beta: **1.2.78.1** (23 December 2026, no separate beta at the moment: the beta line has the same version as the stable line). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
+_Current beta: **1.2.79-beta.1** (24 December 2026). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
 
 Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` saved right after the problem; the log contains the mod's own battle summaries (hit rates, ballistics, hit types, damage by place, generator times), which is what I calibrate from.
 
@@ -1606,6 +1606,7 @@ Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` s
 | 1.2.78-beta.1030 | Ready designs first in custom battles (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.78-beta.1031 | Spotting aircraft search for the enemy (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.78-beta.1032 | Spotting aircraft: safer way home (changelog: [EN](Changelog-EN)) | new - reports welcome |
+| 1.2.79-beta.1 | First features after 1.2.78 (changelog: [EN](Changelog-EN)) | new - reports welcome |
 
 ## Earlier betas, now in the stable line
 
@@ -1680,7 +1681,7 @@ Point-blank action at 0.2 km, 80% hit chance; the enemy cruiser's panel is fully
 
 # Campaign guide
 
-_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.78.2. The repository file is the source of truth._
+_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.1. The repository file is the source of truth._
 
 
 _Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.78.2; latest beta: 1.2.78-beta.827. Updated with every release._
@@ -2365,7 +2366,7 @@ The AI great powers design their new ships in the background while you are on th
 
 ## Shared designs and your name
 
-**Share logs (betas 108-112, 160, 164).** With *Share logs* on, the mod sends me the log of each battle and of each session, and the battle record of your designs after every battle. A design you save in the designer is sent a few seconds later. Your Windows user name is removed, and nothing is sent while the switch is off.
+**Share logs (betas 108-112, 160, 164).** With *Share logs* on, the mod sends me the log of each battle and of each session, and the battle record of your designs after every battle. A design you save in the designer is sent a few seconds later. Your Windows user name is removed, and nothing of this is sent while the switch is off. Since 1.2.78.2 designs have their own switch (F10 637).
 
 **Shared designs exchange (betas 94-95, 109, 111).** At game start the mod downloads the players' designs accepted into Iron Admiral and their battle records, without waiting for a new beta. Every shared design shows its designer: "Designed by ..." in the designer, "by ..." in the design ranking. Sign your designs with *ShareCreditName* in F10 (Ministry of Logs). See [Shared designs exchange](Shared-designs) and the [Design ranking](Design-ranking).
 
@@ -2475,7 +2476,7 @@ The players who test, report and record are named on the main menu and in `Mods/
 
 # Design ranking
 
-Updated 2026-11-05. Battle records sent by testers with *Share logs* on (F10, Ministry of Logs). Designs with at least 3 battles; the score is the one the game itself uses to pick proven designs: (wins + draws/2 + 1) / (battles + 2), less half the share of ships sunk, so a long good record beats a short lucky one.
+Updated 2026-11-05. Battle records sent by testers with *Share logs* on (F10 158). Designs with at least 3 battles; the score is the one the game itself uses to pick proven designs: (wins + draws/2 + 1) / (battles + 2), less half the share of ships sunk, so a long good record beats a short lucky one.
 
 | # | Design | Type | Nation | Designer | Battles | W / D / L | Ships lost | Score |
 |---|---|---|---|---|---|---|---|---|
@@ -2513,7 +2514,7 @@ Updated 2026-11-05. Battle records sent by testers with *Share logs* on (F10, Mi
 
 ## How to get your design here
 
-Switch on *Share logs* (F10, Ministry of Logs) and set *ShareCreditName* to the name you want to be credited with. Your shared designs are sent when you save them in the designer and their battle record after each battle; see [Shared designs](Shared-designs).
+Switch on *Share logs* and *Share designs* (F10 158 and 637, Ministry of News) and set *ShareCreditName* to the name you want to be credited with. Your shared designs are sent when you save them in the designer and their battle record after each battle; see [Shared designs](Shared-designs).
 
 
 
@@ -2585,7 +2586,7 @@ Iron Admiral is built on **DIP The Great Game 1.3.5** (with TweaksAndFixes). I k
 | Refits | Same refit economy as the base game | Kept; a ship already above the current displacement limit can be refitted; treaty-era refit allowance | stable since 1.2.21 |
 | Fire spread, torpedo-tube explosions, torpedo flooding | DIP values | Kept - closer to the record than the base game | stable since 1.2.69 |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Ballistics, accuracy and damage
 
@@ -2607,7 +2608,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Aiming at close range | Base game aiming | With a flat trajectory gunners aim AP at the waterline | stable since 1.2.74 |
 | Hit log | - | Every hit logged with calibre, result, place struck and damage; battle summary | stable since 1.2.71; damage actually dealt: beta only (1.2.75-beta.2) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Ship weights and designs
 
@@ -2621,7 +2622,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Shippack designs | Not included | Included, with technologies unknown to DIP removed | stable since 1.2.47 |
 | Custom battles | Pregenerated step tries designs made for removed technologies | Historical classes first, the broken pregenerated step off by default | stable since 1.2.52 |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## AI and orders in battle
 
@@ -2639,7 +2640,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Prizes | Base game handling | Captured by the winner, with their design | stable since 1.2.24 |
 | Dispatches | - | Short reports above the ships; crews' voices | stable since 1.2.54 (voices since 1.2.74); in each navy's own language: beta only (1.2.75-beta.3) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Campaign, economy and politics
 
@@ -2668,7 +2669,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Admiral command limit | - | 12 ships until 1909, 16 from 1910, 24 from 1930; ships beyond it shoot worse and obey orders late (better crews halve both) | stable since 1.2.77 |
 | Control zone | 20-100 km by tonnage (as in DIP) | Grows with the speed of the slowest ship and the shortest range in the force, up to 300 km | stable since 1.2.77 |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Naval aviation
 
@@ -2683,7 +2684,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Cost of carriers | Base game cost | 3 times the build cost, 5 times the upkeep | beta only (since 1.2.78-beta.165) |
 | Carriers on the map | - | Carrier strikes on enemy forces and ports within the air group's radius | beta only (since 1.2.78-beta.179) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Submarines and mines
 
@@ -2692,7 +2693,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Submarines | Abstract campaign submarines only | Submarine designer (submarine hulls, tubes, deck guns); historical submarine and anti-submarine data; submarines in battle as a test feature | beta only, experimental switches (since 1.2.78-beta.41) |
 | Mines | - | Minefields in the campaign, mine technologies (added to older saves), minelayers | beta only (since 1.2.78-beta.188) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Armour and survivability
 
@@ -2703,7 +2704,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Upper works | One value for all ships | Upper works armour by ship type; HE against turrets judged by the plate | beta only (since 1.2.78-beta.176) |
 | Capsizing | Base game | Battleships capsize more readily after heavy flooding | beta only (since 1.2.78-beta.169) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Battle presentation and weather
 
@@ -2715,7 +2716,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Ships | Base game look | Weathered steel, rust that grows with time at sea since the last port call, navy-specific paint; funnel smoke by engine, power, speed and wind | beta only (since 1.2.78-beta.312) |
 | Screenshots | - | Close-up and aircraft-view screenshots from the F10 panel | beta only (since 1.2.78-beta.277) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Campaign additions in the beta
 
@@ -2729,7 +2730,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Task forces | Base game orders | Return to port, fleet operations, names; AI forces gather before they attack | beta only (since 1.2.78-beta.132) |
 | Bailouts | Base game | Every further bailout costs more naval prestige | beta only (since 1.2.78-beta.299) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Sources
 
@@ -2758,7 +2759,7 @@ SMS is another large overhaul of Ultimate Admiral: Dreadnoughts. The two mods ca
 | Warning about badly placed parts | Shown when a design is launched | No warning in the designer; parts out of place are put back on loaded ships | stable since 1.2.69 |
 | AI designs in custom battles | Predefined designs; the light cruisers in the test carried no torpedo tubes | Historical classes first, then shared designs, then the AI designer; AI light cruisers carried torpedoes in the recorded test (some with older torpedoes than available) | stable since 1.2.52 |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Battle AI and orders
 
@@ -2771,7 +2772,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Fire on the lead ship | AI concentrated on the leading ship | The same tendency was seen in the recorded Iron Admiral test | - |
 | Battle speed | Up to x10 | Up to x10 | - |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Damage and crews
 
@@ -2783,7 +2784,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Identification | Enemy ship names shown in the battle report from first detection | Detected ships are unidentified until a ship closes in; then a probable type that can be wrong | stable since 1.2.31 |
 | Dispatches | Not seen in the recording | Short reports above the ships, crews' voices; each navy in its own language | stable since 1.2.54; languages: beta only (1.2.75-beta.3) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Sources
 
@@ -2811,7 +2812,7 @@ Iron Admiral = DIP The Great Game 1.3.5 + my own layer. Compared with the unmodd
 | Ship designs supplied | The game's pregenerated designs | Historical classes rebuilt from real ships (180 classes of 14 navies in the beta since 1.2.75-beta.4; 147 classes of 11 navies in the stable line), plus the Shippack designs | Iron Admiral | stable since 1.2.48 |
 | Minor nations | Base game map | Historical territories restored, stronger minors | Iron Admiral | stable since 1.2.0 |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Battle: ballistics, accuracy, damage
 
@@ -2828,7 +2829,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Ship weights | Game weights | Machinery, fuel and secondary mounts by the period's real ships | Iron Admiral | stable since 1.2.69 |
 | Hit log and battle report | - | Hit log for both sides, battle report panel | Iron Admiral | report since 1.2.50, hit log since 1.2.71; damage actually dealt in the log: beta only (1.2.75-beta.2) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Battle: AI and orders
 
@@ -2841,7 +2842,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Fog of war in battle | Game spotting | Ships detected first, identified later; night, weather and smoke shorten identification | Iron Admiral | stable since 1.2.31 |
 | Dispatches | - | Short reports above the ships, crews' voices | Iron Admiral | stable since 1.2.54; in each navy's language: beta only (1.2.75-beta.3) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Campaign
 
@@ -2868,7 +2869,7 @@ _Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23
 | Admiral command limit | - | 12 ships until 1909, 16 from 1910, 24 from 1930; ships beyond it shoot worse and obey orders late (better crews halve both) | Iron Admiral | beta only (1.2.77) |
 | Control zone | 20-100 km by tonnage | Grows with the speed of the slowest ship and the shortest range in the force, up to 300 km | Iron Admiral | beta only (1.2.77) |
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 ## Sources
 
@@ -2882,7 +2883,7 @@ The vanilla side comes from the base game's own data files compared file by file
 
 # Feature overview (EN / PL)
 
-_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.78.2. The repository file is the source of truth._
+_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.1. The repository file is the source of truth._
 
 ```text
 Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) - CO DAJE TEN MOD
@@ -3979,7 +3980,7 @@ No commitment is needed. One good video or one clear guide chapter already helps
 
 # Historical classes
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 _This page is generated at every release from the class pack and the builder report; edit the sources, not the page._
 
@@ -4009,7 +4010,7 @@ Columns: each comparison shows **historical / in game**. The in-game figures com
 | United States | 16 | 16 |
 | **Total** | **228** | **228** |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## How close the designs are
 
@@ -4037,7 +4038,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 4 x 6 in | n/a / 51 | 11443 / 11443 | 28.0 / 28.0 | main battery 4 x 6 in instead of 8 x 5 in |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.21 | 8 x 4 in / 12 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | 2 surplus gun mount(s) removed (carrier); main battery 12 x 4 in instead of 8 x 4 in; carrier: 6 torpedo mount(s), 1 surplus funnel(s) and 0 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## China
 
@@ -4053,7 +4054,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Carrier Mk4 | cv | 1939 | stable since 1.2.78-beta.18 | 8 x 5 in / 3 x 5 in | n/a / 51 | 11443 / 12580 | 28.0 / 28.0 | main battery 3 x 5 in instead of 8 x 5 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.18 | 8 x 4 in / 12 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | 1 surplus gun mount(s) removed (carrier); main battery 12 x 4 in instead of 8 x 4 in; carrier: 4 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## France
 
@@ -4095,7 +4096,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Joffre | cv | 1938 | stable since 1.2.78-beta.21 | 0 x 0 in / 6 x 6 in | 105 / 0 | 18000 / 18395 | 33.5 / 33.5 | main battery 6 x 6 in instead of 0 x 0 in; carrier: 10 torpedo mount(s), 3 surplus funnel(s) and 0 empty barbette(s) removed; range reduced to low |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.21 | 0 x 0 in / 2 x 6 in | n/a / 51 | 16510 / 15760 | 24.0 / 24.0 | main battery 2 x 6 in instead of 0 x 0 in; carrier: 2 torpedo mount(s), 0 surplus funnel(s) and 0 empty barbette(s) removed; funnel heavy_ca_funnel_1_ca on a mount |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Germany
 
@@ -4132,7 +4133,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Admiral Hipper | Heavy/armoured cruiser | 1939 | stable since 1.2.53 | 8 x 8 in / 9 x 8 in | 80 / 80 | 16170 / 16170 | 32.0 / 32.0 | main battery 9 x 8 in instead of 8 x 8 in |
 | Jade | cv | 1942 | stable since 1.2.78-beta.21 | 8 x 4.1 in / 6 x 4 in | 51 / 51 | 18160 / 18160 | 21.0 / 21.0 | main battery 6 x 4 in instead of 8 x 4.1 in; carrier: 3 torpedo mount(s), 0 surplus funnel(s) and 1 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Greece
 
@@ -4141,7 +4142,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Elli (ex-Fei Hung) | Light cruiser | 1914 | stable since 1.2.53 | 2 x 6 in / 2 x 6 in | n/a / 153 | 2600 / 2600 | 20.0 / 20.0 | - |
 | Vasilefs Konstantinos | Battleship | 1914 | stable since 1.2.48 | 10 x 13 in / 10 x 13 in | 250 / 250 | 25000 / 25000 | 20.0 / 20.0 | - |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Italy
 
@@ -4165,7 +4166,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 6 x 6 in | n/a / 51 | 11443 / 11443 | 28.0 / 28.0 | main calibre approximated 5 -> 4.9 in (largest gun available 4 in); main battery 6 x 6 in instead of 8 x 4.915748 in |
 | Aquila (1941) | cv | 1941 | stable since 1.2.78-beta.18 | 8 x 5.3 in / 8 x 6 in | n/a / 51 | 23500 / 17380 | 30.0 / 30.0 | template repaired (6 change(s)); main calibre approximated 5.3 -> 4.9 in (largest gun available 4 in); main battery 8 x 6 in instead of 8 x 4.915748 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Japan
 
@@ -4196,7 +4197,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Shokaku | cv | 1941 | stable since 1.2.78-beta.18 | 16 x 5 in / 11 x 6 in | 165 / 95 | 32105 / 14550 | 34.5 / 34.5 | main battery 11 x 6 in instead of 16 x 5 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed; range reduced to low; 2 secondary gun mount(s) removed for weight; armour thinned to 57% |
 | Agano | Light cruiser | 1942 | stable since 1.2.53 | 6 x 6 in / 6 x 6 in | 60 / 37 | 6652 / 7046 | 35.0 / 35.0 | armour thinned to 61% |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Netherlands
 
@@ -4205,7 +4206,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Holland | Light cruiser | 1898 | stable since 1.2.53 | 2 x 6 in / 2 x 6 in | n/a / 100 | 3970 / 3970 | 20.0 / 20.0 | armour thinned to 94% |
 | Java | Light cruiser | 1925 | stable since 1.2.53 | 10 x 6 in / 8 x 6 in | 75 / 62 | 6670 / 6670 | 30.0 / 30.0 | main battery 8 x 6 in instead of 10 x 6 in; armour thinned to 83% |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Portugal
 
@@ -4215,7 +4216,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Dom Carlos I (Cândido Reis 1910 | Light cruiser | 1898 | stable since 1.2.53 | 4 x 6 in / n/a | n/a | 4186 / n/a | 22.0 / n/a | built before the builder report was kept |
 | São Gabriel | Light cruiser | 1899 | stable since 1.2.53 | 2 x 6 in / n/a | n/a | 1771 / n/a | 17.5 / n/a | built before the builder report was kept |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Russia
 
@@ -4240,7 +4241,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 9 x 6 in | n/a / 51 | 11443 / 12510 | 28.0 / 28.0 | 1 surplus gun mount(s) removed (carrier); main battery 9 x 6 in instead of 8 x 5 in |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.21 | 8 x 4 in / 15 x 6 in | n/a / 51 | 16510 / 15442 | 24.0 / 24.0 | 3 surplus gun mount(s) removed (carrier); main battery 15 x 6 in instead of 8 x 4 in; carrier: 10 torpedo mount(s), 0 surplus funnel(s) and 0 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Scandinavia
 
@@ -4250,7 +4251,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Viking | Light cruiser | 1891 | stable since 1.2.75-beta.4 | 2 x 6 in / 2 x 6 in | n/a / 55 | 1120 / 1120 | 15.0 / 15.0 | - |
 | Frithjof | Light cruiser | 1896 | stable since 1.2.75-beta.4 | 2 x 5 in / 2 x 5 in | n/a / 68 | 1360 / 1360 | 15.0 / 15.0 | - |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Spain
 
@@ -4267,7 +4268,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Carrier Mk4 | cv | 1939 | stable since 1.2.78-beta.18 | 8 x 5 in / 3 x 6 in | n/a / 51 | 11443 / 12171 | 28.0 / 28.0 | main battery 3 x 6 in instead of 8 x 5 in; carrier: 6 torpedo mount(s) and 0 surplus funnel(s) removed |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.18 | 8 x 4 in / 2 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | main battery 2 x 4 in instead of 8 x 4 in; carrier: 6 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## United Kingdom
 
@@ -4319,7 +4320,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | Implacable | cv | 1944 | stable since 1.2.78-beta.21 | 8 x 4.5 in / 8 x 6 in | 114 / 114 | 32110 / 17081 | 32.5 / 32.5 | main battery 8 x 6 in instead of 8 x 4.5 in; carrier: 2 torpedo mount(s), 1 surplus funnel(s) and 0 empty barbette(s) removed |
 | Vanguard | Battleship | 1946 | stable since 1.2.48 | 8 x 15 in / 8 x 15 in | 356 / 356 | 44500 / 44878 | 30.0 / 30.0 | - |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## United States
 
@@ -4342,7 +4343,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 | North Carolina (BB-55) | Battleship | 1941 | stable since 1.2.75-beta.4 | 9 x 16 in / 9 x 16 in | 305 / 269 | 36600 / 36600 | 28.0 / 28.0 | armour thinned to 88% |
 | Essex | cv | 1942 | stable since 1.2.78-beta.18 | 12 x 5 in / 15 x 6 in | 102 / 102 | 27066 / 16513 | 33.0 / 33.0 | 1 surplus gun mount(s) removed (carrier); main battery 15 x 6 in instead of 12 x 5 in; carrier: 4 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Not in the pack yet
 
@@ -4350,7 +4351,7 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; st
 - 141 classes could not be built within the game's limits yet (no hull or parts that take the historical layout, or too heavy even with the thinnest armour). The builder keeps trying them as the hull and part data improve.
 - Destroyers, torpedo boats, carriers and submarines are not in the pack yet.
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309), 24 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 
 
@@ -4440,7 +4441,7 @@ F10 switches: *ImmuneZone* (the display) and *ImmuneZoneAi* (the AI's use of it)
 
 # In-game help: Iron Admiral - new mechanics
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.1 (DIP_GG_Fixes 1.11.2309) / stable 1.2.78.2, 24 December 2026._
 
 _This page mirrors the chapter **Iron Admiral - new mechanics** of the game's built-in Help (main menu / Esc -> Help), 81 sections, as they stand in the newest beta. It is generated from `payload/Mods/help.csv` and `English.lng` in the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral) at every release; a chapter added in a beta may not be in the stable line yet._
 
@@ -5375,6 +5376,10 @@ How shells fly, hit, pierce armour and do damage, and how many hits a ship of ea
 [ON] Damage a ship brings from the campaign counts the same as damage in the battle.
 [OFF] In the first battle after the game is started it counts 2.5 times: a ship with 40 % damage sinks at her first hit.
 
+*#638 DeckTubeFlaskLocal* (default ON)
+[ON] When a shell bursts the air flask of a torpedo on deck, the ship takes only local damage and catches fire. If the warhead itself goes off, nothing changes. The same for your ships and the AI's.
+[OFF] As before: on destroyers and torpedo boats the damage of such a burst is multiplied and can sink the ship at once.
+
 *#46 HistoricalGuns* (default ON)
 [ON] Historical rate of fire and range of naval guns by calibre and gun generation (Mk) - each generation fires and reaches like real guns of its period (DIP compressed most ranges)
 [OFF] Rate of fire and range of every gun as in the game data (DIP compressed most ranges).
@@ -5680,7 +5685,7 @@ Continued from the previous chapter.
 Continued from the previous chapter.
 
 *#207 SeaRepair* (default ON)
-[ON] Campaign (experimental until tested): ships at sea make makeshift repairs - their damage falls a little every turn, but never below half of the worst damage since their last repair in port.
+[ON] Campaign: ships at sea make makeshift repairs - their damage falls a little every turn, but never below half of the worst damage since their last repair in port.
 [OFF] Damaged ships stay as damaged as they are until they reach a port.
 
 *#208 SeaRepairPerTurn* (default OFF)
@@ -6331,6 +6336,14 @@ Continued from the previous chapter.
 [ON] The flames of a burning magazine or turret are yellow to orange-red.
 [OFF] They are blue-white, as in the game.
 
+*#582 VisualTracersGpu* (default ON)
+[ON] The tracers of the light anti-aircraft guns are moved by the graphics card instead of the processor. The picture stays the same, and so do hits and losses. If the card cannot do it, the processor draws them as before. The line above the description shows what is in use.
+[OFF] The processor draws them as before.
+
+*#583 VisualWhitecapsGpu* (default ON)
+[ON] The foam patches on the crests of high waves are sized, turned and faded by the graphics card instead of the processor. The picture stays the same. When you switch this, the sea has no whitecaps for a few seconds.
+[OFF] The processor draws them as before.
+
 *#168 BattleDispatchPanel* (default ON)
 [ON] During battle the last dispatches (hits, damage, torpedo attacks, identification, withdrawals) stay in a panel on the left of the screen, newest first, it folds to a tab (key F6)
 [OFF] Dispatches appear only for a few seconds above the ship they concern.
@@ -6362,6 +6375,10 @@ Continued from the previous chapter.
 *#211 SpectacularSinking* (default ON)
 [ON] Large ships sink spectacularly - torpedoed on one side they capsize, a magazine hit blows them up (turrets thrown off, fires, bow-first plunge), others break their back or settle burning.
 [OFF] Ships sink with the game's own motion and effects.
+
+*#633 MagazineSinking* (default ON)
+[ON] After a magazine explosion a large ship goes down by the end that was hit and is gone after 60 to 90 seconds; one that turns keel up floats for up to 2 minutes. How steep she goes and whether she rolls over follows from her weight, her speed and where the water comes in. When a main magazine amidships or two main magazines at once explode, she breaks in two. The part of the wreck above the water still stops shells, torpedoes and ships; once she is completely under, nothing of her does. Needs "Spectacular sinking" (211).
+[OFF] As before: large ships do not blow up this way, they sink slowly, stay afloat for many minutes and stop them all that time.
 
 *#628 SinkingFiresStay* (default ON)
 [ON] Fires and smoke stay on a sinking ship.
@@ -6542,7 +6559,7 @@ Continued from the previous chapter.
 
 **Playing on an Apple Silicon Mac?** Follow the [Mac Setup preview and manual installation guide](Running-Iron-Admiral-on-macOS) for Sikarugir, Windows Steam and D3DMetal.
 
-_Reference: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307) / stable 1.2.78.1, 23 December 2026._
+_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
 
 Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam, Windows): MelonLoader 0.7.3, TweaksAndFixes 3.21.1, the DIP The Great Game 1.3.5 data with all changes and the DIP_GG_Fixes add-on. Close the game before installing. Internet access is needed during installation and on the first launch.
 
@@ -6593,10 +6610,10 @@ Use this when you already have MelonLoader 0.7.3 (0.6.6 also works), or the inst
 
 ## D. Updating
 
-- Current versions: stable **1.2.78.2**, beta **1.2.78.2**. When both numbers are the same, there is no separate beta: the beta line has the same version.
+- Current versions: stable **1.2.78.2**, beta **1.2.79-beta.1**. When both numbers are the same, there is no separate beta: the beta line has the same version.
 - At the start of the game the mod asks GitHub for a new version (F10 155). A red button at the upper left of the main menu and on the campaign map shows it. The button downloads the new version at once; it is active after the next start of the game.
-- A window in the main menu, *The Ministry of Logs*, asks whether you want to send logs to the author. It comes at every start until you say yes. Yes also switches on beta versions and the instant update: new versions, betas included, then install themselves when the game starts. If you say no, nothing changes.
-- Each of these has its own switch in F10: 158 (logs), 154 (*Beta updates*) and 227 (instant update). In a new installation all three are off, and you get stable versions only.
+- A window in the main menu, *The Ministry of Logs*, asks whether you want to send logs and your ship designs to the author. It comes at every start until you say yes. Yes also switches on beta versions and the instant update: new versions, betas included, then install themselves when the game starts. If you say no, nothing changes.
+- Each of these has its own switch in F10: 158 (logs), 637 (ship designs), 154 (*Beta updates*) and 227 (instant update). In a new installation all four are off, and you get stable versions only.
 - By hand: install the new zip the same way; the installer backs up the previous Mods folder.
 - The beta is published only on [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) (pre-release) and through the in-game updater, not on Nexus. See [Beta testing](Beta-testing).
 
@@ -6626,7 +6643,7 @@ The full README is in the package and in the repository: [README_EN.txt](https:/
 
 # Licence and contributions
 
-_Mirror of `NOTICE.md, CONTRIBUTING.md, LICENSE` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.78.2. The repository file is the source of truth._
+_Mirror of `NOTICE.md, CONTRIBUTING.md, LICENSE` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.1. The repository file is the source of truth._
 
 # Third-party components
 
@@ -7172,7 +7189,7 @@ Still slow? Post the log as described in [Reporting problems](Reporting-problems
 
 # Reporting problems
 
-The mod sends nothing by itself. When something looks wrong, make a report and add it to an issue on GitHub.
+The mod does not send reports. When something looks wrong, make a report and add it to an issue on GitHub. Logs, ship designs and battle replays are sent only if you switched that on (F10 158, 637, 488). Details: [Shared designs, Privacy](Shared-designs#privacy).
 
 ## 1. Create the report
 
@@ -7446,7 +7463,7 @@ Since 1.2.77-beta.109. Players' ship designs and their battle records travel bet
 ## How it works
 
 1. **You design and fight.** The mod keeps a battle record for every design: battles, wins, draws, losses, ships lost (`UserData\IronAdmiral\design_stats.csv`).
-2. **You share.** With *Share logs* on (F10, or the question in the main menu), the mod sends to the author your new shared designs when you save them in the designer (not generated `[gen]` ones, not those shipped with the mod; at most 30 at a time, each only once), and the battle record of your designs after each battle. *F10 > Ministry of Spanners > Share screenshots and designs* sends them at once.
+2. **You share.** With *Share logs* and *Share designs* on (F10 158 and 637, or the question in the main menu), the mod sends to the author your new shared designs when you save them in the designer (not generated `[gen]` ones, not those shipped with the mod; at most 30 at a time, each only once), and the battle record of your designs after each battle. *F10 > Ministry of Spanners > Share screenshots and designs* puts a zip of your 30 newest designs on your desktop and, with both switches on, also sends it at once. Up to 1.2.78.1 *Share logs* alone was enough; since 1.2.78.2 designs have their own switch, off until you say yes.
 3. **The author's intake checks every file.** Each shipment carries a signature; files without it are rejected. A design must be a valid `.bindesign` (size, design id, not a duplicate of a design already in the pack) and is built in the game - a design the game cannot build is moved aside. Battle records must have the known columns and plausible numbers (wins + draws + losses not above battles, at most 200 battles per design per shipment).
 4. **Accepted designs and records are published** in the [designs folder of the repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/beta/designs), with a checksum for every file.
 5. **Every player receives them.** At game start the mod downloads the designs and the record pool it does not have yet, checks each file against its checksum and adds new designs to the game's shared designs (it never overwrites a design you already have). No new beta is needed. Switch: F10 #319 *DesignExchange* (Ship design).
@@ -7457,11 +7474,18 @@ Since 1.2.77-beta.109. Players' ship designs and their battle records travel bet
 
 **Turn speed.** When a shared design fits the type, year and technology, the AI takes it instead of generating a new one. Generating designs is one of the slowest parts of the end of turn: in a 1934 test campaign the random ship generator alone took 5.0 s of one turn. Every good shared design for a type and period is a design the AI does not have to generate in that period.
 
-**A challenge with your name on it.** An accepted design keeps its name and is listed with your name in `Mods\IronAdmiralDesigns\Community\CREDITS.txt` - the name you set in F10 (*ShareCreditName*), otherwise your anonymous tester id. Its battle record shows how it does against everyone else's designs, in every campaign that uses it.
+**A challenge with your name on it.** An accepted design keeps its name and is listed with your name in `Mods\IronAdmiralDesigns\Community\CREDITS.txt` - the name you set in F10 (*ShareCreditName*), otherwise your random tester number. Its battle record shows how it does against everyone else's designs, in every campaign that uses it.
 
 ## Privacy
 
-Nothing is sent while *Share logs* is off. Only logs, `.bindesign` files and the battle record are sent - no saves, no other files. Your Windows user name is removed from the logs. Received files are kept for 90 days. Downloading the shared designs needs no consent; it reads the public repository, like the update check.
+- **Logs** (F10 158): the log of each battle, the last lines after an error and the session log.
+- **Designs** (F10 637, only together with 158): each design you save in the designer and the battle record of your designs. Accepted designs and records are published on GitHub, go to every player and stay there.
+- **Replays** (F10 488, also without 158): battles in which a ship was sunk. They may be shown publicly on Discord (#replays) and on the [replay page](https://klaudiuszledwoch.github.io/Iron-Admiral/replays/).
+- **Only when you click:** your newest save with the current log, and the places of your aircraft on a carrier.
+
+All four are off until you say yes or click. The files go to a private Discord channel of mine, each with a random tester number and the name you typed (F10 158), if any. Your Windows user name is removed from the logs. Received files are kept for 90 days.
+
+ Downloading the shared designs needs no consent; it reads the public repository, like the update check.
 
 ## Order of designs
 
