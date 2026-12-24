@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.5. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
+<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.6. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
 <link rel="alternate" type="text/markdown" href="Changelog-PL.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog PL &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-PL">this page on GitHub</a> &middot; <a href="Changelog-PL.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.79-beta.5</p>
+stable 1.2.78.2 / beta 1.2.79-beta.6</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -378,7 +378,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.5</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.5. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.6. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16472,6 +16472,26 @@ OKRĘTY PODWODNE
 - Projekty okrętów podwodnych trzymają się prędkości nawodnej kadłuba i silnika. Dotąd pole prędkości na większych kadłubach miało zakres od 26 do 45 w. Starsze projekty, które były za szybkie, są obniżane do limitu przy otwarciu w projektancie.
 - Bryzg na dziobie okrętu podwodnego jest mniejszy i słabszy.
 - Poprawione: projekty okrętów podwodnych nie są już sprzedawane ani przekazywane innym krajom jako okręty nawodne, a inne kraje nie proszą już o ich budowę w ten sposób. Okręty, które już są w zapisie, zostają.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1735. IRON ADMIRAL 1.2.79-BETA.6 (DIP_GG_FIXES 1.11.2314) - OKRĘTY PODWODNE W KAMPANII, WŁASNE WARTOŚCI KADŁUBÓW LOTNISKOWCÓW - 2026-12-24
+--------------------------------------------------------------------------
+
+PROJEKTOWANIE OKRĘTÓW I LOTNISKOWCE
+- Osiem lotniskowców z własnym modelem kadłuba (F10 640) ma teraz także własne wartości kształtu kadłuba, stateczności, pływalności, zasięgu, zwrotności i widoczności. Dotąd wszystkie osiem miało takie same. Masa silników się nie zmienia, więc projekty z beta.5 ważą tyle co dotąd.
+- Szerokość i zanurzenie okrętu podwodnego floty z własnym modelem kadłuba (F10 641) można teraz także zwiększać, a nie tylko zmniejszać.
+- Bryzg na dziobie lotniskowców z własnym modelem kadłuba jest mniejszy i słabszy.
+- Samoloty z HMS Illustrious (własny model kadłuba) startują teraz z pokładu lotniczego, a nie wysoko nad nim.
+- Od tej bety, już przy aktualizacji do niej, F10 343, 374, 640 i 641 zostają po aktualizacji moda tak, jak są ustawione. Jeśli wcześniejsza aktualizacja wyłączyła któryś z nich, trzeba go włączyć przed dalszą grą w kampanii, która go potrzebuje. Tylko aktualizacja z 1.2.78-beta.905 lub starszej jeden raz wyłącza 343 i 374.
+- Opis F10 640 i pomoc mówią teraz prawdę: lotniskowce z własnym modelem kadłuba projektuje na razie tylko gracz, a kraje sterowane przez komputer pozostają przy kadłubach lotniskowców z gry.
+- Znane: samoloty nie podążają dokładnie za ruchem pokładu, więc na HMS Illustrious mogą być trochę nad nim lub pod nim; na pozostałych lotniskowcach z gry samoloty nadal startują nad pokładem; na USS Lexington wiele stanowisk dział leży blisko siebie, więc nie każde przyjmie naraz działo podwójne; na czterech starszych kadłubach okrętów podwodnych okręty są nadal rysowane za duże; podgląd w projektancie nadal nazywa okręt podwodny Destroyer Design.
+
+OKRĘTY PODWODNE W KAMPANII
+- Nowość, eksperymentalna: przy włączonym F10 343 (zakładka Ministry of Grand Schemes, po restarcie gry, na początku wyłączony) w kampanii można zamawiać okręty podwodne. 14 klas pojawia się wraz z technologiami, dla gracza i dla krajów sterowanych przez komputer. Dotąd nie było żadnej klasy do zamówienia. Klasy stawiające miny pozostają zablokowane.
+- Nowość, eksperymentalna: przy włączonym także F10 374 (na początku wyłączony) okno pyta, który własny projekt okrętu podwodnego dostaną zamówione okręty. Mają wyporność, atak, prędkość, zasięg, skrytość i koszt tego projektu i zachowują go po zapisaniu i wczytaniu gry, także po usunięciu projektu. Okręty bez projektu mają wartości swojej klasy.
+- Pomoc w grze ma nowy rozdział &quot;Submarines in the campaign&quot; (po angielsku i niemiecku): która technologia daje którą klasę i jak zamówić okręty według własnego projektu.
+- Sprawdziłem to tylko w kampaniach zaczynających się w 1930 roku i nie przez dłuższy czas, dlatego ważne są zgłoszenia wszystkiego, co wygląda dziwnie.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

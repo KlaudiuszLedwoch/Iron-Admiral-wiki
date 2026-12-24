@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.5. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
+<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.6. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
 <link rel="alternate" type="text/markdown" href="Changelog-EN.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog EN &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-EN">this page on GitHub</a> &middot; <a href="Changelog-EN.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.79-beta.5</p>
+stable 1.2.78.2 / beta 1.2.79-beta.6</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -378,7 +378,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.5</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.5. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 24 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.6. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16477,6 +16477,26 @@ SUBMARINES
 - Submarine designs keep to the surface speed of their hull and engine. Before, the speed field went from 26 to 45 kn on the larger hulls. Older designs that were too fast are lowered to the limit when you open them in the designer.
 - The splash at the bow of a submarine is smaller and fainter.
 - Fixed: submarine designs are no longer sold or given to other nations as surface ships, and other nations no longer ask you to build one that way. Ships already in a save stay.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1735. IRON ADMIRAL 1.2.79-BETA.6 (DIP_GG_FIXES 1.11.2314) - SUBMARINES IN THE CAMPAIGN, CARRIER HULLS WITH VALUES OF THEIR OWN - 2026-12-24
+--------------------------------------------------------------------------
+
+SHIP DESIGN AND CARRIERS
+- The eight carriers with a hull model of their own (F10 640) now also have values of their own for hull form, stability, floatability, endurance, turning and visibility. Until now all eight had the same. The engines keep their weight, so designs made with beta.5 weigh the same as before.
+- Beam and draught of the fleet submarine with a hull model of its own (F10 641) can now be made larger as well, not only smaller.
+- The bow splash of the carriers with a hull model of their own is smaller and fainter.
+- Aircraft of HMS Illustrious (own hull model) now take off from her flight deck, not high above it.
+- From this beta on, and already with the update to it, F10 343, 374, 640 and 641 stay as you have set them when the mod is updated. If an earlier update has put one of them back to off, switch it on again before you go on with a campaign that needs it. Only an update from 1.2.78-beta.905 or older puts 343 and 374 back to off once.
+- The texts of F10 640 and of the help now say it right: only you can design the carriers with a hull model of their own for now, computer nations keep the carrier hulls of the game.
+- Known: aircraft do not follow the moving deck exactly, so on HMS Illustrious they can be a little above or below it; on the other carriers of the game aircraft still take off above the deck; on USS Lexington many gun places are close together, so not every place can carry a twin gun at the same time; on the four older submarine hulls the boats are still drawn too large; the overview in the designer still calls a submarine a Destroyer Design.
+
+SUBMARINES IN THE CAMPAIGN
+- New, experimental: with F10 343 on (Ministry of Grand Schemes, restart the game, off at first), submarines can be ordered in a campaign. 14 classes come with the technologies, for you and for the computer nations. Until now there was no class to order. The minelaying classes stay locked.
+- New, experimental: with F10 374 on as well (off at first), a window asks which of your submarine designs the ordered boats get. They have the displacement, attack, speed, range, stealth and cost of that design and keep it after saving and loading, also if you delete the design later. Boats without a design have the values of their class.
+- The help has a new chapter &quot;Submarines in the campaign&quot;: which technology brings which class and how to order boats of your own design.
+- I have tried this only in campaigns that begin in 1930 and not over a longer time, so please report anything odd.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
