@@ -12,7 +12,7 @@ Source: https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki (mirror https://kl
 
 _Wiki as of 25 December 2026. Stable line: **Iron Admiral 1.2.78.2**. Beta line: **1.2.79-beta.7**._
 
-_Reference: Iron Admiral 1.2.79-beta.4 (DIP_GG_Fixes 1.11.2312) / stable 1.2.78.2, 24 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315) / stable 1.2.78.2, 25 December 2026._
 
 Iron Admiral is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game 1.3.5, TweaksAndFixes 3.21.1 and MelonLoader 0.7.3. It adds a battle and campaign AI that fights back, a deeper economy, fog of war, occupation and independence mechanics, series production, division, torpedo and gun orders in battle, and a historical overhaul of ballistics, penetration, damage, gun performance and ship weights.
 
@@ -109,7 +109,7 @@ Sources: [NavWeaps - Nathan Okun's articles on armour and penetration](https://n
 
 # Beta testing
 
-_Reference: Iron Admiral 1.2.79-beta.4 (DIP_GG_Fixes 1.11.2312) / stable 1.2.78.2, 24 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315) / stable 1.2.78.2, 25 December 2026._
 
 _Current beta: **1.2.79-beta.7** (25 December 2026). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
 
@@ -2404,7 +2404,7 @@ The AI great powers design their new ships in the background while you are on th
 
 # Citadel: armour, buoyancy and bulkheads
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (16 December 2026). The same text is in the game's Help (Esc -> Help -> Iron Admiral - new mechanics)._
+_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026. The same text is in the game's Help (Esc -> Help -> Iron Admiral - new mechanics)._
 
 ## What the citadel is
 
@@ -2470,6 +2470,26 @@ In the game these designs show "Designed by Badkapp (Shippack)" or "Designed by 
 - **DIP GG** (Dreadnought Improvement Project) - the base Iron Admiral runs on.
 - **ChonkE (XxChonkExX)** - CV Barebone Modification (MIT): the carrier ship type, carrier hulls and the air wing study behind Iron Admiral's carriers.
 - 3D models of aircraft and ships: listed with their licences in `Mods/IronAdmiral_Models/CREDITS.txt`.
+
+## Hull models of the carriers and submarines
+
+The hulls of the aircraft carriers and submarines are changed copies of these models. No endorsement by the original authors is implied. The changes are listed model by model in `Mods/IronAdmiral_Models/CREDITS_own_hulls.txt`.
+
+| Model | Author | Licence |
+|---|---|---|
+| [HMS Illustrious (87)](https://sketchfab.com/3d-models/hms-illustrious-87-7fb7b077473e48d1801c3c789d169ae9) | [SB-129](https://sketchfab.com/hrd4588) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [German Aircraft Carrier Graf Zeppelin (low poly)](https://sketchfab.com/3d-models/german-aircraft-carrier-graf-zeppelin-low-poly-826d09ed54ab425a83ba09e82f082c70) | [Goetz von Berlichingen](https://sketchfab.com/vonBerlichingen) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [USS Lexington](https://sketchfab.com/3d-models/uss-lexington-cc7d287ba3a34c219aa41b7890adbbd7) | [kriss50](https://sketchfab.com/kriss50) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [USS Essex (CV-9)](https://sketchfab.com/3d-models/uss-essex-cv-9-a0e0ed780fe6489188622efa8e4bacad) | [kriss50](https://sketchfab.com/kriss50) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [USS Langley](https://sketchfab.com/3d-models/uss-langley-0419518f2a544499acece4bb223fe8e9) | [kriss50](https://sketchfab.com/kriss50) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [IJN Shinano](https://sketchfab.com/3d-models/ijn-shinano-23b3cfa42dd04e388da866b58dbf76b3) | [xNotDumb](https://sketchfab.com/xNotDumb) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [IJN Soryu](https://sketchfab.com/3d-models/ijn-soryu-433e0828a4ee4fb68e744e36a8828e3b) | [42manako](https://sketchfab.com/42manako) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Japanese Aircraft Carrier Hosho](https://sketchfab.com/3d-models/japanese-aircraft-carrier-hosho-86d7cfdf955a44ebb033d4b5188f2f22) | [kriss50](https://sketchfab.com/kriss50) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [WWII Submarine](https://sketchfab.com/3d-models/wwii-submarine-5b1417d8eb3e408581e0ad7b87c37f5d) | [Anex](https://sketchfab.com/Anexis) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [U-65 Uboat](https://sketchfab.com/3d-models/u-65-uboat-acc0695e00d445cc9f9bec6cccbd193f) | [martyn169](https://sketchfab.com/martyn169) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Type VII D U-boat](https://sketchfab.com/3d-models/type-vii-d-u-boat-da8cc9fafbb7440d9b9203349302eb35) | [martyn169](https://sketchfab.com/martyn169) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Low poly Type XXI Submarine](https://sketchfab.com/3d-models/low-poly-type-xxi-submarine-0ff124b1141b470998f83319801fe1dd) | [SIpriv](https://sketchfab.com/SIpriv) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [French Submarine Cruiser Surcouf](https://sketchfab.com/3d-models/french-submarine-cruiser-surcouf-eb728c76b39f462683fa8987f55da59a) | [martyn169](https://sketchfab.com/martyn169) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Players
 
@@ -2543,7 +2563,7 @@ _Updated 22 November 2026 - latest beta 1.2.78-beta.550, stable 1.2.77.9. Bug fi
 1. **Designer fixes** - the citadel note moves to a corner with a close button (#500); deck torpedo tubes on capital ships can explode when hit, multi-gun turret reload by historical figures (#501).
 2. **Admirals** - first my own admiral (Klod76): enemy AI in battle and the autonomy of the player's divisions follow his profile; stylised portrait on the fleet card, the pre-battle screen and the dispatch log.
 3. **Player profiles from battle logs** - a tool that builds a player's tactical profile from his battles; the base for admirals of other players (portraits only with consent).
-4. **Carriers, submarines and mines finished** - submarines diving and fighting in battle, then building them in the campaign (#470).
+4. **Carriers, submarines and mines** - done with 1.2.79-beta.7: carriers and submarines have hulls of their own, submarines fight in custom battles, and attacks of enemy submarines in the campaign can be fought as battles. Still open: battles of your own submarines in the campaign, surfacing and deck guns (#470).
 5. **Citadel and armour layers** - plate by plate instead of fixed multipliers (#116), buoyancy, longitudinal bulkheads.
 6. **Economy that follows history** - coal and oil fields apart (#197), oil logistics, faster campaign start after 1890 (#194).
 7. **Technology tree as one piece** (#363).
@@ -2697,10 +2717,10 @@ _Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24
 
 | Area | DIP 1.3.5 | Iron Admiral | Status |
 |---|---|---|---|
-| Submarines | Abstract campaign submarines only | Submarine designer (submarine hulls, tubes, deck guns); historical submarine and anti-submarine data; submarines in battle as a test feature | beta only, experimental switches (since 1.2.78-beta.41) |
+| Submarines | Abstract campaign submarines only | A ship class of their own (SS) with six hulls and ready designs; historical submarine and anti-submarine data; attacks of enemy submarines on your ships can be fought as battles, in custom battles each side has a submarine | beta only, on by default since 1.2.79-beta.7 |
 | Mines | - | Minefields in the campaign, mine technologies (added to older saves), minelayers | beta only (since 1.2.78-beta.188) |
 
-_Reference: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) / stable 1.2.78.2, 24 December 2026._
+_Reference: submarines Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; mines Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308), 24 December 2026._
 
 ## Armour and survivability
 
@@ -3962,8 +3982,6 @@ Videos of these strikes: [Videos](Videos).
 I develop Iron Admiral alone, and the code, the historical calibration and the battle AI take all the time I have. What the mod lacks is everything that lets other players find it and understand it. I would welcome one or more people who want to take care of that side of the project. This is unpaid - the mod is free and stays free - and it is not about selling anything. It is about showing the mod and explaining it.
 
 ## What would help most
-
-- **Mount places for the carrier models.** 16 of the 17 carrier models have no mount places of their own yet. Turn on F10 > Ship design > 510 "CarrierMountEditor", set the places on one model in the ship designer and press "Save and send to the author" - the file comes straight to me and goes into the mod with your name. How it works: [Naval aviation](Naval-aviation#carrier-designer-and-mount-places-betas-863-872), [video](https://youtu.be/_k2ybvMP7-4). Open models: uss_langley, uss_lexington, uss_hornet, uss_essex, uss_midway, hms_colossus, hms_illustrious, hms_implacable, ijn_hosho, ijn_akagi, ijn_soryu, ijn_zuiho, ijn_shinano, it_impero, cn_haihung, foxhole_carrier.
 
 - **A player's manual.** A guide that explains the new mechanics from the player's side: what changed in battle and in the campaign, how to use the division orders, what the F10 switches do, how to read the battle report. The in-game help chapter and the [Campaign guide](Campaign-guide) are the starting material; the wiki is the place for it.
 - **Battle videos.** Recorded battles with commentary, showing the AI, the ballistics and the orders at work. Short clips of single features are as useful as full battles.
@@ -6646,7 +6664,7 @@ Continued from the previous chapter.
 
 **Playing on an Apple Silicon Mac?** Follow the [Mac Setup preview and manual installation guide](Running-Iron-Admiral-on-macOS) for Sikarugir, Windows Steam and D3DMetal.
 
-_Reference: Iron Admiral 1.2.79-beta.4 (DIP_GG_Fixes 1.11.2312) / stable 1.2.78.2, 24 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315) / stable 1.2.78.2, 25 December 2026._
 
 Iron Admiral is a complete package for **Ultimate Admiral: Dreadnoughts** (Steam, Windows): MelonLoader 0.7.3, TweaksAndFixes 3.21.1, the DIP The Great Game 1.3.5 data with all changes and the DIP_GG_Fixes add-on. Close the game before installing. Internet access is needed during installation and on the first launch.
 
@@ -6794,7 +6812,7 @@ By sending a contribution (code, data, text, images or any other material) you c
 
 # Naval aviation
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (DIP_GG_Fixes 1.11.2288), 16 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026, for the carrier hulls and their guns. The other sections were last checked on 1.2.78-beta.1015, 16 December 2026, except where they name a newer version._
 
 Iron Admiral adds aircraft to the battles: spotting seaplanes off the catapults, carrier torpedo strikes and torpedo bombers flying from shore bases. All of it is in the current beta and can be switched off in the F10 panel. The pictures on this page are screenshots taken by the mod in test battles.
 
@@ -6910,7 +6928,7 @@ Naval aviation has a budget of its own - the fourth slider in the game's **Finan
 
 Since the 1.2.78 beta ([issue #104](https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues/104) - building carriers as real, sinkable ships) the carrier is a ship of your fleet, not a ship "beyond the horizon".
 
-- **Designer:** carrier hulls of their own ship type (CV), drawn with a carrier model that follows the year of the design. Ready historical carrier designs per nation and era, 1914 onwards, each with the air group of its period.
+- **Designer:** eight carrier hulls of their own ship type (CV), each with its own model.
 - **Cost:** a carrier costs three times as much to build and five times as much to keep as a surface ship of its size - the air group, its crews and fuel are part of the bill.
 - **Campaign:** a carrier at sea supports battles of its own forces within its strike radius and reports enemy forces around it. A carrier strike from the campaign map is a battle of its own: it has to be fought or auto-resolved before End Turn, and an auto-resolved strike damages the target ships and costs aircraft just like a fought one.
 - **Battle:** a carrier keeps beyond the enemy's gun range and flies off its air group in waves. A carrier sunk, burning out or surrendered flies off no more waves. A hit in the hangar while aircraft are being prepared is worse the more aircraft and fuel are aboard. A carrier division you have given an order keeps it; a carrier never closes on a distant enemy on its own.
@@ -6919,15 +6937,17 @@ Since the 1.2.78 beta ([issue #104](https://github.com/KlaudiuszLedwoch/Iron-Adm
 
 It builds on ChonkE's [CV Barebone Modification](https://github.com/XxChonkExX/Ultimate-Admiral-Dreadnoughts-CV-Barebone-Modification) (MIT).
 
-**Own hull models (experimental, since 1.2.79-beta.5).** Switch F10 640 on (Ministry of Silly Hulls) and restart the game. The ship designer then offers carrier hulls with their real shape: HMS Illustrious (Britain), Graf Zeppelin (Germany), USS Lexington, USS Essex and USS Langley (USA) and Shinano, Soryu and Hosho (Japan). The other carriers are drawn as before: a carrier model over the hull of another ship. Since 1.2.79-beta.6 each of the eight has values of its own for hull form, stability, floatability, endurance, turning and visibility, and aircraft of HMS Illustrious take off from her flight deck; they do not follow the moving deck exactly yet. For now only you can design them, computer nations keep the carrier hulls of the game. They have been tried in campaigns for a short time only, so please report anything odd. Leave the switch on as long as a campaign has ships or designs with these hulls; without it the hulls are unknown to the game.
+**Carrier hulls (since 1.2.79-beta.7).** Every aircraft carrier has a hull with a model of its own, in its real shape: USS Langley (technology Seaplane Carrier), Hosho (Seaplane Carrier, Japan only), Soryu (Flying-Off Deck), USS Lexington (Capital Ship Conversion), Graf Zeppelin (Carrier Task Group), HMS Illustrious (Armoured Hangar), USS Essex (Fast Carrier Task Force) and Shinano (Fast Carrier Task Force, Japan only). Only researched technologies count, never the year. A hull of another nation is offered until a nation has researched one of its own of the same or a later technology. The old hulls, borrowed from cruisers, are gone: when an older campaign is opened, ships and designs on them get a ready new design on the nearest new hull. There is no way back, and an older version of the mod cannot open the campaign once it is saved.
+
+**Guns on the carriers (since 1.2.79-beta.7).** The guns that were part of the models are gone. In their places, on the galleries at the edge of the deck and beside the island, are mounts for your own guns from 2 inches up. A carrier from beta.5 or beta.6 with guns on the old places gets the ready design of the same hull when the campaign is loaded.
 
 ## Carrier designer and mount places (betas 863-872)
 
-A carrier is designed like any other ship: pick a CV hull, set displacement, speed, armour and the air group (fighters, dive bombers, torpedo bombers), then place the island, funnels and guns. The hull is drawn with one of 17 historical carrier models, chosen by nation and year - for example Langley, Lexington, Hornet, Essex and Midway for the USA, Hosho, Akagi, Soryu, Zuiho and Shinano for Japan, Colossus, Illustrious and Implacable for Britain, Graf Zeppelin for Germany.
+A carrier is designed like any other ship: pick a CV hull, set displacement, speed, armour and the air group (fighters, dive bombers, torpedo bombers), then place the island, funnels and guns.
 
-**Mount places.** Each carrier model can have mount places of its own - where the island, secondary towers, funnels, guns and casemate guns stand on that model. A model with a mount file uses only those places; they follow the model when the hull changes size. A model without a file keeps the mount places of its hull. Graf Zeppelin has a file; the other models are open (see [Help wanted](Help-wanted)).
+**Mount places (until 1.2.79-beta.6).** Each carrier model can have mount places of its own - where the island, secondary towers, funnels, guns and casemate guns stand on that model. A model with a mount file uses only those places; they follow the model when the hull changes size. A model without a file keeps the mount places of its hull.
 
-**Mount editor** (F10 > Ship design > switch 510 "CarrierMountEditor", off by default):
+**Mount editor (until 1.2.79-beta.6)** (F10 > Ship design > switch 510 "CarrierMountEditor", off by default):
 
 - Open a carrier in the designer; the panel "Carrier mounts" appears. Buttons < and > step through all carrier models.
 - Choose the kind of place: Island / tower, Sec. tower, Funnel, Gun centre, Gun side, Barbette, Casemate.
@@ -6936,7 +6956,7 @@ A carrier is designed like any other ship: pick a CV hull, set displacement, spe
 - The marker shows what stands there - an island block, a funnel, a gun with its barrel, a casemate.
 - "Save file" stores the places of the model in `Mods\IronAdmiral_Models\<model>.mounts.csv`. "Save and send to the author" also sends the file to me, so it can go into the mod.
 
-Video: [Carrier mount editor](https://youtu.be/_k2ybvMP7-4) (2 min) - setting the mount places of Graf Zeppelin.
+Video: [Carrier mount editor](https://youtu.be/_k2ybvMP7-4) (2 min) - setting the mount places of Graf Zeppelin. It shows the carrier models before 1.2.79-beta.7.
 
 [![Carrier mount editor](https://img.youtube.com/vi/_k2ybvMP7-4/hqdefault.jpg)](https://youtu.be/_k2ybvMP7-4)
 
@@ -6952,7 +6972,7 @@ Video: [Carrier mount editor](https://youtu.be/_k2ybvMP7-4) (2 min) - setting th
 
 Videos of air strikes (6 November 2026): [Videos](Videos).
 
-The mod takes screenshots of the spectacular moments (strikes, catapult launches, heavy hits, sinkings). They are saved in `UserData\IronAdmiral\screens`, with a JPG copy in `screens\jpg` that can be dragged straight into a GitHub comment, and added to the game's Steam screenshot library. Switches: *AirStrikeScreenshots*, *ScreenshotsJpg*, *ScreenshotsToSteam*.
+With *AirStrikeScreenshots* switched on (off by default) the mod takes screenshots of the spectacular moments (strikes, catapult launches, heavy hits, sinkings). They are saved in `UserData\IronAdmiral\screens`, with a JPG copy in `screens\jpg` that can be dragged straight into a GitHub comment, and added to the game's Steam screenshot library. Switches: *AirStrikeScreenshots*, *ScreenshotsJpg*, *ScreenshotsToSteam*.
 
 ## Switches
 
@@ -7250,7 +7270,7 @@ Every ship with torpedoes in a recorded battle: the range and speed the battle a
 
 # Frame rate - what costs what
 
-_Reference: Iron Admiral 1.2.78-beta.1015 (16 December 2026). The effect measurements below are from beta 419 (18 November 2026)._
+_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026. The effect measurements below are from beta 419 (18 November 2026)._
 
 ## Measured cost of the mod's effects
 
@@ -7276,7 +7296,7 @@ No single effect dominates any more.
 
 ## Mod settings (F10)
 
-- **AdaptiveQuality (#328)** - when the frame rate stays below the floor for 3 s (default 30 fps, 45 recommended) the picture steps down one level:
+- **AdaptiveQuality (#328)** - when the frame rate stays below the floor for 3 s (default 45 fps) the picture steps down one level:
   1. lighter mod effects (fewer flak and smoke puffs, no steel sheen)
   2. mod effects off (hull foam, wake, mist, fire glow and others)
   3. shadows at half distance
@@ -7343,7 +7363,7 @@ A mod screenshot in JPG is about 0.1-2 MB. Your own screenshots (F12 in Steam) c
 
 # ReShade with Iron Admiral
 
-_Reference: Iron Admiral 1.2.78-beta.440, ReShade 6.8, 20 November 2026._
+_Reference: the F10 switches named here are those of Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026. Set-up, advice and preset: Iron Admiral 1.2.78-beta.440 with ReShade 6.8, 20 November 2026._
 
 ReShade is a free post-processing tool that works on the finished picture of a game. It runs together with MelonLoader and Iron Admiral: I play with it myself. This page tells you how to set it up for Ultimate Admiral: Dreadnoughts and, above all, which ReShade effects double the effects Iron Admiral already draws - two effects doing the same job cost frames twice and usually look worse.
 
@@ -7743,7 +7763,7 @@ Battles recorded in Iron Admiral 1.2.77 (betas of 6 November 2026), cut to the a
 
 [![Carrier mount editor](https://img.youtube.com/vi/_k2ybvMP7-4/hqdefault.jpg)](https://youtu.be/_k2ybvMP7-4)
 
-**Carrier mount editor** (2 min) - setting the mount places of the Graf Zeppelin carrier model in the ship designer: island, guns along the deck edges, guns at the bow and stern, casemates. See [Naval aviation](Naval-aviation#carrier-designer-and-mount-places-betas-863-872). [Watch](https://youtu.be/_k2ybvMP7-4)
+**Carrier mount editor** (2 min) - setting the mount places of the Graf Zeppelin carrier model in the ship designer: island, guns along the deck edges, guns at the bow and stern, casemates. It shows the carrier models before 1.2.79-beta.7. See [Naval aviation](Naval-aviation#carrier-designer-and-mount-places-betas-863-872). [Watch](https://youtu.be/_k2ybvMP7-4)
 
 ## Naval aviation, 6 November 2026
 
