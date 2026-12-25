@@ -10,7 +10,7 @@ Source: https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki (mirror https://kl
 
 # Iron Admiral - mod for Ultimate Admiral: Dreadnoughts
 
-_Wiki as of 25 December 2026. Stable line: **Iron Admiral 1.2.78.2**. Beta line: **1.2.79-beta.7**._
+_Wiki as of 25 December 2026. Stable line: **Iron Admiral 1.2.78.2**. Beta line: **1.2.79-beta.8**._
 
 _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315) / stable 1.2.78.2, 25 December 2026._
 
@@ -111,7 +111,7 @@ Sources: [NavWeaps - Nathan Okun's articles on armour and penetration](https://n
 
 _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315) / stable 1.2.78.2, 25 December 2026._
 
-_Current beta: **1.2.79-beta.7** (25 December 2026). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
+_Current beta: **1.2.79-beta.8** (25 December 2026). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
 
 Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` saved right after the problem; the log contains the mod's own battle summaries (hit rates, ballistics, hit types, damage by place, generator times), which is what I calibrate from.
 
@@ -1613,6 +1613,7 @@ Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` s
 | 1.2.79-beta.5 | Carriers with their own hulls, submarine speeds (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.79-beta.6 | Submarines in the campaign, carrier hulls with values of their own (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.79-beta.7 | New hulls for all carriers and submarines (changelog: [EN](Changelog-EN)) | new - reports welcome |
+| 1.2.79-beta.8 | Battles of your own submarines, new rules for escorts (changelog: [EN](Changelog-EN)) | new - reports welcome |
 
 ## Earlier betas, now in the stable line
 
@@ -1687,7 +1688,7 @@ Point-blank action at 0.2 km, 80% hit chance; the enemy cruiser's panel is fully
 
 # Campaign guide
 
-_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 25 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.7. The repository file is the source of truth._
+_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 25 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.8. The repository file is the source of truth._
 
 
 _Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.78.2; latest beta: 1.2.78-beta.827. Updated with every release._
@@ -2180,7 +2181,7 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 - **New hulls for carriers and submarines (1.2.79-beta.7).** All aircraft carriers and submarines have hulls with models of their own; the old hulls, borrowed from cruisers, destroyers and torpedo boats, are gone. A hull comes with its technology, never with the year: USS Langley (Seaplane Carrier), Hosho (Seaplane Carrier), Soryu (Flying-Off Deck), USS Lexington (Capital Ship Conversion), Graf Zeppelin (Carrier Task Group), HMS Illustrious (Armoured Hangar), USS Essex (Fast Carrier Task Force), Shinano (Fast Carrier Task Force), Type UB II (Pressure Hull), Type U 63 (Submarine Diesel), the fleet submarine (Supercharged Diesel), Surcouf (Improved Pressure Hull), Type VII D (Welded Pressure Hull), Type XXI (High-Capacity Battery). Hosho and Shinano are for Japan only, and a carrier hull of another nation is offered until your nation has researched one of its own of the same or a later technology. When you open an older campaign, every ship and design on an old hull gets a ready new design on the nearest new hull; name, crew, place, state and dates stay. There is no way back, and an older version of the mod cannot open the campaign once it is saved, so copy the save first if you may want to go back. Carriers can be chosen for a custom battle.
 - **Battleships alone are prey at night.** Battleships are slow and see little in the dark. A faster enemy with cruisers and destroyers finds them first and picks the range, and a night battle can then open at a few kilometres - an ambush, not a bug. Give every battle group a screen of light cruisers and destroyers: they scout ahead, see the enemy earlier and meet his torpedo craft before they reach your battleships.
 
-**Submarines.** Iron Admiral is built on DIP, and DIP switched submarines off. Since 1.2.79-beta.7 they are on by default. To switch them off: F10, tab "Ministry of Grand Schemes" (campaign AI), switch #343 Submarines; this needs a restart. The switches in each tab are sorted by their number and spread over several pages - use the < and > buttons at the bottom of the window; the line above them shows which numbers the page holds. Custom battles have their own switch, #518 CustomBattleSubs, on one of the last pages of the tab "Ministry of Cunning Tactics" (battle AI). They are still experimental, and the work to bring them back goes on beta by beta. Since 1.2.79-beta.6 an update of the mod leaves #343 and #374 as you have set them. Leave them on as long as a campaign has submarines.
+**Submarines.** Iron Admiral is built on DIP, and DIP switched submarines off. Since 1.2.79-beta.7 they are on by default. To switch them off: F10, tab "Ministry of Grand Schemes" (campaign AI), switch #343 Submarines; this needs a restart. The switches in each tab are sorted by their number and spread over several pages - use the < and > buttons at the bottom of the window; the line above them shows which numbers the page holds. Custom battles have their own switch, #518 CustomBattleSubs, on one of the last pages of the tab "Ministry of Cunning Tactics" (battle AI). They are still experimental, and the work to bring them back goes on beta by beta. The updates to 1.2.79-beta.7 and 1.2.79-beta.8 each switch #343 and #374 on once, afterwards an update leaves them as you have set them. Leave them on as long as a campaign has submarines.
 
 **Port growth.** The mod has no rule of its own for natural port growth. A finished paid expansion, however, is a percentage of the capacity the game computes for the port, so an expanded port also gains more from the game's own growth.
 
@@ -2194,7 +2195,7 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 
 **Quadruple turrets.** A mount of four guns reloads at most 15 % slower than the historical rate of its gun. Before, the penalty reached 50 %.
 
-**Submarine designs and battles.** Submarines are a ship class of their own (SS) since 1.2.79-beta.7. In a custom battle each side has a submarine with the newest submarine design of your own that her nation has the technology for, otherwise with a ready design (F10 518 CustomBattleSubs). The design gives her model and length, the bow tubes of a salvo, speed and range under the water, and how hard she is to find and to sink. She also fires when no ship in the battle has a torpedo tube. You give your submarine her orders from her marker: free attack, attack target, hold fire, withdraw. "Withdraw" takes her out of the battle when nobody hunts her and she is at least 5 km from the enemy. The mod sets her depth: periscope depth while she closes and fires, deep after a salvo or while she is hunted. Destroyers, torpedo boats, escort ships and light cruisers can find her within about 3 km, from 1936 larger warships too. Destroyers, torpedo boats and escort ships then attack her with depth charges. A submarine spreads the torpedoes of a salvo over about 500 m at the target, less at very close range or when she fires few torpedoes. She has to guess the target's speed and course, so she misses more often at long range, against short ships such as destroyers, and when her nation has little fire control technology. Half of all salvos or more miss the ship they were aimed at, and better fire control technology helps a little. A salvo that misses can still hit another ship of the formation. Soon after the first salvo the other side is alarmed, and later salvos miss more often. History is the reason: in the Second World War more than half of the torpedo attacks of British and American submarines missed. These rules are the same for your boats and the enemy's, in the campaign and in custom battles. In the campaign, enemy boats share out their targets: for three minutes after a salvo the next boat takes the largest other ship within her reach, if there is one. After every salvo the two nearest destroyers, torpedo boats or escort ships within 5 km go to the place it came from and search there for 60 seconds of battle. The nearer they are to her and the better their hydrophone or sonar, the better their chance. Your own escorts get this order once for each salvo, and you can give them another one at any time. A search or a hunt ends their Screen, Scout or Follow order and they do not return to it by themselves, so please give it again. A division with larger ships keeps its course. Torpedoes that leave no track do not betray the place, the search then begins with the first hit. When one of your ships sees the tracks of enemy torpedoes, a warning in the dispatch log and above that ship gives their number, bearing and distance, so that you can turn away. The warning above the ship needs the switch BattleDispatchBubbles, which is on by default. Once a track has been seen, ships also try to turn away from submarine torpedoes by themselves: ships of the computer, except the leading ship of a retreating division, and yours when their division has the order to avoid torpedoes or when they sail alone (switch PlayerAvoidTorpedoes, on by default). Each looks for the course on which the fewest torpedoes would hit her, and keeps her course when no turn is better. She can still be hit. Afterwards ships go back to their course, their point or their order, such as follow, screen or scout. A new order from you always goes first. The dispatch log says when one of your ships turns away. Shells do not hit a submarine. She stays under the water for the whole battle and does not use her deck gun, and the design cannot be chosen on the set-up screen. When enemy submarines attack your ships in a campaign, you can fight that battle in the same way. A submarine design is not picked for a destroyer or torpedo boat slot of a surface force.
+**Submarine designs and battles.** Submarines are a ship class of their own (SS) since 1.2.79-beta.7. In a custom battle each side has a submarine with the newest submarine design of your own that her nation has the technology for, otherwise with a ready design (F10 518 CustomBattleSubs). The design gives her model and length, the bow tubes of a salvo, speed and range under the water, and how hard she is to find and to sink. She also fires when no ship in the battle has a torpedo tube. You give your submarine her orders from her marker: free attack (the nearest enemy ship, warship or transport), attack target, hold fire, withdraw. "Withdraw" takes her out of the battle when nobody hunts her and she is at least 5 km from the enemy. The mod sets her depth: periscope depth while she closes and fires, deep after a salvo or while she is hunted. Destroyers, torpedo boats, escort ships and light cruisers can find her within about 3 km, larger warships only with a sonar. Ships with depth charges then attack her, light cruisers too. A ship without depth charges does not attack submarines at all. In the campaign the depth charges must be built in, and older ships get them only by a refit. In a custom battle destroyers and torpedo boats carry the depth charges their nation has researched. A submarine spreads the torpedoes of a salvo over about 500 m at the target, less at very close range or when she fires few torpedoes. She has to guess the target's speed and course, so she misses more often at long range, against short ships such as destroyers, and when her nation has little fire control technology. Half of all salvos or more miss the ship they were aimed at, and better fire control technology helps a little. A salvo that misses can still hit another ship of the formation. Soon after the first salvo the other side is alarmed, and later salvos miss more often. History is the reason: in the Second World War more than half of the torpedo attacks of British and American submarines missed. These rules are the same for your boats and the enemy's, in the campaign and in custom battles. In the campaign, enemy boats share out their targets: for three minutes after a salvo the next boat takes the largest other ship within her reach, if there is one. After every salvo up to two destroyers, torpedo boats, escort ships or light cruisers with a hydrophone or sonar within 5 km go to the place it came from and search there for 60 seconds of battle. Divisions that also have depth charges go first. A ship with neither keeps her order. The nearer they are to her and the better their hydrophone or sonar, the better their chance. Your own escorts get this order once for each salvo, and you can give them another one at any time. After a search or a hunt they go back to their earlier order by themselves. If you give them a new order meanwhile, they keep it. A division with larger ships keeps its course. Torpedoes that leave no track do not betray the place, the search then begins with the first hit. When one of your ships sees the tracks of enemy torpedoes, a warning in the dispatch log and above that ship gives their number, bearing and distance, so that you can turn away. The warning above the ship needs the switch BattleDispatchBubbles, which is on by default. Once a track has been seen, ships also try to turn away from submarine torpedoes by themselves: ships of the computer, except the leading ship of a retreating division, and yours when their division has the order to avoid torpedoes or when they sail alone (switch PlayerAvoidTorpedoes, on by default). Each looks for the course on which the fewest torpedoes would hit her, and keeps her course when no turn is better. She can still be hit. Afterwards ships go back to their course, their point or their order, such as follow, screen or scout. A new order from you always goes first. The dispatch log says when one of your ships turns away. Shells do not hit a submarine. She stays under the water for the whole battle and does not use her deck gun, and the design cannot be chosen on the set-up screen. When enemy submarines attack your ships in a campaign, you can fight that battle in the same way. Since 1.2.79-beta.8 this also holds when your own submarines attack ships: you command only the submarines there, without a ship, and you may decline with the button "Do Not Attack", then there is no battle. In these battles the side that sank more tonnage wins. A submarine design is not picked for a destroyer or torpedo boat slot of a surface force.
 
 **What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 
@@ -2910,7 +2911,7 @@ The vanilla side comes from the base game's own data files compared file by file
 
 # Feature overview (EN / PL)
 
-_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 25 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.7. The repository file is the source of truth._
+_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 25 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.8. The repository file is the source of truth._
 
 ```text
 Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) - CO DAJE TEN MOD
@@ -4005,7 +4006,7 @@ No commitment is needed. One good video or one clear guide chapter already helps
 
 # Historical classes
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 _This page is generated at every release from the class pack and the builder report; edit the sources, not the page._
 
@@ -4035,7 +4036,7 @@ Columns: each comparison shows **historical / in game**. The in-game figures com
 | United States | 16 | 16 |
 | **Total** | **228** | **228** |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## How close the designs are
 
@@ -4063,7 +4064,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 4 x 6 in | n/a / 51 | 11443 / 11443 | 28.0 / 28.0 | main battery 4 x 6 in instead of 8 x 5 in |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.21 | 8 x 4 in / 12 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | 2 surplus gun mount(s) removed (carrier); main battery 12 x 4 in instead of 8 x 4 in; carrier: 6 torpedo mount(s), 1 surplus funnel(s) and 0 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## China
 
@@ -4079,7 +4080,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Carrier Mk4 | cv | 1939 | stable since 1.2.78-beta.18 | 8 x 5 in / 3 x 5 in | n/a / 51 | 11443 / 12580 | 28.0 / 28.0 | main battery 3 x 5 in instead of 8 x 5 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.18 | 8 x 4 in / 12 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | 1 surplus gun mount(s) removed (carrier); main battery 12 x 4 in instead of 8 x 4 in; carrier: 4 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## France
 
@@ -4121,7 +4122,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Joffre | cv | 1938 | stable since 1.2.78-beta.21 | 0 x 0 in / 6 x 6 in | 105 / 0 | 18000 / 18395 | 33.5 / 33.5 | main battery 6 x 6 in instead of 0 x 0 in; carrier: 10 torpedo mount(s), 3 surplus funnel(s) and 0 empty barbette(s) removed; range reduced to low |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.21 | 0 x 0 in / 2 x 6 in | n/a / 51 | 16510 / 15760 | 24.0 / 24.0 | main battery 2 x 6 in instead of 0 x 0 in; carrier: 2 torpedo mount(s), 0 surplus funnel(s) and 0 empty barbette(s) removed; funnel heavy_ca_funnel_1_ca on a mount |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Germany
 
@@ -4158,7 +4159,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Admiral Hipper | Heavy/armoured cruiser | 1939 | stable since 1.2.53 | 8 x 8 in / 9 x 8 in | 80 / 80 | 16170 / 16170 | 32.0 / 32.0 | main battery 9 x 8 in instead of 8 x 8 in |
 | Jade | cv | 1942 | stable since 1.2.78-beta.21 | 8 x 4.1 in / 6 x 4 in | 51 / 51 | 18160 / 18160 | 21.0 / 21.0 | main battery 6 x 4 in instead of 8 x 4.1 in; carrier: 3 torpedo mount(s), 0 surplus funnel(s) and 1 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Greece
 
@@ -4167,7 +4168,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Elli (ex-Fei Hung) | Light cruiser | 1914 | stable since 1.2.53 | 2 x 6 in / 2 x 6 in | n/a / 153 | 2600 / 2600 | 20.0 / 20.0 | - |
 | Vasilefs Konstantinos | Battleship | 1914 | stable since 1.2.48 | 10 x 13 in / 10 x 13 in | 250 / 250 | 25000 / 25000 | 20.0 / 20.0 | - |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Italy
 
@@ -4191,7 +4192,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 6 x 6 in | n/a / 51 | 11443 / 11443 | 28.0 / 28.0 | main calibre approximated 5 -> 4.9 in (largest gun available 4 in); main battery 6 x 6 in instead of 8 x 4.915748 in |
 | Aquila (1941) | cv | 1941 | stable since 1.2.78-beta.18 | 8 x 5.3 in / 8 x 6 in | n/a / 51 | 23500 / 17380 | 30.0 / 30.0 | template repaired (6 change(s)); main calibre approximated 5.3 -> 4.9 in (largest gun available 4 in); main battery 8 x 6 in instead of 8 x 4.915748 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Japan
 
@@ -4222,7 +4223,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Shokaku | cv | 1941 | stable since 1.2.78-beta.18 | 16 x 5 in / 11 x 6 in | 165 / 95 | 32105 / 14550 | 34.5 / 34.5 | main battery 11 x 6 in instead of 16 x 5 in; carrier: 2 torpedo mount(s) and 0 surplus funnel(s) removed; range reduced to low; 2 secondary gun mount(s) removed for weight; armour thinned to 57% |
 | Agano | Light cruiser | 1942 | stable since 1.2.53 | 6 x 6 in / 6 x 6 in | 60 / 37 | 6652 / 7046 | 35.0 / 35.0 | armour thinned to 61% |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Netherlands
 
@@ -4231,7 +4232,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Holland | Light cruiser | 1898 | stable since 1.2.53 | 2 x 6 in / 2 x 6 in | n/a / 100 | 3970 / 3970 | 20.0 / 20.0 | armour thinned to 94% |
 | Java | Light cruiser | 1925 | stable since 1.2.53 | 10 x 6 in / 8 x 6 in | 75 / 62 | 6670 / 6670 | 30.0 / 30.0 | main battery 8 x 6 in instead of 10 x 6 in; armour thinned to 83% |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Portugal
 
@@ -4241,7 +4242,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Dom Carlos I (Cândido Reis 1910 | Light cruiser | 1898 | stable since 1.2.53 | 4 x 6 in / n/a | n/a | 4186 / n/a | 22.0 / n/a | built before the builder report was kept |
 | São Gabriel | Light cruiser | 1899 | stable since 1.2.53 | 2 x 6 in / n/a | n/a | 1771 / n/a | 17.5 / n/a | built before the builder report was kept |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Russia
 
@@ -4266,7 +4267,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Carrier Mk4 | cv | 1939 | stable since 1.2.77-beta.240 | 8 x 5 in / 9 x 6 in | n/a / 51 | 11443 / 12510 | 28.0 / 28.0 | 1 surplus gun mount(s) removed (carrier); main battery 9 x 6 in instead of 8 x 5 in |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.21 | 8 x 4 in / 15 x 6 in | n/a / 51 | 16510 / 15442 | 24.0 / 24.0 | 3 surplus gun mount(s) removed (carrier); main battery 15 x 6 in instead of 8 x 4 in; carrier: 10 torpedo mount(s), 0 surplus funnel(s) and 0 empty barbette(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Scandinavia
 
@@ -4276,7 +4277,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Viking | Light cruiser | 1891 | stable since 1.2.75-beta.4 | 2 x 6 in / 2 x 6 in | n/a / 55 | 1120 / 1120 | 15.0 / 15.0 | - |
 | Frithjof | Light cruiser | 1896 | stable since 1.2.75-beta.4 | 2 x 5 in / 2 x 5 in | n/a / 68 | 1360 / 1360 | 15.0 / 15.0 | - |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Spain
 
@@ -4293,7 +4294,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Carrier Mk4 | cv | 1939 | stable since 1.2.78-beta.18 | 8 x 5 in / 3 x 6 in | n/a / 51 | 11443 / 12171 | 28.0 / 28.0 | main battery 3 x 6 in instead of 8 x 5 in; carrier: 6 torpedo mount(s) and 0 surplus funnel(s) removed |
 | Carrier Mk5 | cv | 1943 | stable since 1.2.78-beta.18 | 8 x 4 in / 2 x 4 in | n/a / 51 | 16510 / 16510 | 24.0 / 24.0 | main battery 2 x 4 in instead of 8 x 4 in; carrier: 6 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## United Kingdom
 
@@ -4345,7 +4346,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | Implacable | cv | 1944 | stable since 1.2.78-beta.21 | 8 x 4.5 in / 8 x 6 in | 114 / 114 | 32110 / 17081 | 32.5 / 32.5 | main battery 8 x 6 in instead of 8 x 4.5 in; carrier: 2 torpedo mount(s), 1 surplus funnel(s) and 0 empty barbette(s) removed |
 | Vanguard | Battleship | 1946 | stable since 1.2.48 | 8 x 15 in / 8 x 15 in | 356 / 356 | 44500 / 44878 | 30.0 / 30.0 | - |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## United States
 
@@ -4368,7 +4369,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 | North Carolina (BB-55) | Battleship | 1941 | stable since 1.2.75-beta.4 | 9 x 16 in / 9 x 16 in | 305 / 269 | 36600 / 36600 | 28.0 / 28.0 | armour thinned to 88% |
 | Essex | cv | 1942 | stable since 1.2.78-beta.18 | 12 x 5 in / 15 x 6 in | 102 / 102 | 27066 / 16513 | 33.0 / 33.0 | 1 surplus gun mount(s) removed (carrier); main battery 15 x 6 in instead of 12 x 5 in; carrier: 4 torpedo mount(s) and 0 surplus funnel(s) removed |
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 ## Not in the pack yet
 
@@ -4376,7 +4377,7 @@ _Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 202
 - 141 classes could not be built within the game's limits yet (no hull or parts that take the historical layout, or too heavy even with the thinnest armour). The builder keeps trying them as the hull and part data improve.
 - Destroyers, torpedo boats, carriers and submarines are not in the pack yet.
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316), 25 December 2026; stable line 1.2.78.2. Historical data: [data/historical](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/data/historical) (sources listed there)._
 
 
 
@@ -4466,7 +4467,7 @@ F10 switches: *ImmuneZone* (the display) and *ImmuneZoneAi* (the AI's use of it)
 
 # In-game help: Iron Admiral - new mechanics
 
-_Reference: Iron Admiral 1.2.79-beta.7 (DIP_GG_Fixes 1.11.2315) / stable 1.2.78.2, 25 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.8 (DIP_GG_Fixes 1.11.2316) / stable 1.2.78.2, 25 December 2026._
 
 _This page mirrors the chapter **Iron Admiral - new mechanics** of the game's built-in Help (main menu / Esc -> Help), 83 sections, as they stand in the newest beta. It is generated from `payload/Mods/help.csv` and `English.lng` in the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral) at every release; a chapter added in a beta may not be in the stable line yet._
 
@@ -4834,7 +4835,7 @@ Measured on 18 November 2026 (beta 415): the same battle of 6 ships at 3840x2160
 - VSync: keep it on - it caps the frame rate at the screen refresh and adds no work.
 
 *Mod settings (F10)*
-- AdaptiveQuality (#328): when the frame rate falls below the floor (default 30 fps, 45 recommended) the mod lowers the game's quality step by step and then switches its own effects off (hull foam, wake, mist, fire glow and others). Above the upper value (60 fps) they come back. As the last steps it draws the 3D scene at a lower resolution (1920x1080, then 1280x720) - the order tiles, cards, labels and windows of the mod are drawn on top at full resolution and stay sharp. A step that gives no frames (the processor is the limit) is skipped. Everything returns when the battle ends.
+- AdaptiveQuality (#328): when the frame rate falls below the floor (default 45 fps) the mod lowers the game's quality step by step and then switches its own effects off (hull foam, wake, mist, fire glow and others). Above the upper value (60 fps) they come back. As the last steps it draws the 3D scene at a lower resolution (1920x1080, then 1280x720) - the order tiles, cards, labels and windows of the mod are drawn on top at full resolution and stay sharp. A step that gives no frames (the processor is the limit) is skipped. Everything returns when the battle ends.
 - Independent of the frame rate, the mod's sea effects are dropped when the camera is far from the ships: some from 1.5 km, the rest from 4 km.
 - The frame counter (FpsCounter) shows next to the number whether the processor (CPU limit) or the graphics card (GPU limit) holds the frame rate back.
 - Short of frames in a large battle: VisualHullFoam and VisualWake off give the most.
@@ -4957,7 +4958,7 @@ Switch: PilotSkill (F10 #468).
 
 *Quadruple turrets.* A mount of four guns reloads at most 15 % slower than the historical rate of its gun. Before, the penalty reached 50 %.
 
-*Submarine designs and battles.* Submarines are a ship class of their own. In a custom battle each side has a submarine with the newest submarine design of your own that her nation has the technology for, otherwise with a ready design (F10 518 CustomBattleSubs). The design gives her model and length, the bow tubes of a salvo, speed and range under the water, and how hard she is to find and to sink. She also fires when no ship in the battle has a torpedo tube. You give your submarine her orders from her marker: free attack, attack target, hold fire, withdraw. "Withdraw" takes her out of the battle when nobody hunts her and she is at least 5 km from the enemy. The mod sets her depth: periscope depth while she closes and fires, deep after a salvo or while she is hunted. Destroyers, torpedo boats, escort ships and light cruisers can find her within about 3 km, from 1936 larger warships too. Destroyers, torpedo boats and escort ships then attack her with depth charges. A submarine spreads the torpedoes of a salvo over about 500 m at the target, less at very close range or when she fires few torpedoes. She has to guess the target's speed and course, so she misses more often at long range, against short ships such as destroyers, and when her nation has little fire control technology. Half of all salvos or more miss the ship they were aimed at, and better fire control technology helps a little. A salvo that misses can still hit another ship of the formation. Soon after the first salvo the other side is alarmed, and later salvos miss more often. History is the reason: in the Second World War more than half of the torpedo attacks of British and American submarines missed. These rules are the same for your boats and the enemy's, in the campaign and in custom battles. In the campaign, enemy boats share out their targets: for three minutes after a salvo the next boat takes the largest other ship within her reach, if there is one. After every salvo the two nearest destroyers, torpedo boats or escort ships within 5 km go to the place it came from and search there for 60 seconds of battle. The nearer they are to her and the better their hydrophone or sonar, the better their chance. Your own escorts get this order once for each salvo, and you can give them another one at any time. A search or a hunt ends their Screen, Scout or Follow order and they do not return to it by themselves, so please give it again. A division with larger ships keeps its course. Torpedoes that leave no track do not betray the place, the search then begins with the first hit. When one of your ships sees the tracks of enemy torpedoes, a warning in the dispatch log and above that ship gives their number, bearing and distance, so that you can turn away. The warning above the ship needs the switch BattleDispatchBubbles, which is on by default. Once a track has been seen, ships also try to turn away from submarine torpedoes by themselves: ships of the computer, except the leading ship of a retreating division, and yours when their division has the order to avoid torpedoes or when they sail alone (switch PlayerAvoidTorpedoes, on by default). Each looks for the course on which the fewest torpedoes would hit her, and keeps her course when no turn is better. She can still be hit. Afterwards ships go back to their course, their point or their order, such as follow, screen or scout. A new order from you always goes first. The dispatch log says when one of your ships turns away. Shells do not hit a submarine. She stays under the water for the whole battle and does not use her deck gun, and the design cannot be chosen on the set-up screen. When enemy submarines attack your ships in a campaign, you can fight that battle in the same way. A submarine design is not picked for a destroyer or torpedo boat slot of a surface force.
+*Submarine designs and battles.* Submarines are a ship class of their own. In a custom battle each side has a submarine with the newest submarine design of your own that her nation has the technology for, otherwise with a ready design (F10 518 CustomBattleSubs). The design gives her model and length, the bow tubes of a salvo, speed and range under the water, and how hard she is to find and to sink. She also fires when no ship in the battle has a torpedo tube. You give your submarine her orders from her marker: free attack, attack target, hold fire, withdraw. "Free attack" goes for the nearest enemy ship, warship or transport. "Withdraw" takes her out of the battle when nobody hunts her and she is at least 5 km from the enemy. The mod sets her depth: periscope depth while she closes and fires, deep after a salvo or while she is hunted. Destroyers, torpedo boats, escort ships and light cruisers can find her within about 3 km, larger warships only with a sonar. Ships with depth charges then attack her, light cruisers too. A ship without depth charges does not attack submarines at all. In the campaign the depth charges must be built in, and older ships get them only by a refit. In a custom battle destroyers and torpedo boats carry the depth charges their nation has researched. A submarine spreads the torpedoes of a salvo over about 500 m at the target, less at very close range or when she fires few torpedoes. She has to guess the target's speed and course, so she misses more often at long range, against short ships such as destroyers, and when her nation has little fire control technology. Half of all salvos or more miss the ship they were aimed at, and better fire control technology helps a little. A salvo that misses can still hit another ship of the formation. Soon after the first salvo the other side is alarmed, and later salvos miss more often. History is the reason: in the Second World War more than half of the torpedo attacks of British and American submarines missed. These rules are the same for your boats and the enemy's, in the campaign and in custom battles. In the campaign, enemy boats share out their targets: for three minutes after a salvo the next boat takes the largest other ship within her reach, if there is one. After every salvo up to two destroyers, torpedo boats, escort ships or light cruisers with a hydrophone or sonar within 5 km go to the place it came from and search there for 60 seconds of battle. Divisions that also have depth charges go first. A ship with neither keeps her order. The nearer they are to her and the better their hydrophone or sonar, the better their chance. Your own escorts get this order once for each salvo, and you can give them another one at any time. After a search or a hunt they go back to their earlier order by themselves. If you give them a new order meanwhile, they keep it. A division with larger ships keeps its course. Torpedoes that leave no track do not betray the place, the search then begins with the first hit. When one of your ships sees the tracks of enemy torpedoes, a warning in the dispatch log and above that ship gives their number, bearing and distance, so that you can turn away. The warning above the ship needs the switch BattleDispatchBubbles, which is on by default. Once a track has been seen, ships also try to turn away from submarine torpedoes by themselves: ships of the computer, except the leading ship of a retreating division, and yours when their division has the order to avoid torpedoes or when they sail alone (switch PlayerAvoidTorpedoes, on by default). Each looks for the course on which the fewest torpedoes would hit her, and keeps her course when no turn is better. She can still be hit. Afterwards ships go back to their course, their point or their order, such as follow, screen or scout. A new order from you always goes first. The dispatch log says when one of your ships turns away. Shells do not hit a submarine. She stays under the water for the whole battle and does not use her deck gun, and the design cannot be chosen on the set-up screen. When enemy submarines attack your ships in a campaign, you can fight that battle in the same way. A submarine design is not picked for a destroyer or torpedo boat slot of a surface force.
 
 *What the AI buys abroad.* When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 
@@ -5025,7 +5026,7 @@ Carrier strike waves include dive bombers where the nation flew them: the United
 
 ## 36. Submarines in the campaign
 
-Submarines are experimental and on by default. To play without them, switch off F10 > Ministry of Grand Schemes > 343 Submarines and restart the game. 374 SubmarineDesignNumbers in the same tab lets you order boats of your own design and is on as well. Leave both on as long as the campaign has submarines. The update to 1.2.79-beta.7 switches both on once, afterwards they stay as you set them.
+Submarines are experimental and on by default. To play without them, switch off F10 > Ministry of Grand Schemes > 343 Submarines and restart the game. 374 SubmarineDesignNumbers in the same tab lets you order boats of your own design and is on as well. Leave both on as long as the campaign has submarines. The updates to 1.2.79-beta.7 and 1.2.79-beta.8 each switch both on once, afterwards they stay as you set them.
 
 *Which technology brings which class*
 - Coastal submarine I: Kerosene Engine
@@ -5047,7 +5048,7 @@ Computer nations get the classes with the same technologies and order submarines
 
 *Without the technology* a class cannot be ordered. The seven minelaying classes stay locked: no technology brings them yet.
 
-When enemy submarines attack your ships, a window asks whether you fight the battle or have it resolved automatically. It is always an ambush, and you cannot avoid it. Up to eight boats take part, each with the design she was ordered with. A boat without a design fights with a ready design. The panel before the battle only says that there are submarines, not how many. The boats begin unseen, about 1.7 to 2.7 km from their target, nearer if their torpedoes do not run that far. Usually a boat fires only one salvo. A second one follows only if nobody has searched for her, three minutes later at the earliest. Escorts search for them only after the first salvo. Your ships cannot leave the battle before it ends. The battle ends when no submarine can attack any more, or after 30 minutes without a salvo, unless a boat is being hunted. Boats sunk in the battle are lost, damaged ones lose crew and must be repaired. Ships are damaged or lost as in every other battle. Damage a boat has in the campaign does not count in the battle. The game itself resolves the battles of your own submarines, those of submarines against submarines and those between computer nations. The switch is F10 643 SubmarineCampaignBattle (Ministry of Grand Schemes). In a custom battle each side has a submarine with a design (F10 518 CustomBattleSubs, chapter "Changes of early December 2026").
+When enemy submarines attack your ships, a window asks whether you fight the battle or have it resolved automatically. It is always an ambush, and you cannot avoid it. Up to eight boats take part, each with the design she was ordered with. A boat without a design fights with a ready design. The panel before the battle only says that there are submarines, not how many. The boats begin unseen, about 1.7 to 2.7 km from their target, nearer if their torpedoes do not run that far. Usually a boat fires only one salvo. A second one follows only if nobody has searched for her, three minutes later at the earliest. Escorts search for them only after the first salvo. Your ships cannot leave the battle before it ends. The battle ends when no submarine can attack any more, or after 30 minutes without a salvo, unless a boat is being hunted. Boats sunk in the battle are lost, damaged ones lose crew and must be repaired. Ships are damaged or lost as in every other battle. Damage a boat has in the campaign does not count in the battle. When your own submarines attack ships, the same window lets you fight the battle or have it resolved automatically. You command only the submarines there, without a ship. You may decline with the button "Do Not Attack": then there is no battle, no losses on either side and no victory points, and the submarines are free for new orders. If you end the turn without an answer, that means the same. If you leave the battle before the first salvo, the rest is resolved automatically. If your submarines have several such battles in a turn, the window comes for each of them, one after the other. The turn does not end before each was shown. A submarine or ship lost in one battle is missing in the next. In a battle you fight, the side that sank more tonnage wins: a submarine counts her own displacement, a transport her own tonnage. Battles are automatic if submarines meet submarines, and between computer nations. The switch is F10 643 SubmarineCampaignBattle (Ministry of Grand Schemes). In a custom battle each side has a submarine with a design (F10 518 CustomBattleSubs, chapter "Changes of early December 2026").
 
 *How to order*
 - Open the Submarines tab of the campaign, press Build and choose a class.
@@ -6716,7 +6717,7 @@ Use this when you already have MelonLoader 0.7.3 (0.6.6 also works), or the inst
 
 ## D. Updating
 
-- Current versions: stable **1.2.78.2**, beta **1.2.79-beta.7**. When both numbers are the same, there is no separate beta: the beta line has the same version.
+- Current versions: stable **1.2.78.2**, beta **1.2.79-beta.8**. When both numbers are the same, there is no separate beta: the beta line has the same version.
 - At the start of the game the mod asks GitHub for a new version (F10 155). A red button at the upper left of the main menu and on the campaign map shows it. The button downloads the new version at once; it is active after the next start of the game.
 - A window in the main menu, *The Ministry of Logs*, asks whether you want to send logs and your ship designs to the author. It comes at every start until you say yes. Yes also switches on beta versions and the instant update: new versions, betas included, then install themselves when the game starts. If you say no, nothing changes.
 - Each of these has its own switch in F10: 158 (logs), 637 (ship designs), 154 (*Beta updates*) and 227 (instant update). In a new installation all four are off, and you get stable versions only.
@@ -6760,7 +6761,7 @@ The full README is in the package and in the repository: [README_EN.txt](https:/
 
 # Licence and contributions
 
-_Mirror of `NOTICE.md, CONTRIBUTING.md, LICENSE` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 25 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.7. The repository file is the source of truth._
+_Mirror of `NOTICE.md, CONTRIBUTING.md, LICENSE` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 25 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.8. The repository file is the source of truth._
 
 # Third-party components
 
