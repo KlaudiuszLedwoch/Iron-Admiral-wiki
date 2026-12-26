@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.16. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.17. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16318,6 +16318,16 @@ CHANGES
 - Changed, not tried in the game yet: The fuel price screen says that a new price level counts from the next month.
 - Changed, not tried in the game yet: A campaign that cannot be loaded because it holds nations unknown to the installed data now names them.
 - Correction to beta.15: the limit of 30 minutes for listening with hydrophones has not been tried in the game.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1746. IRON ADMIRAL 1.2.79-BETA.17 (DIP_GG_FIXES 1.11.2325) - DEPTH CHARGES - 2026-12-26
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Depth charges, Hedgehog and Squid can be seen. Charges roll off the stern and fly to both sides, Hedgehog and Squid fly ahead, and every explosion throws up a high column of water. How many and how strong depends on the technology built into the escort: from 2 charges to patterns of 10. Switch DepthChargeEffects (F10, 647), on by default.
+- Changed, not tried in the game yet: Every charge has its own radius under the water in which it sinks or damages a submarine, larger with better technology. The depth counts too. An attack is no longer a roll of the dice from up to 1500 m away: the escort has to pass over the contact. The rules are the same for you and for the computer.
+- Changed, not tried in the game yet: Escorts carry a limited number of depth charges in a battle: 4, 6, 32, 20 or 70 by technology, 144 bombs for Hedgehog and 60 for Squid. The panel shows how many are left. A ship without charges keeps the contact but no longer attacks, and hands the hunt to one that still has some. Every battle starts with a full stock.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
