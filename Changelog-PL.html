@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.15. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
+<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.16. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
 <link rel="alternate" type="text/markdown" href="Changelog-PL.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog PL &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-PL">this page on GitHub</a> &middot; <a href="Changelog-PL.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.79-beta.15</p>
+stable 1.2.78.2 / beta 1.2.79-beta.16</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -379,7 +379,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.15</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.15. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.16. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16673,6 +16673,25 @@ NAPRAWY
 - Zmienione, jeszcze nie sprawdzone w grze: Okręt unieruchomiony jednym pociskiem traci prędkość w określonym czasie, zamiast płynąć dalej przez wiele minut.
 - Zmienione, jeszcze nie sprawdzone w grze: Kliknięcie prawym przyciskiem, które mod pomija, bo obracano kamerę, nie liczy się już jako rozkaz dla dywizji.
 - Pomoc (F1): dodane opisy tonażu inwazji, końca wojny, straconych transportów, min w bitwie i nadbudówki Carrier Island.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1745. IRON ADMIRAL 1.2.79-BETA.16 (DIP_GG_FIXES 1.11.2324) - WIADOMOŚCI KAMPANII, FLOTY A STOSUNKI, NAPRAWY - 2026-12-26
+--------------------------------------------------------------------------
+
+ZMIANY
+- Nowe, sprawdzone w grze tylko częściowo: Kliknięcie wiadomości na mapie kampanii otwiera okno z pełną treścią wszystkich wiadomości, które gra jeszcze trzyma, od najnowszej. Okno zostaje, dopóki go nie zamkniesz. Gra nie zapisuje ich dat, więc dat nie ma. W moim teście okno się otworzyło i je pokazało, ale samego kliknięcia myszą jeszcze nie sprawdziłem. Przełącznik NewsReader (F10, 645), domyślnie włączony.
+- Sprawdzone w grze: Okręty wojenne na tych samych wodach co okręty innego państwa co miesiąc zmieniają stosunki między nimi, a gra o tym informuje. Najczęściej je pogarszają, czasem poprawiają. To reguła samej gry, dotąd w tym modzie wyłączona. Działa tak samo dla gracza i komputera. W dwóch miesiącach testu stosunki żadnej pary państw nie zmieniły się o więcej niż 4 punkty. Przełącznik FleetTension (F10, 646), domyślnie włączony.
+- Sprawdzone w grze: Miesięczne saldo na mapie, w finansach i w raporcie skarbu uwzględnia handel paliwem z ostatniego miesiąca.
+- Sprawdzone w grze: Atak własnych okrętów podwodnych przebiega do okna wyniku i zamyka się bez błędów.
+- Zmienione, jeszcze nie sprawdzone w grze: Okręty podwodne nie dostają już odmowy wewnątrz czerwonego okręgu, gdy cel leży po drugiej stronie środka mapy, na przykład z Bałtyku na Atlantyk.
+- Zmienione, jeszcze nie sprawdzone w grze: Twój rozkaz dla własnego lotniskowca ma pierwszeństwo. Sam odchodzi od dział wroga tylko wtedy, gdy nie ma Twojego rozkazu.
+- Zmienione, jeszcze nie sprawdzone w grze: O poddaniu okrętu decyduje załoga, z którą zaczął bitwę. Okręt z niepełną załogą nie poddaje się już przed walką.
+- Zmienione, jeszcze nie sprawdzone w grze: Zbyt duże floty: opóźnienie dotyczy teraz każdego rozkazu, także we flotach komputera. Bitwy powyżej limitu będą inne w odbiorze.
+- Zmienione, jeszcze nie sprawdzone w grze: Klawisz T otwiera wybór celów.
+- Zmienione, jeszcze nie sprawdzone w grze: Ekran cen paliwa mówi, że nowy poziom ceny liczy się od następnego miesiąca.
+- Zmienione, jeszcze nie sprawdzone w grze: Kampania, której nie da się wczytać, bo zawiera państwa nieznane zainstalowanym danym, podaje teraz ich nazwy.
+- Sprostowanie do beta.15: limit 30 minut nasłuchu hydrofonami nie był sprawdzony w grze.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
