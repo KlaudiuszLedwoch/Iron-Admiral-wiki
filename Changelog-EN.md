@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.18. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16336,6 +16336,19 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 
 CHANGES
 - Changed, not tried in the game yet: The bar of flotation in battle shows how much of its own reserve a ship has left before she sinks. Until now it could stand at 0% while the ship was still afloat, or be partly full when she went down. Only the display has changed, not when ships sink. Two rules still differ from the bar: a ship kept afloat for 10 minutes may be given up with some reserve left, and a destroyer or torpedo boat crippled by a single shell may stay afloat at 0% for up to 5 minutes.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1748. IRON ADMIRAL 1.2.79-BETA.19 (DIP_GG_FIXES 1.11.2327) - CAMPAIGN REPAIRS - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Naval treaty: a refusal or a withdrawal stays in force until you sign yourself. A switch NavalTreatySign left on no longer signs for you a month later, and a new campaign no longer takes over the answer of an older one (#740).
+- Changed, not tried in the game yet: Foreign orders: a ship you build for another nation no longer counts against your own treaty total, only against the buyer's. When an accepted order cannot be laid down, a notice gives the reason and the request stays in the trade window (#742).
+- Changed, not tried in the game yet: Relations: gains that spread from events of other nations are now reduced by distance and size of the fleet in the same way as losses. Until now a large navy drifted towards +99 with many powers at once. Relations will be lower and wars more likely. Switch BalanceWaveSymmetric (F10), switched on once with this beta (#741).
+- Not solved yet: single jumps of relations by 50 points and more within a month (#741). The log now names the large events behind them, so please send me logs.
+- Changed, not tried in the game yet: Designs that a nation takes from the library carry the date of your campaign and no longer a later year such as 1947 or 1973. Names already given stay (#743).
+- Changed, not tried in the game yet: The computer no longer announces a new design and discards it in the same moment. It checks the design first and tries the next one (#739).
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.18. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16331,6 +16331,19 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 
 ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Pasek pływalności w bitwie pokazuje, ile okrętowi zostało jego własnego zapasu, zanim zatonie. Dotąd mógł stać na 0%, gdy okręt nadal pływał, albo być częściowo pełny, gdy okręt tonął. Zmieniło się tylko wyświetlanie, a nie to, kiedy okręty toną. Dwie zasady nadal odbiegają od paska: okręt utrzymywany na wodzie przez 10 minut może zostać porzucony z resztą zapasu, a niszczyciel lub torpedowiec unieruchomiony jednym pociskiem może do 5 minut pływać z paskiem na 0%.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1748. IRON ADMIRAL 1.2.79-BETA.19 (DIP_GG_FIXES 1.11.2327) - NAPRAWY KAMPANII - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Traktat morski: odmowa i wystąpienie obowiązują, dopóki sam nie podpiszesz. Włączony przełącznik NavalTreatySign nie podpisuje już traktatu za Ciebie miesiąc później, a nowa kampania nie przejmuje odpowiedzi z dawnej (#740).
+- Zmienione, jeszcze nie sprawdzone w grze: Zamówienia zagraniczne: okręt budowany dla innego państwa nie obciąża już Twojego limitu traktatowego, tylko limit kupującego. Gdy przyjętego zamówienia nie da się rozpocząć, komunikat podaje powód, a prośba zostaje w oknie handlu (#742).
+- Zmienione, jeszcze nie sprawdzone w grze: Relacje: wzrosty wynikające ze zdarzeń między innymi państwami są teraz osłabiane przez odległość i wielkość floty tak samo jak spadki. Dotąd duża flota dochodziła do +99 z wieloma mocarstwami naraz. Relacje będą niższe, a wojny bardziej prawdopodobne. Przełącznik BalanceWaveSymmetric (F10), włączany raz w tej becie (#741).
+- Jeszcze nierozwiązane: pojedyncze skoki relacji o 50 punktów i więcej w ciągu miesiąca (#741). Log zapisuje teraz duże zdarzenia, które je wywołują, więc proszę o logi.
+- Zmienione, jeszcze nie sprawdzone w grze: Projekty, które państwo bierze z biblioteki, mają datę Twojej kampanii, a nie późniejszy rok, na przykład 1947 lub 1973. Nadane już nazwy zostają (#743).
+- Zmienione, jeszcze nie sprawdzone w grze: Komputer nie ogłasza już nowego projektu, by w tej samej chwili go odrzucić. Najpierw go sprawdza i sięga po następny (#739).
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
