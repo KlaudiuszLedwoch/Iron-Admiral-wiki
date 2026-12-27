@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.26. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.27. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16422,6 +16422,14 @@ CHANGES
 - Changed, not tried in the game yet: Oil of a damaged or sunk submarine is black, has an uneven edge and moves with the waves. A damaged submarine leaves a trail of it.
 - Changed, not tried in the game yet: Explosions under water can be seen. The gas ball is as wide as the radius that sinks a submarine, the pale shell and the ring on the surface as wide as the radius that damages her.
 - Changed, not tried in the game yet: A mine that is swept floats up beside the minesweeper and can be seen.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1756. IRON ADMIRAL 1.2.79-BETA.27 (DIP_GG_FIXES 1.11.2335) - EXPLOSIONS UNDER WATER - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Explosions under water look closer to real ones: a white flash, a clear ball of gas that falls together, then an uneven pale cloud of bubbles that stays for a few seconds.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

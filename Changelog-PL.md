@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.26. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.27. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16417,6 +16417,14 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Ropa z uszkodzonego lub zatopionego okrętu podwodnego jest czarna, ma nieregularny brzeg i faluje razem z wodą. Uszkodzony okręt zostawia za sobą jej smugę.
 - Zmienione, jeszcze nie sprawdzone w grze: Widać wybuchy pod wodą. Kula gazu ma promień, w którym okręt podwodny tonie, a jasna otoczka i pierścień na powierzchni promień, w którym zostaje uszkodzony.
 - Zmienione, jeszcze nie sprawdzone w grze: Wytrałowana mina wypływa obok trałowca i można ją zobaczyć.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1756. IRON ADMIRAL 1.2.79-BETA.27 (DIP_GG_FIXES 1.11.2335) - WYBUCHY POD WODĄ - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Wybuchy pod wodą są bliższe prawdziwym: biały błysk, przejrzysta kula gazu, która się zapada, a potem nieregularny, blady obłok bąbelków widoczny przez kilka sekund.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
