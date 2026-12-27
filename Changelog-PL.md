@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.21. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.22. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16364,6 +16364,16 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Gdy wczytasz inną kampanię bez zamykania gry, komputer nie pomija już gotowych projektów tylko dlatego, że poprzednia kampania ich użyła albo je odrzuciła (#739).
 - Zmienione, jeszcze nie sprawdzone w grze: Poprawiana jest też data okrętów późniejsza niż Twoja kampania, także wtedy, gdy beta.19 lub beta.20 zmieniła już datę ich projektu (#743).
 - Zmienione, jeszcze nie sprawdzone w grze: F10, zakładka Campaign AI: przyciski lotnictwa morskiego (511) i ostatniego roku (512) zmieniają tylko to ustawienie, które klikniesz. W beta.20 kliknięcie kopiowało do nowych kampanii także drugie ustawienie otwartej kampanii (#744).
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1751. IRON ADMIRAL 1.2.79-BETA.22 (DIP_GG_FIXES 1.11.2330) - LOTNISKOWCE W KAMPANII, TORPEDY - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Lotniskowce w kampanii wysyłają samoloty także wtedy, gdy włączony jest przełącznik testowy AirStrikeTest (F10 numer 175). Dotąd zastępował on zwykłe naloty w bitwie kampanii. Działa teraz tylko w bitwach własnych.
+- Zmienione, jeszcze nie sprawdzone w grze: Torpedy okrętów podwodnych i samolotów zostawiają pas piany, który się rozszerza i zanika, zamiast białej kreski.
+- Zmienione, jeszcze nie sprawdzone w grze: Trafienie torpedą okrętu podwodnego lub samolotu albo miną pokazuje teraz wybuch i słup wody.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
