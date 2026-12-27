@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 26 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.17. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.18. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16323,6 +16323,14 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Widać bomby głębinowe, Hedgehoga i Squida. Bomby spadają z rufy i lecą na obie burty, Hedgehog i Squid lecą przed dziób, a każdy wybuch wyrzuca wysoki słup wody. Ich liczba i siła zależą od technologii wbudowanej w okręt eskorty: od 2 bomb do serii po 10. Przełącznik DepthChargeEffects (F10, 647), domyślnie włączony.
 - Zmienione, jeszcze nie sprawdzone w grze: Każda bomba ma własny promień rażenia pod wodą, w którym zatapia albo uszkadza okręt podwodny, większy przy lepszej technologii. Liczy się też głębokość. Atak nie jest już losowaniem z odległości do 1500 m: okręt eskorty musi przejść nad kontaktem. Zasady są takie same dla gracza i komputera.
 - Zmienione, jeszcze nie sprawdzone w grze: Okręty eskorty mają w bitwie ograniczony zapas bomb głębinowych: 4, 6, 32, 20 albo 70 zależnie od technologii, 144 pociski Hedgehoga i 60 Squida. Panel pokazuje, ile zostało. Okręt bez bomb utrzymuje kontakt, ale już nie atakuje, i oddaje pościg okrętowi, który jeszcze je ma. Każda bitwa zaczyna się z pełnym zapasem.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1747. IRON ADMIRAL 1.2.79-BETA.18 (DIP_GG_FIXES 1.11.2326) - PASEK PŁYWALNOŚCI - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Pasek pływalności w bitwie pokazuje, ile okrętowi zostało jego własnego zapasu, zanim zatonie. Dotąd mógł stać na 0%, gdy okręt nadal pływał, albo być częściowo pełny, gdy okręt tonął. Zmieniło się tylko wyświetlanie, a nie to, kiedy okręty toną. Dwie zasady nadal odbiegają od paska: okręt utrzymywany na wodzie przez 10 minut może zostać porzucony z resztą zapasu, a niszczyciel lub torpedowiec unieruchomiony jednym pociskiem może do 5 minut pływać z paskiem na 0%.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
