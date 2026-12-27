@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.27. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.28. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16430,6 +16430,15 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 
 CHANGES
 - Changed, not tried in the game yet: Explosions under water look closer to real ones: a white flash, a clear ball of gas that falls together, then an uneven pale cloud of bubbles that stays for a few seconds.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1757. IRON ADMIRAL 1.2.79-BETA.28 (DIP_GG_FIXES 1.11.2336) - SUNK SUBMARINES, TYPE XXI - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: When a submarine is sunk, air bubbles, patches of oil and wreckage come up: planks, boxes and a few drums that float and drift apart. Some submarines go down stern first.
+- Changed, not tried in the game yet: The model of the Type XXI submarine no longer has torpedo tubes hanging below her keel, nor loose parts beside the hull.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

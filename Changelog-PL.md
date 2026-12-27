@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.27. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.28. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16425,6 +16425,15 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 
 ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Wybuchy pod wodą są bliższe prawdziwym: biały błysk, przejrzysta kula gazu, która się zapada, a potem nieregularny, blady obłok bąbelków widoczny przez kilka sekund.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1757. IRON ADMIRAL 1.2.79-BETA.28 (DIP_GG_FIXES 1.11.2336) - ZATOPIONE OKRĘTY PODWODNE, TYP XXI - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Po zatopieniu okrętu podwodnego wypływają bąble powietrza, plamy ropy i szczątki: deski, skrzynie i kilka beczek, które unoszą się na wodzie i rozpływają. Część okrętów tonie rufą w dół.
+- Zmienione, jeszcze nie sprawdzone w grze: Model okrętu podwodnego Typu XXI nie ma już wyrzutni torped wystających pod stępką ani luźnych części obok kadłuba.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
