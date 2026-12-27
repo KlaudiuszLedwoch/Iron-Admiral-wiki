@@ -1,6 +1,6 @@
 # Beta testing
 
-_Reference: Iron Admiral 1.2.79-beta.29 (DIP_GG_Fixes 1.11.2337) / stable 1.2.78.2, 25 December 2026._
+_Reference: Iron Admiral 1.2.79-beta.30 (DIP_GG_Fixes 1.11.2338) / stable 1.2.78.2, 25 December 2026._
 
 _Current beta: **1.2.79-beta.30** (27 December 2026). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
 
