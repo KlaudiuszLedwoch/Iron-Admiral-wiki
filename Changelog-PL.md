@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.29. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.30. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16443,6 +16443,16 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Twoje dywizje z rozkazem ataku torpedowego nie zawracają już 1,5 km od wroga, gdy ich torpedy mają mniejszy zasięg. Nie ustawiają się też burtą 2,5 km od dużego okrętu, gdy jeszcze go nie sięgają. Dotyczy to także komputera. Wczesne torpedowce prawie nigdy nie dochodziły dotąd do strzału.
 - Zmienione, jeszcze nie sprawdzone w grze: Podpisy nad okrętami w bitwie są mniejsze, bez ramek, znikają po około 4 sekundach i nie nakładają się na siebie.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1759. IRON ADMIRAL 1.2.79-BETA.30 (DIP_GG_FIXES 1.11.2338) - OKRĘTY ZOSTAJĄ PRZY WCZYTYWANIU KAMPANII - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Przy wczytywaniu kampanii przepada mniej okrętów. Okręty z flot startowych oraz te, których projekt usunięto, mogły znikać z zapisu. Teraz zostają, jeśli zapis nadal zawiera ich projekt, także usunięty. Okręty stracone wcześniej nie wrócą.
+- Zmienione, jeszcze nie sprawdzone w grze: Uszkodzony zapis amunicji okrętu nie zatrzymuje już gry po bitwie. Gdy tak się działo, wynik bitwy przepadał.
+- Zmienione, jeszcze nie sprawdzone w grze: Ropa na wodzie zostaje przez 3 minuty, a potem znika. Naraz widać najwyżej 24 plamy.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

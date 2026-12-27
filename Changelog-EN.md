@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.29. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.30. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16448,6 +16448,16 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 CHANGES
 - Changed, not tried in the game yet: Your divisions with the order Torpedo attack no longer turn away 1.5 km from the enemy when their torpedoes reach less than that. They also no longer turn beam-on 2.5 km from a large ship when they cannot reach her yet. This counts for the computer too. Early torpedo boats hardly ever came to fire before.
 - Changed, not tried in the game yet: The texts above the ships in battle are smaller, have no frames, fade after about 4 seconds and do not lie over one another.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1759. IRON ADMIRAL 1.2.79-BETA.30 (DIP_GG_FIXES 1.11.2338) - SHIPS KEPT WHEN A CAMPAIGN LOADS - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Fewer ships are lost when a campaign loads. Ships of starting fleets and ships whose class design had been deleted could disappear from the save. They stay now when the save still holds their design, also a deleted one. Ships lost earlier do not come back.
+- Changed, not tried in the game yet: A damaged ammunition record of a ship no longer stops the game after a battle. When that happened, the result of the battle was lost.
+- Changed, not tried in the game yet: Oil on the water stays for 3 minutes and then fades. At most 24 patches are shown at once.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

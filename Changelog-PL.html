@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.29. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
+<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.30. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
 <link rel="alternate" type="text/markdown" href="Changelog-PL.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog PL &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-PL">this page on GitHub</a> &middot; <a href="Changelog-PL.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.79-beta.29</p>
+stable 1.2.78.2 / beta 1.2.79-beta.30</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -379,7 +379,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.29</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.29. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.30. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16822,6 +16822,16 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Twoje dywizje z rozkazem ataku torpedowego nie zawracają już 1,5 km od wroga, gdy ich torpedy mają mniejszy zasięg. Nie ustawiają się też burtą 2,5 km od dużego okrętu, gdy jeszcze go nie sięgają. Dotyczy to także komputera. Wczesne torpedowce prawie nigdy nie dochodziły dotąd do strzału.
 - Zmienione, jeszcze nie sprawdzone w grze: Podpisy nad okrętami w bitwie są mniejsze, bez ramek, znikają po około 4 sekundach i nie nakładają się na siebie.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1759. IRON ADMIRAL 1.2.79-BETA.30 (DIP_GG_FIXES 1.11.2338) - OKRĘTY ZOSTAJĄ PRZY WCZYTYWANIU KAMPANII - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Przy wczytywaniu kampanii przepada mniej okrętów. Okręty z flot startowych oraz te, których projekt usunięto, mogły znikać z zapisu. Teraz zostają, jeśli zapis nadal zawiera ich projekt, także usunięty. Okręty stracone wcześniej nie wrócą.
+- Zmienione, jeszcze nie sprawdzone w grze: Uszkodzony zapis amunicji okrętu nie zatrzymuje już gry po bitwie. Gdy tak się działo, wynik bitwy przepadał.
+- Zmienione, jeszcze nie sprawdzone w grze: Ropa na wodzie zostaje przez 3 minuty, a potem znika. Naraz widać najwyżej 24 plamy.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
