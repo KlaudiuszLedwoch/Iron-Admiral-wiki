@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.23. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.24. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16389,6 +16389,19 @@ CHANGES
 - Changed, not tried in the game yet: Ships with depth charges now attack the place from which a submarine has fired torpedoes that leave tracks, also when they have not found her. This counts for both sides, and also while your ship keeps a course you gave her. Switch SubmarineSalvoAttack, F10, number 648, on.
 - Changed, not tried in the game yet: The explosion and the columns of water after a hit by a torpedo of a submarine or an aircraft, or by a mine, are larger.
 - Changed, not tried in the game yet: The panel of the selected ship is written anew after a hit by a torpedo of a submarine, an aircraft or a mine. It could still show a structure of 100 % after such a hit.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1753. IRON ADMIRAL 1.2.79-BETA.24 (DIP_GG_FIXES 1.11.2332) - SUBMARINE CONTACTS, DEPTH CHARGES - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: The circle of a submarine contact now moves with the submarine and she is always inside the error it shows. Before, it fell far behind a submarine that was running away, and ships with depth charges hardly ever came to drop.
+- Changed, not tried in the game yet: Ships with depth charges aim ahead of a moving submarine and attack when they are near enough to the circle.
+- Changed, not tried in the game yet: Depth charges and their columns of water are larger, so they are easier to see.
+- Changed, not tried in the game yet: After a salvo a submarine turns and runs away bow first. Before, she could move astern while she turned.
+- Changed, not tried in the game yet: A ship that searches for a submarine no longer gives up when the game turns her point into a course towards the same place.
+- Changed, not tried in the game yet: A hit by a torpedo of a submarine or an aircraft, or by a mine, uses the explosion the game has for torpedo hits.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

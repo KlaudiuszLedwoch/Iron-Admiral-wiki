@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.23. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.24. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16384,6 +16384,19 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Okręty z bombami głębinowymi atakują teraz miejsce, z którego okręt podwodny wystrzelił torpedy zostawiające ślady, także wtedy, gdy go nie wykryły. Dotyczy to obu stron, również gdy Twój okręt płynie wyznaczonym przez Ciebie kursem. Przełącznik SubmarineSalvoAttack, F10, numer 648, włączony.
 - Zmienione, jeszcze nie sprawdzone w grze: Wybuch i słupy wody po trafieniu torpedą okrętu podwodnego lub samolotu albo miną są większe.
 - Zmienione, jeszcze nie sprawdzone w grze: Panel zaznaczonego okrętu jest zapisywany na nowo po trafieniu torpedą okrętu podwodnego, samolotu albo miną. Po takim trafieniu mógł nadal pokazywać 100 % struktury.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1753. IRON ADMIRAL 1.2.79-BETA.24 (DIP_GG_FIXES 1.11.2332) - KONTAKTY Z OKRĘTAMI PODWODNYMI, BOMBY GŁĘBINOWE - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Okrąg kontaktu z okrętem podwodnym płynie teraz razem z nim, a okręt zawsze mieści się w podanym błędzie. Dotąd zostawał daleko za uciekającym okrętem i okręty z bombami głębinowymi prawie nigdy ich nie rzucały.
+- Zmienione, jeszcze nie sprawdzone w grze: Okręty z bombami głębinowymi celują przed płynący okręt podwodny i atakują, gdy są dość blisko okręgu.
+- Zmienione, jeszcze nie sprawdzone w grze: Bomby głębinowe i ich słupy wody są większe, łatwiej je zobaczyć.
+- Zmienione, jeszcze nie sprawdzone w grze: Po salwie okręt podwodny zawraca i odpływa dziobem naprzód. Dotąd mógł płynąć rufą do przodu, dopóki się nie obrócił.
+- Zmienione, jeszcze nie sprawdzone w grze: Okręt szukający okrętu podwodnego nie rezygnuje już, gdy gra zamieni jego punkt na kurs w to samo miejsce.
+- Zmienione, jeszcze nie sprawdzone w grze: Trafienie torpedą okrętu podwodnego lub samolotu albo miną korzysta z wybuchu, który gra ma dla trafień torpedą.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
