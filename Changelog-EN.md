@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.22. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.23. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16379,6 +16379,16 @@ CHANGES
 - Changed, not tried in the game yet: Carriers in the campaign launch their aircraft also when the test switch AirStrikeTest (F10 number 175) is on. Until now that switch took the place of the normal air strikes of a campaign battle. It counts in custom battles only.
 - Changed, not tried in the game yet: Torpedoes of submarines and aircraft leave a wake of foam that widens and fades, in place of a white block.
 - Changed, not tried in the game yet: A hit by a torpedo of a submarine or an aircraft, or by a mine, now shows an explosion and a column of water.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1752. IRON ADMIRAL 1.2.79-BETA.23 (DIP_GG_FIXES 1.11.2331) - DEPTH CHARGES AFTER A SALVO, EXPLOSIONS - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Ships with depth charges now attack the place from which a submarine has fired torpedoes that leave tracks, also when they have not found her. This counts for both sides, and also while your ship keeps a course you gave her. Switch SubmarineSalvoAttack, F10, number 648, on.
+- Changed, not tried in the game yet: The explosion and the columns of water after a hit by a torpedo of a submarine or an aircraft, or by a mine, are larger.
+- Changed, not tried in the game yet: The panel of the selected ship is written anew after a hit by a torpedo of a submarine, an aircraft or a mine. It could still show a structure of 100 % after such a hit.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.22. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.23. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16374,6 +16374,16 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Lotniskowce w kampanii wysyłają samoloty także wtedy, gdy włączony jest przełącznik testowy AirStrikeTest (F10 numer 175). Dotąd zastępował on zwykłe naloty w bitwie kampanii. Działa teraz tylko w bitwach własnych.
 - Zmienione, jeszcze nie sprawdzone w grze: Torpedy okrętów podwodnych i samolotów zostawiają pas piany, który się rozszerza i zanika, zamiast białej kreski.
 - Zmienione, jeszcze nie sprawdzone w grze: Trafienie torpedą okrętu podwodnego lub samolotu albo miną pokazuje teraz wybuch i słup wody.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1752. IRON ADMIRAL 1.2.79-BETA.23 (DIP_GG_FIXES 1.11.2331) - BOMBY GŁĘBINOWE PO SALWIE, WYBUCHY - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Okręty z bombami głębinowymi atakują teraz miejsce, z którego okręt podwodny wystrzelił torpedy zostawiające ślady, także wtedy, gdy go nie wykryły. Dotyczy to obu stron, również gdy Twój okręt płynie wyznaczonym przez Ciebie kursem. Przełącznik SubmarineSalvoAttack, F10, numer 648, włączony.
+- Zmienione, jeszcze nie sprawdzone w grze: Wybuch i słupy wody po trafieniu torpedą okrętu podwodnego lub samolotu albo miną są większe.
+- Zmienione, jeszcze nie sprawdzone w grze: Panel zaznaczonego okrętu jest zapisywany na nowo po trafieniu torpedą okrętu podwodnego, samolotu albo miną. Po takim trafieniu mógł nadal pokazywać 100 % struktury.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
