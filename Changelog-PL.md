@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.24. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.25. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16397,6 +16397,14 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Po salwie okręt podwodny zawraca i odpływa dziobem naprzód. Dotąd mógł płynąć rufą do przodu, dopóki się nie obrócił.
 - Zmienione, jeszcze nie sprawdzone w grze: Okręt szukający okrętu podwodnego nie rezygnuje już, gdy gra zamieni jego punkt na kurs w to samo miejsce.
 - Zmienione, jeszcze nie sprawdzone w grze: Trafienie torpedą okrętu podwodnego lub samolotu albo miną korzysta z wybuchu, który gra ma dla trafień torpedą.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1754. IRON ADMIRAL 1.2.79-BETA.25 (DIP_GG_FIXES 1.11.2333) - OKRĘT PODWODNY TYPU XXI - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Model okrętu podwodnego Typu XXI jest odwrócony: dziób jest teraz z przodu. Dotąd okręt płynął rufą naprzód.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

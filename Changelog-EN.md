@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.24. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.25. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16402,6 +16402,14 @@ CHANGES
 - Changed, not tried in the game yet: After a salvo a submarine turns and runs away bow first. Before, she could move astern while she turned.
 - Changed, not tried in the game yet: A ship that searches for a submarine no longer gives up when the game turns her point into a course towards the same place.
 - Changed, not tried in the game yet: A hit by a torpedo of a submarine or an aircraft, or by a mine, uses the explosion the game has for torpedo hits.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1754. IRON ADMIRAL 1.2.79-BETA.25 (DIP_GG_FIXES 1.11.2333) - TYPE XXI SUBMARINE - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: The model of the Type XXI submarine is turned round: her bow is now in front. Until now she went stern first.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
