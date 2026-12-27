@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.30. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.31. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16453,6 +16453,14 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Przy wczytywaniu kampanii przepada mniej okrętów. Okręty z flot startowych oraz te, których projekt usunięto, mogły znikać z zapisu. Teraz zostają, jeśli zapis nadal zawiera ich projekt, także usunięty. Okręty stracone wcześniej nie wrócą.
 - Zmienione, jeszcze nie sprawdzone w grze: Uszkodzony zapis amunicji okrętu nie zatrzymuje już gry po bitwie. Gdy tak się działo, wynik bitwy przepadał.
 - Zmienione, jeszcze nie sprawdzone w grze: Ropa na wodzie zostaje przez 3 minuty, a potem znika. Naraz widać najwyżej 24 plamy.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1760. IRON ADMIRAL 1.2.79-BETA.31 (DIP_GG_FIXES 1.11.2339) - FLOTY STARTOWE ZOSTAJĄ W ZAPISIE - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Okręty z flot startowych zachowują w każdym nowym zapisie powiązanie z projektem swojej klasy, więc nie powinny już znikać przy późniejszym wczytaniu kampanii. To uzupełnia zmianę z 1.2.79-beta.30, która nie obejmowała usuniętych projektów startowych.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

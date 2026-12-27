@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.30. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.31. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16458,6 +16458,14 @@ CHANGES
 - Changed, not tried in the game yet: Fewer ships are lost when a campaign loads. Ships of starting fleets and ships whose class design had been deleted could disappear from the save. They stay now when the save still holds their design, also a deleted one. Ships lost earlier do not come back.
 - Changed, not tried in the game yet: A damaged ammunition record of a ship no longer stops the game after a battle. When that happened, the result of the battle was lost.
 - Changed, not tried in the game yet: Oil on the water stays for 3 minutes and then fades. At most 24 patches are shown at once.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1760. IRON ADMIRAL 1.2.79-BETA.31 (DIP_GG_FIXES 1.11.2339) - STARTING FLEETS KEPT IN THE SAVE - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Ships of starting fleets keep the tie to their class design in every new save, so they should no longer disappear when the campaign is loaded later. This completes the change of 1.2.79-beta.30, which did not cover starting designs that had been deleted.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
