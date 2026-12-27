@@ -1,6 +1,6 @@
 # Campaign guide
 
-_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth._
+_Mirror of `GUIDE_EN.md` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.20. The repository file is the source of truth._
 
 
 _Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.78.2; latest beta: 1.2.78-beta.827. Updated with every release._
@@ -534,6 +534,8 @@ A tougher submarine design makes the radii smaller. The panel shows how many cha
 **Ships built for other nations.** Such a ship counts against the treaty total of the buyer, not against yours. The treaty limits of size and calibre hold for your yards as well while you are bound. When an order you accepted cannot be laid down, a notice gives the reason. Nothing is paid then, relations do not change, and the request stays in the trade window until it runs out.
 
 **Why relations change.** Events between other nations spread: the enemy of your enemy likes you more, the friend of your enemy less. Since 1.2.79-beta.19 distance and size of the fleets reduce gains and losses alike (switch BalanceWaveSymmetric).
+
+**Naval aviation in a campaign.** A new campaign asks on its first turn. Since 1.2.79-beta.20 you can change the answer at any time in F10, tab Campaign AI, at the top: AviationMode (511). Full means carriers and air strikes. Scouting leaves only spotting aircraft and air reconnaissance. Off means no aircraft, and no carriers can be built. Each campaign keeps its own choice. Carriers also need their technology. The last year of the campaign (CampaignEndYear, 512) stands below it.
 
 **What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 

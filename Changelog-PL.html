@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
+<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.20. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
 <link rel="alternate" type="text/markdown" href="Changelog-PL.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog PL &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-PL">this page on GitHub</a> &middot; <a href="Changelog-PL.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.78.2 / beta 1.2.79-beta.19</p>
+stable 1.2.78.2 / beta 1.2.79-beta.20</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -379,7 +379,7 @@ stable 1.2.78.2 / beta 1.2.79-beta.19</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.20. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16723,6 +16723,16 @@ ZMIANY
 - Jeszcze nierozwiązane: pojedyncze skoki relacji o 50 punktów i więcej w ciągu miesiąca (#741). Log zapisuje teraz duże zdarzenia, które je wywołują, więc proszę o logi.
 - Zmienione, jeszcze nie sprawdzone w grze: Projekty, które państwo bierze z biblioteki, mają datę Twojej kampanii, a nie późniejszy rok, na przykład 1947 lub 1973. Nadane już nazwy zostają (#743).
 - Zmienione, jeszcze nie sprawdzone w grze: Komputer nie ogłasza już nowego projektu, by w tej samej chwili go odrzucić. Najpierw go sprawdza i sięga po następny (#739).
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1749. IRON ADMIRAL 1.2.79-BETA.20 (DIP_GG_FIXES 1.11.2328) - LOTNICTWO W F10, PROJEKTY - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Lotnictwo morskie (AviationMode, 511) i ostatni rok kampanii (CampaignEndYear, 512) można ustawić w F10, w zakładce Campaign AI. Dotąd ich tam brakowało. Zmiana od razu dotyczy otwartej kampanii, więc lotniskowce można włączyć także w trwającej. Nadal potrzebna jest ich technologia.
+- Zmienione, jeszcze nie sprawdzone w grze: Projekt, który komputer musiał odrzucić, jest brany pod uwagę ponownie po dwunastu miesiącach, a w innej kampanii od razu. Dotąd był wykluczony aż do zamknięcia gry (#739).
+- Zmienione, jeszcze nie sprawdzone w grze: Projekt z datą późniejszą niż Twoja kampania, na przykład odziedziczony po podbitym państwie, dostaje miesiąc ukończenia pierwszego okrętu swojej klasy. Gdy takiego okrętu nie ma, dostaje bieżący miesiąc. Dotyczy to wszystkich państw. Daty zmienione już przez beta.19 zostają bez zmian (#743).
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

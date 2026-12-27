@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.20. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16344,6 +16344,16 @@ ZMIANY
 - Jeszcze nierozwiązane: pojedyncze skoki relacji o 50 punktów i więcej w ciągu miesiąca (#741). Log zapisuje teraz duże zdarzenia, które je wywołują, więc proszę o logi.
 - Zmienione, jeszcze nie sprawdzone w grze: Projekty, które państwo bierze z biblioteki, mają datę Twojej kampanii, a nie późniejszy rok, na przykład 1947 lub 1973. Nadane już nazwy zostają (#743).
 - Zmienione, jeszcze nie sprawdzone w grze: Komputer nie ogłasza już nowego projektu, by w tej samej chwili go odrzucić. Najpierw go sprawdza i sięga po następny (#739).
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1749. IRON ADMIRAL 1.2.79-BETA.20 (DIP_GG_FIXES 1.11.2328) - LOTNICTWO W F10, PROJEKTY - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Lotnictwo morskie (AviationMode, 511) i ostatni rok kampanii (CampaignEndYear, 512) można ustawić w F10, w zakładce Campaign AI. Dotąd ich tam brakowało. Zmiana od razu dotyczy otwartej kampanii, więc lotniskowce można włączyć także w trwającej. Nadal potrzebna jest ich technologia.
+- Zmienione, jeszcze nie sprawdzone w grze: Projekt, który komputer musiał odrzucić, jest brany pod uwagę ponownie po dwunastu miesiącach, a w innej kampanii od razu. Dotąd był wykluczony aż do zamknięcia gry (#739).
+- Zmienione, jeszcze nie sprawdzone w grze: Projekt z datą późniejszą niż Twoja kampania, na przykład odziedziczony po podbitym państwie, dostaje miesiąc ukończenia pierwszego okrętu swojej klasy. Gdy takiego okrętu nie ma, dostaje bieżący miesiąc. Dotyczy to wszystkich państw. Daty zmienione już przez beta.19 zostają bez zmian (#743).
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.19. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.20. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16349,6 +16349,16 @@ CHANGES
 - Not solved yet: single jumps of relations by 50 points and more within a month (#741). The log now names the large events behind them, so please send me logs.
 - Changed, not tried in the game yet: Designs that a nation takes from the library carry the date of your campaign and no longer a later year such as 1947 or 1973. Names already given stay (#743).
 - Changed, not tried in the game yet: The computer no longer announces a new design and discards it in the same moment. It checks the design first and tries the next one (#739).
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1749. IRON ADMIRAL 1.2.79-BETA.20 (DIP_GG_FIXES 1.11.2328) - AVIATION IN F10, DESIGNS - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Naval aviation (AviationMode, 511) and the last year of the campaign (CampaignEndYear, 512) can be set in F10, tab Campaign AI. They were missing there. A change counts at once for the campaign you have open, so carriers can be switched on in a running campaign. They still need their technology.
+- Changed, not tried in the game yet: A design that the computer had to refuse is considered again after twelve months, and in another campaign at once. Until now it stayed excluded until you closed the game (#739).
+- Changed, not tried in the game yet: A design dated later than your campaign, such as one inherited from a conquered nation, now gets the month in which the first ship of its class was completed. Without such a ship it gets the current month. This covers all nations. Dates that beta.19 has already changed stay as they are (#743).
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
