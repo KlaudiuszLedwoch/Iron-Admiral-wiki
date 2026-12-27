@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.28. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.29. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16439,6 +16439,15 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 CHANGES
 - Changed, not tried in the game yet: When a submarine is sunk, air bubbles, patches of oil and wreckage come up: planks, boxes and a few drums that float and drift apart. Some submarines go down stern first.
 - Changed, not tried in the game yet: The model of the Type XXI submarine no longer has torpedo tubes hanging below her keel, nor loose parts beside the hull.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1758. IRON ADMIRAL 1.2.79-BETA.29 (DIP_GG_FIXES 1.11.2337) - TORPEDO ATTACKS, TEXTS IN BATTLE - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Your divisions with the order Torpedo attack no longer turn away 1.5 km from the enemy when their torpedoes reach less than that. They also no longer turn beam-on 2.5 km from a large ship when they cannot reach her yet. This counts for the computer too. Early torpedo boats hardly ever came to fire before.
+- Changed, not tried in the game yet: The texts above the ships in battle are smaller, have no frames, fade after about 4 seconds and do not lie over one another.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

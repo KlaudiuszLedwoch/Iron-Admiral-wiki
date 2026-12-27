@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.28. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.29. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16434,6 +16434,15 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Po zatopieniu okrętu podwodnego wypływają bąble powietrza, plamy ropy i szczątki: deski, skrzynie i kilka beczek, które unoszą się na wodzie i rozpływają. Część okrętów tonie rufą w dół.
 - Zmienione, jeszcze nie sprawdzone w grze: Model okrętu podwodnego Typu XXI nie ma już wyrzutni torped wystających pod stępką ani luźnych części obok kadłuba.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1758. IRON ADMIRAL 1.2.79-BETA.29 (DIP_GG_FIXES 1.11.2337) - ATAKI TORPEDOWE, PODPISY W BITWIE - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Twoje dywizje z rozkazem ataku torpedowego nie zawracają już 1,5 km od wroga, gdy ich torpedy mają mniejszy zasięg. Nie ustawiają się też burtą 2,5 km od dużego okrętu, gdy jeszcze go nie sięgają. Dotyczy to także komputera. Wczesne torpedowce prawie nigdy nie dochodziły dotąd do strzału.
+- Zmienione, jeszcze nie sprawdzone w grze: Podpisy nad okrętami w bitwie są mniejsze, bez ramek, znikają po około 4 sekundach i nie nakładają się na siebie.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
