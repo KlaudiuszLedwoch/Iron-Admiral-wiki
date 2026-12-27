@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.25. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.26. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16410,6 +16410,18 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 
 CHANGES
 - Changed, not tried in the game yet: The model of the Type XXI submarine is turned round: her bow is now in front. Until now she went stern first.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1755. IRON ADMIRAL 1.2.79-BETA.26 (DIP_GG_FIXES 1.11.2334) - TORPEDOES, DEPTH CHARGES, OIL AND MINES - 2026-12-27
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Torpedoes of submarines and aircraft now have the same body and wake as the torpedoes of ships.
+- Changed, not tried in the game yet: Depth charges are drawn as steel barrels with hoops.
+- Changed, not tried in the game yet: Oil of a damaged or sunk submarine is black, has an uneven edge and moves with the waves. A damaged submarine leaves a trail of it.
+- Changed, not tried in the game yet: Explosions under water can be seen. The gas ball is as wide as the radius that sinks a submarine, the pale shell and the ring on the surface as wide as the radius that damages her.
+- Changed, not tried in the game yet: A mine that is swept floats up beside the minesweeper and can be seen.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
