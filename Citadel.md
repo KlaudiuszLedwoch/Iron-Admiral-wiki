@@ -1,6 +1,6 @@
 # Citadel: armour, buoyancy and bulkheads
 
-_Reference: Iron Admiral 1.2.79-beta.24 (DIP_GG_Fixes 1.11.2332), 25 December 2026. The same text is in the game's Help (Esc -> Help -> Iron Admiral - new mechanics)._
+_Reference: Iron Admiral 1.2.79-beta.25 (DIP_GG_Fixes 1.11.2333), 25 December 2026. The same text is in the game's Help (Esc -> Help -> Iron Admiral - new mechanics)._
 
 ## What the citadel is
 
