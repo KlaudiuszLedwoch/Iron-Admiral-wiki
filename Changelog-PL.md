@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.20. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 27 December 2026. Stable: 1.2.78.2, beta: 1.2.79-beta.21. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16354,6 +16354,16 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Lotnictwo morskie (AviationMode, 511) i ostatni rok kampanii (CampaignEndYear, 512) można ustawić w F10, w zakładce Campaign AI. Dotąd ich tam brakowało. Zmiana od razu dotyczy otwartej kampanii, więc lotniskowce można włączyć także w trwającej. Nadal potrzebna jest ich technologia.
 - Zmienione, jeszcze nie sprawdzone w grze: Projekt, który komputer musiał odrzucić, jest brany pod uwagę ponownie po dwunastu miesiącach, a w innej kampanii od razu. Dotąd był wykluczony aż do zamknięcia gry (#739).
 - Zmienione, jeszcze nie sprawdzone w grze: Projekt z datą późniejszą niż Twoja kampania, na przykład odziedziczony po podbitym państwie, dostaje miesiąc ukończenia pierwszego okrętu swojej klasy. Gdy takiego okrętu nie ma, dostaje bieżący miesiąc. Dotyczy to wszystkich państw. Daty zmienione już przez beta.19 zostają bez zmian (#743).
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1750. IRON ADMIRAL 1.2.79-BETA.21 (DIP_GG_FIXES 1.11.2329) - PROJEKTY KOMPUTERA, DATY - 2026-12-27
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Gdy wczytasz inną kampanię bez zamykania gry, komputer nie pomija już gotowych projektów tylko dlatego, że poprzednia kampania ich użyła albo je odrzuciła (#739).
+- Zmienione, jeszcze nie sprawdzone w grze: Poprawiana jest też data okrętów późniejsza niż Twoja kampania, także wtedy, gdy beta.19 lub beta.20 zmieniła już datę ich projektu (#743).
+- Zmienione, jeszcze nie sprawdzone w grze: F10, zakładka Campaign AI: przyciski lotnictwa morskiego (511) i ostatniego roku (512) zmieniają tylko to ustawienie, które klikniesz. W beta.20 kliknięcie kopiowało do nowych kampanii także drugie ustawienie otwartej kampanii (#744).
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
