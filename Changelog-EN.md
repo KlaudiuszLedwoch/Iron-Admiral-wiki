@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.1. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.2. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16490,6 +16490,14 @@ CHANGES
 - Changed, not tried in the game yet: A lightning flash no longer stays on when the battle is paused during it, and it goes out at once when it is switched off or the battle ends.
 - Changed, not tried in the game yet: Loading a campaign and the turn of the month no longer write hundreds of error lines about small nations without designs into the log. This also saves a part of a second each time.
 - Changed, not tried in the game yet: When a battle stays below 10 frames a second for ten seconds, one line in the log describes the battle at that moment: ships, distances, weather, camera and picture settings. At most ten lines in a battle, nothing in the game is changed. These lines help me to find the cause of very slow battles. Switch: F10, Logs, 652.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1763. IRON ADMIRAL 1.2.80-BETA.2 (DIP_GG_FIXES 1.11.2348) - DIAGNOSTIC LOG OF WATER AND LIST - 2026-12-28
+--------------------------------------------------------------------------
+
+CHANGES
+- Diagnostic log only, seen in one test battle: nothing changes in the game. Flooding, list, sinking, ship designs and combat work exactly as before. For a ship with water in her the log now also notes how far she would heel and how near she would be to sinking under a damage model that I am still working on. These numbers are experimental and can be wrong. A ship that stays afloat in your battle may stand there as capsized. The lines help me to correct the model before it is ever used. Switch: F10, Logs, 653.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

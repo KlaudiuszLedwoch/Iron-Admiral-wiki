@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.1. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.2. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16485,6 +16485,14 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Błysk pioruna nie zostaje już na ekranie, gdy bitwa zostanie w jego trakcie zatrzymana, i gaśnie od razu po wyłączeniu go lub po końcu bitwy.
 - Zmienione, jeszcze nie sprawdzone w grze: Wczytanie kampanii i zmiana miesiąca nie zapisują już w logu setek linii błędów o małych państwach bez projektów. Za każdym razem oszczędza to też ułamek sekundy.
 - Zmienione, jeszcze nie sprawdzone w grze: Gdy bitwa przez dziesięć sekund ma mniej niż 10 klatek na sekundę, jedna linia w logu opisuje bitwę w tej chwili: okręty, odległości, pogodę, kamerę i ustawienia obrazu. Najwyżej dziesięć linii na bitwę, w grze nic się nie zmienia. Te linie pomagają mi znaleźć przyczynę bardzo wolnych bitew. Przełącznik: F10, Logi, 652.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1763. IRON ADMIRAL 1.2.80-BETA.2 (DIP_GG_FIXES 1.11.2348) - ZAPIS WODY I PRZECHYŁU W LOGU - 2026-12-28
+--------------------------------------------------------------------------
+
+ZMIANY
+- Tylko zapis w logu, sprawdzony w jednej bitwie testowej: w grze nic się nie zmienia. Zalewanie, przechył, tonięcie, projekty okrętów i walka działają dokładnie tak jak dotąd. Dla okrętu z wodą w kadłubie log zapisuje teraz także, jak bardzo by się przechylił i jak blisko byłby zatonięcia według modelu uszkodzeń, nad którym jeszcze pracuję. Te liczby są próbne i mogą być błędne. Okręt, który w bitwie pływa dalej, może tam być zapisany jako wywrócony. Te linie pomagają mi poprawić model, zanim zostanie użyty. Przełącznik: F10, Logi, 653.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
