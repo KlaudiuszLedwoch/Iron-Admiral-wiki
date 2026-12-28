@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.79-beta.31. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.1. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16466,6 +16466,30 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 
 CHANGES
 - Changed, not tried in the game yet: Ships of starting fleets keep the tie to their class design in every new save, so they should no longer disappear when the campaign is loaded later. This completes the change of 1.2.79-beta.30, which did not cover starting designs that had been deleted.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1761. IRON ADMIRAL 1.2.79 (DIP_GG_FIXES 1.11.2341) - THE STABLE VERSION 1.2.79 - 2026-12-28
+--------------------------------------------------------------------------
+
+Everything of the betas 1.2.79-beta.1 to 1.2.79-beta.31 (sections 1730 to 1760) is now in the stable version. New since beta.31:
+- A ship that the computer converts into a carrier should no longer turn up in battle without her guns. She stays out of battles until the conversion is finished, and a ship at sea is no longer chosen for a conversion.
+- The hull Dreadnought (USA) has an early main mast and an early rear mast from the year in which the hull is available. Before, no main tower and no secondary tower could be chosen in the first years.
+- The battle now says when one of your ships has struck a mine, above the ship and in the dispatch log. Before, only an explosion was seen. The mine fields of the campaign now know their nation again, so ships should no longer strike the mines of their own nation.
+- The class name above your ships is shown correctly again when the name of a design holds italics or brackets. Before, the label could show raw formatting text instead.
+--------------------------------------------------------------------------
+1762. IRON ADMIRAL 1.2.80-BETA.1 (DIP_GG_FIXES 1.11.2343) - RELATIONS, LARGE SHIPS, BUILDING TIME - 2026-12-28
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: Relations no longer jump by up to 150 points in one month because of events between other nations. These effects can now move the relations of two nations by at most 40 points a month. Wars, treaties and events between the two nations themselves keep their full effect. Switch: F10, Diplomacy, 649, the limit is 650.
+- Changed, not tried in the game yet: A ship of a long series is no longer built in a third of the usual time. The discounts of series, dock and shipyard together now shorten the building time to 60 % at most. Value: F10, 651.
+- Changed, not tried in the game yet: The escort that is sent to a submarine is now chosen by the reported position of the boat, not by her true one. This counts for both sides.
+- Changed, not tried in the game yet: Large battleships and battlecruisers stand more damage. Above about 16,000 t their strength no longer grew with their size. A ship of 45,000 t now stands about 2.5 times as much as before, one of 29,000 t about 1.8 times. Smaller ships are unchanged. Battles between large ships last longer.
+- Changed, not tried in the game yet: Several values no longer carry over from one battle or campaign to the next in the same session: the search heading and the split torpedo attack of a division, the anti-aircraft strength in custom battles and the starting crews of a second new campaign.
+- Changed, not tried in the game yet: A lightning flash no longer stays on when the battle is paused during it, and it goes out at once when it is switched off or the battle ends.
+- Changed, not tried in the game yet: Loading a campaign and the turn of the month no longer write hundreds of error lines about small nations without designs into the log. This also saves a part of a second each time.
+- Changed, not tried in the game yet: When a battle stays below 10 frames a second for ten seconds, one line in the log describes the battle at that moment: ships, distances, weather, camera and picture settings. At most ten lines in a battle, nothing in the game is changed. These lines help me to find the cause of very slow battles. Switch: F10, Logs, 652.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

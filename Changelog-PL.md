@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.79-beta.31. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.1. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16461,6 +16461,30 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 
 ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Okręty z flot startowych zachowują w każdym nowym zapisie powiązanie z projektem swojej klasy, więc nie powinny już znikać przy późniejszym wczytaniu kampanii. To uzupełnia zmianę z 1.2.79-beta.30, która nie obejmowała usuniętych projektów startowych.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1761. IRON ADMIRAL 1.2.79 (DIP_GG_FIXES 1.11.2341) - WERSJA STABILNA 1.2.79 - 2026-12-28
+--------------------------------------------------------------------------
+
+Wersja stabilna zawiera teraz wszystko z bet od 1.2.79-beta.1 do 1.2.79-beta.31 (sekcje od 1730 do 1760). Nowe od beta.31:
+- Okręt przebudowywany przez komputer na lotniskowiec nie powinien już pojawiać się w bitwie bez dział. Nie bierze udziału w bitwach do końca przebudowy, a okręt w morzu nie jest już wybierany do przebudowy.
+- Kadłub Dreadnought (USA) ma wczesny maszt główny i wczesny maszt tylny od roku, w którym kadłub jest dostępny. Dotąd w pierwszych latach nie można było wybrać wieży głównej ani tylnej.
+- Bitwa mówi teraz, że Twój okręt wszedł na minę: nad okrętem i w dzienniku meldunków. Dotąd było widać tylko wybuch. Pola minowe z kampanii znów znają swoje państwo, więc okręty nie powinny już wchodzić na miny własnego państwa.
+- Nazwa klasy nad Twoimi okrętami znów wyświetla się poprawnie, gdy nazwa projektu zawiera kursywę lub nawiasy. Dotąd zamiast niej mógł się pokazać surowy zapis formatowania.
+--------------------------------------------------------------------------
+1762. IRON ADMIRAL 1.2.80-BETA.1 (DIP_GG_FIXES 1.11.2343) - RELACJE, DUŻE OKRĘTY, CZAS BUDOWY - 2026-12-28
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Relacje nie skaczą już nawet o 150 punktów w miesiącu z powodu zdarzeń między innymi państwami. Takie skutki mogą teraz zmienić relacje dwóch państw najwyżej o 40 punktów na miesiąc. Wojny, traktaty i wydarzenia między tymi dwoma państwami działają w pełni. Przełącznik: F10, Dyplomacja, 649, limit to 650.
+- Zmienione, jeszcze nie sprawdzone w grze: Okręt z długiej serii nie powstaje już w jedną trzecią zwykłego czasu. Zniżki za serię, dok i stocznię razem skracają teraz budowę najwyżej do 60 %. Wartość: F10, 651.
+- Zmienione, jeszcze nie sprawdzone w grze: Eskortowiec wysyłany do okrętu podwodnego jest teraz wybierany według zgłoszonej pozycji okrętu, a nie prawdziwej. Dotyczy to obu stron.
+- Zmienione, jeszcze nie sprawdzone w grze: Duże pancerniki i krążowniki liniowe wytrzymują więcej uszkodzeń. Powyżej około 16 000 t ich wytrzymałość nie rosła już z wielkością. Okręt 45 000 t wytrzymuje teraz około 2,5 raza więcej niż dotąd, a 29 000 t około 1,8 raza. Mniejsze okręty się nie zmieniają. Bitwy dużych okrętów trwają dłużej.
+- Zmienione, jeszcze nie sprawdzone w grze: Kilka wartości nie przechodzi już z jednej bitwy lub kampanii na następną bez wyłączania gry: kurs poszukiwań i podzielony atak torpedowy dywizji, siła obrony przeciwlotniczej w bitwach własnych i załogi początkowe drugiej nowej kampanii.
+- Zmienione, jeszcze nie sprawdzone w grze: Błysk pioruna nie zostaje już na ekranie, gdy bitwa zostanie w jego trakcie zatrzymana, i gaśnie od razu po wyłączeniu go lub po końcu bitwy.
+- Zmienione, jeszcze nie sprawdzone w grze: Wczytanie kampanii i zmiana miesiąca nie zapisują już w logu setek linii błędów o małych państwach bez projektów. Za każdym razem oszczędza to też ułamek sekundy.
+- Zmienione, jeszcze nie sprawdzone w grze: Gdy bitwa przez dziesięć sekund ma mniej niż 10 klatek na sekundę, jedna linia w logu opisuje bitwę w tej chwili: okręty, odległości, pogodę, kamerę i ustawienia obrazu. Najwyżej dziesięć linii na bitwę, w grze nic się nie zmienia. Te linie pomagają mi znaleźć przyczynę bardzo wolnych bitew. Przełącznik: F10, Logi, 652.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

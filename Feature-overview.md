@@ -1,10 +1,10 @@
 # Feature overview (EN / PL)
 
-_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.79-beta.31. The repository file is the source of truth._
+_Mirror of `OPIS_FUNKCJI_PL_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.1. The repository file is the source of truth._
 
 ```text
-Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) - CO DAJE TEN MOD
-Opis z dnia 22 października 2026. Najnowsza wersja: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308).
+Iron Admiral 1.2.79 (DIP_GG_Fixes 1.11.2341) - CO DAJE TEN MOD
+Opis z dnia 22 października 2026. Najnowsza wersja: Iron Admiral 1.2.79 (DIP_GG_Fixes 1.11.2341).
 Opis funkcji w aktualnej wersji, od najważniejszych dla gracza. Pełne uzasadnienia i źródła: CHANGELOG_PL.txt (103 sekcji).
 ============================================================================
 
@@ -489,14 +489,14 @@ biblioteki tylko wtedy, gdy zmienia się biblioteka.
   dystansu bez szans na przebicie, zygzak w podejściu.
 
 
-Dwa pliki do pobrania: Iron_Admiral_1.2.78.2_INSTALLER.zip (instalator; MelonLoader
-pobierany z oficjalnego wydania) i Iron_Admiral_1.2.78.2_MANUAL_Mods_only.zip (sam folder
+Dwa pliki do pobrania: Iron_Admiral_1.2.79_INSTALLER.zip (instalator; MelonLoader
+pobierany z oficjalnego wydania) i Iron_Admiral_1.2.79_MANUAL_Mods_only.zip (sam folder
 Mods dla osób z działającym MelonLoaderem 0.7.3 lub 0.6.6).
 
 
 ============================================================================
-Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308) - WHAT THIS MOD DOES
-Description as of 22 October 2026. Latest version: Iron Admiral 1.2.78.2 (DIP_GG_Fixes 1.11.2308).
+Iron Admiral 1.2.79 (DIP_GG_Fixes 1.11.2341) - WHAT THIS MOD DOES
+Description as of 22 October 2026. Latest version: Iron Admiral 1.2.79 (DIP_GG_Fixes 1.11.2341).
 Feature overview of the current version, most important for the player first. Full reasoning and sources: CHANGELOG_EN.txt (103 sections).
 ============================================================================
 
@@ -981,7 +981,7 @@ when the DLL does.
   without a chance to penetrate, evasive zigzag on the approach.
 
 
-Two downloads: Iron_Admiral_1.2.78.2_INSTALLER.zip (installer; MelonLoader fetched from
-the official release) and Iron_Admiral_1.2.78.2_MANUAL_Mods_only.zip (the Mods folder only,
+Two downloads: Iron_Admiral_1.2.79_INSTALLER.zip (installer; MelonLoader fetched from
+the official release) and Iron_Admiral_1.2.79_MANUAL_Mods_only.zip (the Mods folder only,
 for those already running MelonLoader 0.7.3 or 0.6.6).
 ```
