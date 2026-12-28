@@ -1,6 +1,6 @@
 # Videos
 
-Battles recorded in Iron Admiral 1.2.77 (betas of 6 November 2026), cut to the action. More on the author's channel: [youtube.com/@klod7677](https://www.youtube.com/@klod7677).
+Battles recorded in Iron Admiral 1.2.77 (betas of 6 November 2026), cut to the action, and films by players. More on the author's channel: [youtube.com/@klod7677](https://www.youtube.com/@klod7677).
 
 ## Installation guide
 
@@ -37,6 +37,30 @@ Battles recorded in Iron Admiral 1.2.77 (betas of 6 November 2026), cut to the a
 [![Destroyer charge on Formidable](https://img.youtube.com/vi/6Q2Yf44VNec/hqdefault.jpg)](https://youtu.be/6Q2Yf44VNec)
 
 **Destroyer charge on Formidable** (1 min) - a massed torpedo attack under a smoke screen; a torpedo hits the British destroyer Foyle, and a moment later the German V-48. [Watch](https://youtu.be/6Q2Yf44VNec)
+
+## Campaigns and tests by thunderspirit2014
+
+Recorded by a player on his channel [Ultimate Admiral Dreadnoughts Carriers 1.7](https://www.youtube.com/@UltimateAdmiralDreadnoughts1.7) while testing betas. Each film shows the version of its day, so some of the bugs you see may be gone.
+
+[![Russia 1930, episode 1: submarines, carriers and a support fleet](https://img.youtube.com/vi/jhTHzev6sjM/hqdefault.jpg)](https://www.youtube.com/watch?v=jhTHzev6sjM)
+
+**Russia 1930, episode 1: submarines, carriers and a support fleet** - designing submarines and carriers for a new campaign (1.2.79 beta). [Submarine design, from 1:29:54](https://www.youtube.com/watch?v=jhTHzev6sjM&t=5394s), [ordering the boats, from 1:34:08](https://www.youtube.com/watch?v=jhTHzev6sjM&t=5648s). Written steps: [How to get submarines](Campaign-guide#how-to-get-submarines-step-by-step).
+
+[![Player controlled submarine, custom battle](https://img.youtube.com/vi/TqV9Q4akhLQ/hqdefault.jpg)](https://www.youtube.com/watch?v=TqV9Q4akhLQ)
+
+**Player controlled submarine, custom battle** - an early test of 9 December 2026. The submarine battle has changed since then. See [Ports, submarines and battle groups](Campaign-guide#21-ports-submarines-and-battle-groups-1278-betas).
+
+[![USA 1930, episode 5: carrier duel](https://img.youtube.com/vi/bxTubo7_aOY/hqdefault.jpg)](https://www.youtube.com/watch?v=bxTubo7_aOY)
+
+**USA 1930, episode 5: carrier duel** - two American carriers against one French with a stronger escort. [Air strikes, from 3:27](https://www.youtube.com/watch?v=bxTubo7_aOY&t=207s). See [Naval aviation](Naval-aviation).
+
+[![USA 1890, episode 4: custom music](https://img.youtube.com/vi/P6L98Q07qWU/hqdefault.jpg)](https://www.youtube.com/watch?v=P6L98Q07qWU)
+
+**USA 1890, episode 4: custom music** - how to add your own music files, then a battle against the French. See [Your own music](Campaign-guide#23-your-own-music-1278-beta952).
+
+[![Austria-Hungary 1930, episode 1: testing the limits](https://img.youtube.com/vi/OzbfSX6FVjQ/hqdefault.jpg)](https://www.youtube.com/watch?v=OzbfSX6FVjQ)
+
+**Austria-Hungary 1930, episode 1: testing the limits** - a new campaign with the settings explained, played to break the naval treaty and find faults. [Setting campaign options, from 4:15](https://www.youtube.com/watch?v=OzbfSX6FVjQ&t=255s).
 
 ## What you see in the videos
 
