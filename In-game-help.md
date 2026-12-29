@@ -1,6 +1,6 @@
 # In-game help: Iron Admiral - new mechanics
 
-_Reference: Iron Admiral 1.2.80-beta.3 (DIP_GG_Fixes 1.11.2371) / stable 1.2.79, 29 December 2026._
+_Reference: Iron Admiral 1.2.80-beta.4 (DIP_GG_Fixes 1.11.2373) / stable 1.2.79, 29 December 2026._
 
 _This page mirrors the chapter **Iron Admiral - new mechanics** of the game's built-in Help (main menu / Esc -> Help), 84 sections, as they stand in the newest beta. It is generated from `payload/Mods/help.csv` and `English.lng` in the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral) at every release; a chapter added in a beta may not be in the stable line yet._
 
@@ -539,12 +539,14 @@ Same rules for the AI. Switches: F10 > Economy, 522-545.
 
 ## 34. Spotting aircraft and catapults (battleships and cruisers)
 
-There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:
+The catapult is a part of its own in the ship designer (Equipment). A ship carries a spotting aircraft when all of these hold:
 - it is a battleship, battlecruiser, heavy or light cruiser,
-- it displaces at least 10,000 tons,
+- the catapult is built into her. Its weight with the aircraft is 17 tons (an estimate),
 - your nation has researched *Shipboard Catapult* (Naval Aviation). This is the same in a campaign and in a custom battle. The year of the ship does not matter.
 
-Smaller ships carry no aircraft.
+The weight counts also when switch #183 is off, so a design never changes with a switch. The computer builds the part into the ready designs it takes for its ships, when its nation has the technology and the weight allows it. Ready designs in custom battles stay as they are.
+
+There is no lower limit of tonnage. A ship or a ready design without the part has no aircraft until you refit her with it.
 
 *How you see it.* In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft looks for the enemy: with no enemy known it searches ahead of the ship, 12-18 km out, several aircraft side by side. When your side sees an enemy it goes there and stays in touch. When your ship has a target it circles on your side of it, in poor visibility closer in and all the way round it, out of reach of its anti-aircraft guns. An enemy that is lost is looked for where it was last seen. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.
 
@@ -887,7 +889,7 @@ Continued from the previous chapter.
 Continued from the previous chapter.
 
 *#183 NavalAviationSpotting* (default ON)
-[ON] Battleships and cruisers of a nation with the ship catapult launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), the same in custom battles
+[ON] Battleships and cruisers with the catapult built in launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), the same in custom battles
 [OFF] No spotting aircraft - the hit chance does not depend on catapults and air spotting.
 
 *#185 NavalAviationSpotterPlanes* (default ON)
@@ -991,7 +993,7 @@ Continued from the previous chapter.
 [OFF] A battle line pierced at any range keeps the game's behaviour.
 
 *#287 OversizeFleetPenalty* (default ON)
-[ON] A side with more ships than its admiral can direct (12 to 1909, 16 from 1910, 24 from 1930) - the ships beyond the limit shoot 10% less accurately, less with well-trained crews (player and AI)
+[ON] A side with more ships than its admiral can direct (12, 16 or 24, by the fleet command technologies of the nation) - the ships beyond the limit shoot 10% less accurately, less with well-trained crews (player and AI)
 [OFF] Any number of ships fights at full accuracy and obeys orders at once.
 
 ## 49. Settings #40-46: Gunnery & damage (1/4)

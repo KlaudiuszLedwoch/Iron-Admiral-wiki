@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / In game help &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/In-game-help">this page on GitHub</a> &middot; <a href="In-game-help.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.79 / beta 1.2.80-beta.3</p>
+stable 1.2.79 / beta 1.2.80-beta.4</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -379,7 +379,7 @@ stable 1.2.79 / beta 1.2.80-beta.3</p>
 </ul>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><div class="markdown-heading"><h1 class="heading-element">In-game help: Iron Admiral - new mechanics</h1><a id="in-game-help-iron-admiral---new-mechanics" class="anchor" aria-label="Permalink: In-game help: Iron Admiral - new mechanics" href="#in-game-help-iron-admiral---new-mechanics"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Reference: Iron Admiral 1.2.80-beta.3 (DIP_GG_Fixes 1.11.2371) / stable 1.2.79, 29 December 2026.</em></p>
+<p><em>Reference: Iron Admiral 1.2.80-beta.4 (DIP_GG_Fixes 1.11.2373) / stable 1.2.79, 29 December 2026.</em></p>
 <p><em>This page mirrors the chapter <strong>Iron Admiral - new mechanics</strong> of the game's built-in Help (main menu / Esc -&gt; Help), 84 sections, as they stand in the newest beta. It is generated from <code>payload/Mods/help.csv</code> and <code>English.lng</code> in the <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">repository</a> at every release; a chapter added in a beta may not be in the stable line yet.</em></p>
 <div class="markdown-heading"><h2 class="heading-element">1. Iron Admiral - what is different</h2><a id="1-iron-admiral---what-is-different" class="anchor" aria-label="Permalink: 1. Iron Admiral - what is different" href="#1-iron-admiral---what-is-different"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p><em>Iron Admiral</em> extends DIP The Great Game with a campaign and battle AI add-on, a deeper economy and historical data changes. This chapter outlines the new mechanics so that you can use them. The full list with reasons is in CHANGELOG_EN.txt in the Mods folder.</p>
@@ -716,13 +716,14 @@ The same model applies to your ships and to the AI's. Every hit is written to th
 <p>Same rules for the AI. Switches: F10 &gt; Economy, 522-545.</p>
 <p><em>Ships in port can still burn oil.</em> A ship counts as at sea by its role: Sea Control, Protect and Invade count even while the ship is in port, and In Being does not. Set ships you keep in harbour to In Being to cut the need. The same rule applies to the AI.</p>
 <div class="markdown-heading"><h2 class="heading-element">34. Spotting aircraft and catapults (battleships and cruisers)</h2><a id="34-spotting-aircraft-and-catapults-battleships-and-cruisers" class="anchor" aria-label="Permalink: 34. Spotting aircraft and catapults (battleships and cruisers)" href="#34-spotting-aircraft-and-catapults-battleships-and-cruisers"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p>There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:</p>
+<p>The catapult is a part of its own in the ship designer (Equipment). A ship carries a spotting aircraft when all of these hold:</p>
 <ul>
 <li>it is a battleship, battlecruiser, heavy or light cruiser,</li>
-<li>it displaces at least 10,000 tons,</li>
+<li>the catapult is built into her. Its weight with the aircraft is 17 tons (an estimate),</li>
 <li>your nation has researched <em>Shipboard Catapult</em> (Naval Aviation). This is the same in a campaign and in a custom battle. The year of the ship does not matter.</li>
 </ul>
-<p>Smaller ships carry no aircraft.</p>
+<p>The weight counts also when switch #183 is off, so a design never changes with a switch. The computer builds the part into the ready designs it takes for its ships, when its nation has the technology and the weight allows it. Ready designs in custom battles stay as they are.</p>
+<p>There is no lower limit of tonnage. A ship or a ready design without the part has no aircraft until you refit her with it.</p>
 <p><em>How you see it.</em> In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft looks for the enemy: with no enemy known it searches ahead of the ship, 12-18 km out, several aircraft side by side. When your side sees an enemy it goes there and stays in touch. When your ship has a target it circles on your side of it, in poor visibility closer in and all the way round it, out of reach of its anti-aircraft guns. An enemy that is lost is looked for where it was last seen. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.</p>
 <p><em>What it does.</em> While the aircraft can see your ship's target it reports the fall of shot beyond what the ship's own control top can see. Hit chance rises from about 12 km and reaches its full bonus at about 18 km: +10% with the catapult, +25% once <em>Aerial Gunnery Spotting</em> is researched (in custom battles from 1925). There is no bonus at night, when no aircraft is up, or while the target is farther from the aircraft than it can see (up to 20 km, less in poor visibility).</p>
 <p><em>Switches.</em> F10 &gt; Battle AI: NavalAviationSpotting (183) turns the bonus on or off. NavalAviationSpotterPlanes (185) flies the aircraft (off = the bonus without the aircraft).</p>
@@ -972,7 +973,7 @@ Carriers can be chosen for a custom battle. Which hulls they offer depends on th
 <div class="markdown-heading"><h2 class="heading-element">46. Settings #183, #185-189, #199-200: Battle AI (7/9)</h2><a id="46-settings-183-185-189-199-200-battle-ai-79" class="anchor" aria-label="Permalink: 46. Settings #183, #185-189, #199-200: Battle AI (7/9)" href="#46-settings-183-185-189-199-200-battle-ai-79"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>Continued from the previous chapter.</p>
 <p><em>#183 NavalAviationSpotting</em> (default ON)
-[ON] Battleships and cruisers of a nation with the ship catapult launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), the same in custom battles
+[ON] Battleships and cruisers with the catapult built in launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), the same in custom battles
 [OFF] No spotting aircraft - the hit chance does not depend on catapults and air spotting.</p>
 <p><em>#185 NavalAviationSpotterPlanes</em> (default ON)
 [ON] The spotting aircraft are flown - fired off the catapult before the main battery opens, with no enemy known they search ahead of the ship, then they circle on your side of the ship's target, in poor visibility all the way round it, and at dusk they come back to the ship's wake. The spotting bonus counts only while the aircraft has the target in sight.
@@ -1048,7 +1049,7 @@ Carriers can be chosen for a custom battle. Which hulls they offer depends on th
 [ON] A battle line pierced at any range by a stronger enemy closes, withdraws or weighs the odds - by doctrine, admiral and crew training (1.11.616, #117)
 [OFF] A battle line pierced at any range keeps the game's behaviour.</p>
 <p><em>#287 OversizeFleetPenalty</em> (default ON)
-[ON] A side with more ships than its admiral can direct (12 to 1909, 16 from 1910, 24 from 1930) - the ships beyond the limit shoot 10% less accurately, less with well-trained crews (player and AI)
+[ON] A side with more ships than its admiral can direct (12, 16 or 24, by the fleet command technologies of the nation) - the ships beyond the limit shoot 10% less accurately, less with well-trained crews (player and AI)
 [OFF] Any number of ships fights at full accuracy and obeys orders at once.</p>
 <div class="markdown-heading"><h2 class="heading-element">49. Settings #40-46: Gunnery &amp; damage (1/4)</h2><a id="49-settings-40-46-gunnery--damage-14" class="anchor" aria-label="Permalink: 49. Settings #40-46: Gunnery &amp; damage (1/4)" href="#49-settings-40-46-gunnery--damage-14"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <p>How shells fly, hit, pierce armour and do damage, and how many hits a ship of each size can take. These options replace the game's and DIP's numbers with historical ones. These chapters explain 29 switches of this tab.</p>

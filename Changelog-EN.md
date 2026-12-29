@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.3. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.4. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16520,6 +16520,19 @@ CHANGES
 - Changed, not tried in the game yet: The parts of submarines and carriers have their own icons in the ship designer: propulsion, batteries, pressure hull, periscope and hydrophones, snorkel, hangar and aviation fuel. Until now all of them showed the same drop.
 - Not changed yet: The delay of fuses, the tactics of the computer in battle, the building time of ships and the limit of very large fleets still depend on the year. They will follow research later.
 - Wiki: A hydrophone only hears a submarine from a ship that is stopped or makes 6 knots at most. A sonar works at any speed.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1765. IRON ADMIRAL 1.2.80-BETA.4 (DIP_GG_FIXES 1.11.2373) - THE CATAPULT IS A PART, RESEARCH IN PLACE OF YEARS - 2026-12-29
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried in the game yet: The aircraft catapult is a part of its own in the ship designer (Equipment) for battleships, battlecruisers, heavy and light cruisers, once Shipboard Catapult is researched. It weighs 17 t with its aircraft. The weight is an estimate.
+- Changed, not tried in the game yet: Only a ship that has the catapult built in carries a spotting aircraft. The lower limit of 10,000 t is gone. Ships and ready designs without the part have no aircraft until they are refitted.
+- Changed, not tried in the game yet: The computer builds the catapult into the battleships and cruisers it takes from ready designs, when its nation has the technology and the weight allows it.
+- Changed, not tried in the game yet: Better shell fuzes, the battle tactics of the computer and the number of ships an admiral can direct now follow the research of the nation, not the year. The building time of large ships follows the technology built into the design.
+- Changed, not tried in the game yet: In the ship designer the building time changes with the technology you build in.
+- Known: The strength of the new rules is not measured yet. Please report anything that looks wrong, best with the log.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

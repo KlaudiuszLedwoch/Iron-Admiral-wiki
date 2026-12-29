@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.3. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.4. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16515,6 +16515,19 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Części okrętów podwodnych i lotniskowców mają w projektancie własne ikony: napęd, baterie, kadłub sztywny, peryskop i hydrofony, chrapy, hangar i benzyna lotnicza. Dotąd wszystkie pokazywały tę samą kroplę.
 - Jeszcze bez zmian: Opóźnienie zapalników, taktyka komputera w bitwie, czas budowy okrętów i limit bardzo dużych flot nadal zależą od roku. Później będą zależeć od badań.
 - Wiki: Hydrofon słyszy okręt podwodny tylko z okrętu, który stoi albo płynie najwyżej 6 węzłów. Sonar działa przy każdej prędkości.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1765. IRON ADMIRAL 1.2.80-BETA.4 (DIP_GG_FIXES 1.11.2373) - KATAPULTA JAKO CZĘŚĆ, BADANIA ZAMIAST LAT - 2026-12-29
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione, jeszcze nie sprawdzone w grze: Katapulta lotnicza jest osobną częścią w projektancie okrętów (Wyposażenie) dla pancerników, krążowników liniowych, ciężkich i lekkich, po zbadaniu katapulty okrętowej. Waży z samolotem 17 t. Ta waga to szacunek.
+- Zmienione, jeszcze nie sprawdzone w grze: Samolot rozpoznawczy ma tylko okręt z wbudowaną katapultą. Dolna granica 10 000 t zniknęła. Okręty i gotowe projekty bez tej części nie mają samolotu do czasu przebudowy.
+- Zmienione, jeszcze nie sprawdzone w grze: Komputer montuje katapultę na pancernikach i krążownikach z gotowych projektów, gdy jego kraj ma tę technologię, a waga na to pozwala.
+- Zmienione, jeszcze nie sprawdzone w grze: Lepsze zapalniki pocisków, taktyka komputera w bitwie i liczba okrętów, którymi może kierować admirał, zależą teraz od badań kraju, a nie od roku. Czas budowy dużych okrętów zależy od technologii wbudowanej w projekt.
+- Zmienione, jeszcze nie sprawdzone w grze: W projektancie okrętów czas budowy zmienia się wraz z technologią, którą wbudujesz.
+- Wiadomo: Siła nowych zasad nie jest jeszcze zmierzona. Zgłaszajcie wszystko, co wygląda źle, najlepiej z logiem.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
