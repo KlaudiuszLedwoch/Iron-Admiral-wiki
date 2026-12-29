@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.2. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.3. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16493,6 +16493,28 @@ To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministr
 
 ZMIANY
 - Tylko zapis w logu, sprawdzony w jednej bitwie testowej: w grze nic się nie zmienia. Zalewanie, przechył, tonięcie, projekty okrętów i walka działają dokładnie tak jak dotąd. Dla okrętu z wodą w kadłubie log zapisuje teraz także, jak bardzo by się przechylił i jak blisko byłby zatonięcia według modelu uszkodzeń, nad którym jeszcze pracuję. Te liczby są próbne i mogą być błędne. Okręt, który w bitwie pływa dalej, może tam być zapisany jako wywrócony. Te linie pomagają mi poprawić model, zanim zostanie użyty. Przełącznik: F10, Logi, 653.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1764. IRON ADMIRAL 1.2.80-BETA.3 (DIP_GG_FIXES 1.11.2371) - WIĘCEJ TECHNOLOGII, MNIEJ LAT, BEZPIECZNIEJSZE ZAPISY - 2026-12-29
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmienione: Kampania starsza od technologii okrętów podwodnych i lotniskowców nadal dostaje raz starsze z nich. Teraz sprawdzana jest każda technologia osobno. Jeśli któraś nie dotrze, próba jest później powtarzana (ten przypadek nie był jeszcze sprawdzony w grze), a żaden kraj nie dostaje więcej, niż należało mu się na początku.
+- Zmienione, jeszcze nie sprawdzone w grze: Kraj używa gotowego projektu tylko wtedy, gdy zbadał wszystko, co w nim wbudowano, także model dział. Technologia, której nie da się odczytać, liczy się jako niezbadana.
+- Zmienione, jeszcze nie sprawdzone w grze: Projekty społeczności datowane wcześniej niż ich technologia są pokazywane pod rokiem najnowszej technologii, której naprawdę używają.
+- Zmienione, jeszcze nie sprawdzone w grze: Pancerniki, krążowniki liniowe i krążowniki od 10 000 t niosą samolot rozpoznawczy, gdy ich kraj zbadał katapultę okrętową. Rok projektu nie ma już znaczenia, więc mają go też starsze okręty.
+- Zmienione, jeszcze nie sprawdzone w grze: Okręt podwodny zbudowany z projektu zachowuje torpedy z tego projektu. Mina zachowuje ładunek, z jakim ją postawiono.
+- Zmienione, jeszcze nie sprawdzone w grze: Naloty lotniskowców na mapie i w bitwach automatycznych wymagają zbadanego lotniskowca i zbadanej torpedy lotniczej. W bitwie własnej tego samego wymaga wsparcie lotniskowca.
+- Zmienione, jeszcze nie sprawdzone w grze: Bitwa nocna zaczyna się z większej odległości tylko wtedy, gdy któryś z okrętów ma radar.
+- Zmienione, jeszcze nie sprawdzone w grze: Transportowce płyną tak szybko, jak pozwala ich projekt. Ograniczenie według roku okrętu i jego przełącznik zniknęły.
+- Zmienione, jeszcze nie sprawdzone w grze: Siła floty w dyplomacji zależy teraz od wieku technologii w okrętach, a nie od roku projektu. Okręt przebudowany na nowszą technologię liczy się jak nowszy.
+- Zmienione: Mod zapisuje teraz, do którego zapisu gry należą jego własne dane.
+- Zmienione, jeszcze nie sprawdzone w grze: Kopie zapasowe robione przy starcie gry zawierają także dane moda. Gdy przywrócisz starszy zapis, mod szuka danych, które powstały razem z nim. Gdy grze nie uda się zapisać kampanii, dane moda zostają takie jak przy poprzednim zapisie.
+- Zmienione, jeszcze nie sprawdzone w grze: Kopie zapasowe są sprawdzane, zanim starsza zostanie usunięta. Źle ustawiony zegar komputera nie kosztuje już kopii.
+- Zmienione, jeszcze nie sprawdzone w grze: Części okrętów podwodnych i lotniskowców mają w projektancie własne ikony: napęd, baterie, kadłub sztywny, peryskop i hydrofony, chrapy, hangar i benzyna lotnicza. Dotąd wszystkie pokazywały tę samą kroplę.
+- Jeszcze bez zmian: Opóźnienie zapalników, taktyka komputera w bitwie, czas budowy okrętów i limit bardzo dużych flot nadal zależą od roku. Później będą zależeć od badań.
+- Wiki: Hydrofon słyszy okręt podwodny tylko z okrętu, który stoi albo płynie najwyżej 6 węzłów. Sonar działa przy każdej prędkości.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

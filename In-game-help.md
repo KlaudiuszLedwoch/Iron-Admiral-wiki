@@ -1,6 +1,6 @@
 # In-game help: Iron Admiral - new mechanics
 
-_Reference: Iron Admiral 1.2.80-beta.2 (DIP_GG_Fixes 1.11.2348) / stable 1.2.79, 28 December 2026._
+_Reference: Iron Admiral 1.2.80-beta.3 (DIP_GG_Fixes 1.11.2371) / stable 1.2.79, 29 December 2026._
 
 _This page mirrors the chapter **Iron Admiral - new mechanics** of the game's built-in Help (main menu / Esc -> Help), 84 sections, as they stand in the newest beta. It is generated from `payload/Mods/help.csv` and `English.lng` in the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral) at every release; a chapter added in a beta may not be in the stable line yet._
 
@@ -53,7 +53,7 @@ The add-on writes what it does to MelonLoader/Latest.log - useful when something
 *Where the weather comes from.* The weather of each battle is drawn from a table by sea area and month. Winter in the North Atlantic, the Baltic, southern and polar waters, and the monsoon season give storms far more often than summer or the tropics. The log line "[Climate] battle at ..." in MelonLoader\Latest.log shows the sea area, month and weather drawn for each battle.
 
 *Battles that open at close range.* Most battles open at the game's own distance. The mod opens some campaign battles closer, as such actions were fought:
-- *Night battles* open at about 8 km (about 6 km before 1910, 12 km from 1940). Lookouts, searchlights and star shells found the enemy only a few kilometres away. Switches: F10 > Campaign AI > NightShortRange (245) and NightRangeKm (246).
+- *Night battles* open at about 8 km (12 km when a ship of either side has a radar). Lookouts, searchlights and star shells found the enemy only a few kilometres away. Switches: F10 > Campaign AI > NightShortRange (245) and NightRangeKm (246).
 - *Ambushes* open at 10 km. An ambush is a dusk or night battle chosen by a faster side with much better scouting.
 - *AI light forces:* when the AI side has only light ships, one day battle in three opens with its nearest ship at 1.2 times its longest torpedo range (0.8 times at night). It keeps at least 5 km, except at night when it is faster and better informed than you (F10 > Campaign AI > LightForcesStartMinimum, 601). The exception is when those ships are outgunned and outranged and will withdraw at once.
 - *Carrier battles* open far, at about 50 km.
@@ -542,10 +542,9 @@ Same rules for the AI. Switches: F10 > Economy, 522-545.
 There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:
 - it is a battleship, battlecruiser, heavy or light cruiser,
 - it displaces at least 10,000 tons,
-- it was designed in 1922 or later,
-- in a campaign your nation has researched *Shipboard Catapult* (Naval Aviation), in a custom battle the battle is in 1922 or later.
+- your nation has researched *Shipboard Catapult* (Naval Aviation). This is the same in a campaign and in a custom battle. The year of the ship does not matter.
 
-Smaller or older ships carry no aircraft.
+Smaller ships carry no aircraft.
 
 *How you see it.* In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft looks for the enemy: with no enemy known it searches ahead of the ship, 12-18 km out, several aircraft side by side. When your side sees an enemy it goes there and stays in touch. When your ship has a target it circles on your side of it, in poor visibility closer in and all the way round it, out of reach of its anti-aircraft guns. An enemy that is lost is looked for where it was last seen. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.
 
@@ -851,7 +850,7 @@ Continued from the previous chapter.
 [ON] AI torpedo boats, destroyers and light cruisers aim their tubes at the nearest enemy battleship, battlecruiser or heavy cruiser in torpedo reach instead of the game's choice (often a destroyer, for which the torpedoes were then held as a small target)
 [OFF] AI torpedo craft fire at the target the game picks for their tubes, when that is a destroyer far off, the torpedoes are held.
 
-## 45. Settings #164-167, #170, #172, #175, #177: Battle AI (6/9)
+## 45. Settings #164-167, #170, #175, #177: Battle AI (6/9)
 
 Continued from the previous chapter.
 
@@ -875,16 +874,12 @@ Continued from the previous chapter.
 [ON] Under the Torpedo attack order a division of two or more ships splits in two and attacks from two sides (the detached part joins again after its salvo), the orders panel switches it for each division.
 [OFF] Under the Torpedo attack order the division attacks as one group (the panel button can still split it).
 
-*#172 TransportSpeedByYear* (default ON)
-[ON] Transports are as fast as cargo ships of their year (up to 1899 9 kn, 1900s 10, 1910s 11, 1920s 12, from 1930 14 kn, some up to 1 kn slower) instead of 11-14 kn in every era.
-[OFF] Transports keep the game speed of 11-14 kn in every era.
-
 *#175 AirStrikeTest* (default OFF)
 [ON] Battle (test): torpedo aircraft of the AI side come in waves from beyond the horizon in daylight and attack the largest ship of the player's side from both beams, guns below 4 in on the defending ships (and 4-5.5 in guns with the anti-aircraft director) can shoot them down, heavier guns fire splash barrages at aircraft running in low (prototype of carrier and shore-based air strikes, #85)
 [OFF] No air strikes in battle (test prototype, off by default).
 
 *#177 CustomBattleCarrier* (default ON)
-[ON] Battle (beta): in a custom battle of the aircraft model's years (CustomBattleCarrierFrom-To) the player has a carrier beyond the horizon - its torpedo aircraft attack the largest enemy ship in sight in waves by day.
+[ON] Battle (beta): in a custom battle in which your nation has researched a seaplane carrier and an aerial torpedo, the player has a carrier beyond the horizon - its torpedo aircraft attack the largest enemy ship in sight in waves by day.
 [OFF] No carrier of the player in custom battles.
 
 ## 46. Settings #183, #185-189, #199-200: Battle AI (7/9)
@@ -892,7 +887,7 @@ Continued from the previous chapter.
 Continued from the previous chapter.
 
 *#183 NavalAviationSpotting* (default ON)
-[ON] Battleships and cruisers of a nation with the ship catapult launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), custom battles by the year (catapult 1922, spotting 1925)
+[ON] Battleships and cruisers of a nation with the ship catapult launch spotting aircraft in daylight - better hit chance beyond 12 km (more with air spotting procedures), the same in custom battles
 [OFF] No spotting aircraft - the hit chance does not depend on catapults and air spotting.
 
 *#185 NavalAviationSpotterPlanes* (default ON)
@@ -1380,11 +1375,11 @@ Continued from the previous chapter.
 [OFF] 100 = no pauses between design steps (fastest, most stutter).
 
 *#245 NightShortRange* (default ON)
-[ON] Campaign battles: a battle at night opens at short range - lookouts, searchlights and star shells find the enemy only a few kilometres away (closer before 1910, further once radar comes)
+[ON] Campaign battles: a battle at night opens at short range - lookouts, searchlights and star shells find the enemy only a few kilometres away (further when a ship of either side has a radar)
 [OFF] Night battles open at the game's usual distance.
 
 *#246 NightRangeKm* (default OFF)
-[ON] Campaign battles: opening distance (km) of a night battle around 1910-1939 (before 1910 three quarters of it, from 1940 half again more)
+[ON] Campaign battles: opening distance (km) of a night battle (half again more when a ship of either side has a radar)
 [OFF] Larger values = night battles open further away.
 
 *#601 LightForcesStartMinimum* (default ON)

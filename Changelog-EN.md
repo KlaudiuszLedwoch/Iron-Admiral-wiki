@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 28 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.2. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.3. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16498,6 +16498,28 @@ A beta: please report anything odd, with the log (F10, Ministry of Spanners, Cre
 
 CHANGES
 - Diagnostic log only, seen in one test battle: nothing changes in the game. Flooding, list, sinking, ship designs and combat work exactly as before. For a ship with water in her the log now also notes how far she would heel and how near she would be to sinking under a damage model that I am still working on. These numbers are experimental and can be wrong. A ship that stays afloat in your battle may stand there as capsized. The lines help me to correct the model before it is ever used. Switch: F10, Logs, 653.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1764. IRON ADMIRAL 1.2.80-BETA.3 (DIP_GG_FIXES 1.11.2371) - MORE TECHNOLOGY, FEWER YEARS, SAFER SAVES - 2026-12-29
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed: A campaign that is older than the submarine and carrier technologies of the mod still receives the older ones of them once. Every single technology is now checked. When one of them does not arrive, it is tried again later (this case is not tried in the game yet), and no nation receives more than it was owed at the beginning.
+- Changed, not tried in the game yet: A nation uses a ready design only when it has researched everything that is built into it, including the mark of the guns. A technology that cannot be read counts as not researched.
+- Changed, not tried in the game yet: Community designs that are dated earlier than their technology are listed under the year of the newest technology they really use.
+- Changed, not tried in the game yet: Battleships, battlecruisers and cruisers of 10,000 t or more carry a spotting aircraft as soon as their nation has researched the Shipboard Catapult. The year of the design no longer matters, so older ships carry one too.
+- Changed, not tried in the game yet: A submarine built from a design keeps the torpedoes of that design. A mine keeps the charge it was laid with.
+- Changed, not tried in the game yet: Air strikes of carriers on the map and in automatic battles need a researched carrier and a researched aerial torpedo. In a custom battle the same is asked for carrier support.
+- Changed, not tried in the game yet: A night battle opens from a greater distance only when one of the ships has radar.
+- Changed, not tried in the game yet: Transports are as fast as their design. The limit by the year of the ship and its switch are gone.
+- Changed, not tried in the game yet: The strength of a fleet in diplomacy now depends on the age of the technology in its ships, not on the year of the design. A ship rebuilt with newer technology counts as newer.
+- Changed: The mod now notes which save its own data belong to.
+- Changed, not tried in the game yet: The backups made at the start of the game hold the data of the mod as well. When you put an older save back, the mod looks for the data that were written with it. When the game fails to write a save, the data of the mod stay those of the save before.
+- Changed, not tried in the game yet: Backups are checked before an older one is removed. A computer clock that was set wrongly no longer costs you a backup.
+- Changed, not tried in the game yet: The parts of submarines and carriers have their own icons in the ship designer: propulsion, batteries, pressure hull, periscope and hydrophones, snorkel, hangar and aviation fuel. Until now all of them showed the same drop.
+- Not changed yet: The delay of fuses, the tactics of the computer in battle, the building time of ships and the limit of very large fleets still depend on the year. They will follow research later.
+- Wiki: A hydrophone only hears a submarine from a ship that is stopped or makes 6 knots at most. A sonar works at any speed.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
