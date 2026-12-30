@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.4. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.6. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16528,6 +16528,22 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Lepsze zapalniki pocisków, taktyka komputera w bitwie i liczba okrętów, którymi może kierować admirał, zależą teraz od badań kraju, a nie od roku. Czas budowy dużych okrętów zależy od technologii wbudowanej w projekt.
 - Zmienione, jeszcze nie sprawdzone w grze: W projektancie okrętów czas budowy zmienia się wraz z technologią, którą wbudujesz.
 - Wiadomo: Siła nowych zasad nie jest jeszcze zmierzona. Zgłaszajcie wszystko, co wygląda źle, najlepiej z logiem.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1766. IRON ADMIRAL 1.2.80-BETA.6 (DIP_GG_FIXES 1.11.2376) - TOKENY PROJEKTÓW, PYTANIA O OKRĘTY PODWODNE I MINY - 2026-12-30
+--------------------------------------------------------------------------
+
+ZMIANY
+- Nowość, jeszcze niesprawdzona w długiej kampanii: Każdy projekt okrętu w kampanii dostaje przy zapisie gry token, na przykład P0042-R02-7F3A: projekt 42, wersja 2. Zmieniony projekt albo przebudowa to następna wersja. Pozwala dokładnie wskazać projekt, przede wszystkim w zgłoszeniu błędu. Konstruktor może go pokazywać: numer 659 w F10, domyślnie wyłączony. Nie obejmuje grupy lotniczej lotniskowca ani końców cytadeli ustawionych ręcznie.
+- Nowość, jeszcze niesprawdzona w długiej kampanii: Kampania rozpoczęta w tej wersji dostaje tokeny sama. Starsza kampania może ich na początku nie mieć. Wtedy w konstruktorze jest przycisk Design tokens: start a new book. Po naciśnięciu i potwierdzeniu tokeny pojawią się od następnego zapisu. Okręty, projekty i zapis gry pozostają bez zmian, a w kampanię można grać także bez tokenów.
+- Nowość, jeszcze niesprawdzona w długiej kampanii: Przy rozpoczynaniu kampanii mod pyta o okręty podwodne i miny, tak jak dotąd o lotnictwo. Odpowiedź dotyczy tylko tej kampanii. Starsze kampanie zachowują to, co miały.
+- Zmiana, jeszcze niesprawdzona w grze: Konstruktor otwiera się bez czekania na wszystkie obrazki na liście projektów. Brakujące obrazki są rysowane po kolei, gdy nie jest wciśnięty żaden klawisz ani przycisk. Obrazek projektu zostaje zapamiętany przy zapisaniu projektu.
+- Poprawka, jeszcze niesprawdzona w długiej kampanii: Depesze i inne teksty moda w bitwie używają obecnej nazwy okrętu, któremu zmieniono nazwę. Nie dotyczy to bitew rozstrzyganych automatycznie i tekstów na mapie.
+- Poprawka, jeszcze niesprawdzona w długiej kampanii: Mod zapisuje własne dane obok zapisu gry tylko wtedy, gdy gra naprawdę zapisała stan, i nie gubi ich, gdy inny program na chwilę zablokuje zapis.
+- Poprawka, jeszcze niesprawdzona w długiej kampanii: Po otwarciu drugiej kampanii bez zamykania gry jej okręty zachowują rdzę ze swoich miesięcy na morzu. Dotąd licznik zaczynał od nowa.
+- Poprawka, jeszcze niesprawdzona w grze: Gdy komputer wbuduje nową katapultę w starszy gotowy projekt, projekt liczy się jako tak nowy jak katapulta.
+- Wiadomo: Utraconych tokenów nie da się odtworzyć. Gdy mod nie wie, czy kampania miała tokeny, nie nadaje żadnych, dopóki gracz nie rozpocznie nowej księgi.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

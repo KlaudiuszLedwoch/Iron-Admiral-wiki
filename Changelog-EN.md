@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.4. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.6. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16533,6 +16533,22 @@ CHANGES
 - Changed, not tried in the game yet: Better shell fuzes, the battle tactics of the computer and the number of ships an admiral can direct now follow the research of the nation, not the year. The building time of large ships follows the technology built into the design.
 - Changed, not tried in the game yet: In the ship designer the building time changes with the technology you build in.
 - Known: The strength of the new rules is not measured yet. Please report anything that looks wrong, best with the log.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1766. IRON ADMIRAL 1.2.80-BETA.6 (DIP_GG_FIXES 1.11.2376) - DESIGN TOKENS, SUBMARINES AND MINES ASKED AT THE START - 2026-12-30
+--------------------------------------------------------------------------
+
+CHANGES
+- New, not tried in a long campaign yet: Every ship design of a campaign gets a token when the game is saved, for example P0042-R02-7F3A: project 42, revision 2. A changed design or a refit is the next revision. It helps to tell exactly which design is meant, above all in a report about a fault. The ship designer can show it: number 659 in F10, off by default. The air group of a carrier and citadel ends set by hand are not part of it.
+- New, not tried in a long campaign yet: A campaign that you begin with this version gets its tokens by itself. An older campaign may have none at first. Then the ship designer has a button, Design tokens: start a new book. Press it and confirm, and the tokens begin with the next save. The ships, the designs and the save of the game stay as they are, and the campaign can be played without tokens as well.
+- New, not tried in a long campaign yet: When you begin a campaign the mod asks about submarines and mines, as it already asks about aviation. The answer belongs to that campaign. Older campaigns keep what they had.
+- Changed, not tried in the game yet: The ship designer opens without waiting for all pictures in the list of designs. Missing pictures are drawn one after the other while no key or button is pressed. The picture of a design is kept when you save the design.
+- Fixed, not tried in a long campaign yet: Dispatches and other texts of the mod in a battle use the present name of a ship that you have renamed. Battles that are settled automatically and texts on the map are not included.
+- Fixed, not tried in a long campaign yet: The mod writes its own data beside a save only when the game has really written the save, and it no longer loses them when another program holds the save for a moment.
+- Fixed, not tried in a long campaign yet: When you open a second campaign without closing the game, its ships keep the rust of their own months at sea. Until now the count began anew.
+- Fixed, not tried in the game yet: When the computer builds the new catapult into an older ready design, the design counts as new as the catapult.
+- Known: Tokens that were lost cannot be made again. When the mod cannot tell whether a campaign had tokens, it gives none until you start a new book.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

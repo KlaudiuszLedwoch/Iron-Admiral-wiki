@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.4. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
+<title>Changelog PL - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGPL.txt from the repository, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.6. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-PL.html">
 <link rel="alternate" type="text/markdown" href="Changelog-PL.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog PL &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-PL">this page on GitHub</a> &middot; <a href="Changelog-PL.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.79 / beta 1.2.80-beta.4</p>
+stable 1.2.79 / beta 1.2.80-beta.6</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -380,7 +380,7 @@ stable 1.2.79 / beta 1.2.80-beta.4</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 29 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.4. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.6. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16908,6 +16908,22 @@ ZMIANY
 - Zmienione, jeszcze nie sprawdzone w grze: Lepsze zapalniki pocisków, taktyka komputera w bitwie i liczba okrętów, którymi może kierować admirał, zależą teraz od badań kraju, a nie od roku. Czas budowy dużych okrętów zależy od technologii wbudowanej w projekt.
 - Zmienione, jeszcze nie sprawdzone w grze: W projektancie okrętów czas budowy zmienia się wraz z technologią, którą wbudujesz.
 - Wiadomo: Siła nowych zasad nie jest jeszcze zmierzona. Zgłaszajcie wszystko, co wygląda źle, najlepiej z logiem.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1766. IRON ADMIRAL 1.2.80-BETA.6 (DIP_GG_FIXES 1.11.2376) - TOKENY PROJEKTÓW, PYTANIA O OKRĘTY PODWODNE I MINY - 2026-12-30
+--------------------------------------------------------------------------
+
+ZMIANY
+- Nowość, jeszcze niesprawdzona w długiej kampanii: Każdy projekt okrętu w kampanii dostaje przy zapisie gry token, na przykład P0042-R02-7F3A: projekt 42, wersja 2. Zmieniony projekt albo przebudowa to następna wersja. Pozwala dokładnie wskazać projekt, przede wszystkim w zgłoszeniu błędu. Konstruktor może go pokazywać: numer 659 w F10, domyślnie wyłączony. Nie obejmuje grupy lotniczej lotniskowca ani końców cytadeli ustawionych ręcznie.
+- Nowość, jeszcze niesprawdzona w długiej kampanii: Kampania rozpoczęta w tej wersji dostaje tokeny sama. Starsza kampania może ich na początku nie mieć. Wtedy w konstruktorze jest przycisk Design tokens: start a new book. Po naciśnięciu i potwierdzeniu tokeny pojawią się od następnego zapisu. Okręty, projekty i zapis gry pozostają bez zmian, a w kampanię można grać także bez tokenów.
+- Nowość, jeszcze niesprawdzona w długiej kampanii: Przy rozpoczynaniu kampanii mod pyta o okręty podwodne i miny, tak jak dotąd o lotnictwo. Odpowiedź dotyczy tylko tej kampanii. Starsze kampanie zachowują to, co miały.
+- Zmiana, jeszcze niesprawdzona w grze: Konstruktor otwiera się bez czekania na wszystkie obrazki na liście projektów. Brakujące obrazki są rysowane po kolei, gdy nie jest wciśnięty żaden klawisz ani przycisk. Obrazek projektu zostaje zapamiętany przy zapisaniu projektu.
+- Poprawka, jeszcze niesprawdzona w długiej kampanii: Depesze i inne teksty moda w bitwie używają obecnej nazwy okrętu, któremu zmieniono nazwę. Nie dotyczy to bitew rozstrzyganych automatycznie i tekstów na mapie.
+- Poprawka, jeszcze niesprawdzona w długiej kampanii: Mod zapisuje własne dane obok zapisu gry tylko wtedy, gdy gra naprawdę zapisała stan, i nie gubi ich, gdy inny program na chwilę zablokuje zapis.
+- Poprawka, jeszcze niesprawdzona w długiej kampanii: Po otwarciu drugiej kampanii bez zamykania gry jej okręty zachowują rdzę ze swoich miesięcy na morzu. Dotąd licznik zaczynał od nowa.
+- Poprawka, jeszcze niesprawdzona w grze: Gdy komputer wbuduje nową katapultę w starszy gotowy projekt, projekt liczy się jako tak nowy jak katapulta.
+- Wiadomo: Utraconych tokenów nie da się odtworzyć. Gdy mod nie wie, czy kampania miała tokeny, nie nadaje żadnych, dopóki gracz nie rozpocznie nowej księgi.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
