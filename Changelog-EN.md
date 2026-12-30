@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.8. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16623,6 +16623,23 @@ PLEASE LOOK AT
 - The Finances window: do all sliders fit, and is the price of the two new ones fair.
 - After a battle: do ships lie in a port of their own nation or of an ally.
 - The designer: a new empty hull and the refit of a captured ship, without foreign parts.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1769. IRON ADMIRAL 1.2.80-BETA.9 (DIP_GG_FIXES 1.11.2379) - MIRROR, SPRAY AND PICTURE STEPS - 2026-12-30
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried yet: Ships mirrored in the sea (F10 678) no longer go dark for the rest of a large battle. When the mirror costs too much, it is first drawn less often and with fewer details, then only for ships within 700 m. It goes off only when it is still far too slow.
+- Fixed, not tried yet: Bursts of spray no longer appear beside the hull in a calm sea. Water breaks on superstructures and turrets only when the sea comes up to about the deck, and it flies in the direction in which the game made it (F10 447).
+- Fixed, not tried yet: When the frame rate falls, the automatic picture steps (F10 328) no longer switch foam, wakes and mirror off for the rest of the battle without checking whether that helps. When it falls much further, they try the effects of the mod again, one step after the other, and look each time at the frame rate. If a step helps, its effects stay off until the frame rate recovers.
+- Fixed, should help, not tried yet: In attacks by your own submarine the ships that the periscope sees are now drawn. They disappear again when the boat goes deep, unless somebody else on your side sees them.
+
+PLEASE LOOK AT
+- A large battle with the camera low: do the mirrored ships stay, and what is your frame rate with F10 678 on and off.
+- The bow and the sides of a ship in a calm sea and in a storm: is there spray where no water is.
+- A battle in which the frame rate falls and recovers: do foam, wakes and mirror come back.
+- An attack by your own submarine: do you see the target, and is she gone when the boat is deep.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

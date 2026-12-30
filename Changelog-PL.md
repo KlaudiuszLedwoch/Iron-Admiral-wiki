@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.8. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16618,6 +16618,23 @@ NA CO WARTO ZWRÓCIĆ UWAGĘ
 - Okno finansów: czy wszystkie suwaki się mieszczą i czy cena dwóch nowych jest uczciwa.
 - Po bitwie: czy okręty stoją w porcie swojego państwa albo sojusznika.
 - Projektant: nowy pusty kadłub i przebudowa zdobycznego okrętu, bez obcych części.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1769. IRON ADMIRAL 1.2.80-BETA.9 (DIP_GG_FIXES 1.11.2379) - ODBICIA, ROZBRYZGI I STOPNIE OBRAZU - 2026-12-30
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmiana, jeszcze niesprawdzona: Odbicia okrętów w morzu (F10 678) nie gasną już do końca dużej bitwy. Gdy odbicie kosztuje za dużo, jest najpierw rysowane rzadziej i z mniejszą liczbą szczegółów, a potem tylko dla okrętów do 700 m. Wyłącza się dopiero wtedy, gdy nadal jest o wiele za wolne.
+- Poprawka, jeszcze niesprawdzona: Rozbryzgi nie pojawiają się już obok kadłuba przy spokojnym morzu. Woda rozbija się o nadbudówki i wieże tylko wtedy, gdy morze sięga mniej więcej pokładu, i leci w kierunku, w którym rozbryzg zrobiła gra (F10 447).
+- Poprawka, jeszcze niesprawdzona: Gdy spada liczba klatek, automatyczne stopnie obrazu (F10 328) nie wyłączają już piany, śladów na wodzie i odbić do końca bitwy bez sprawdzenia, czy to pomaga. Gdy liczba klatek spadnie dużo bardziej, próbują z efektami moda jeszcze raz, stopień po stopniu, i za każdym razem patrzą na liczbę klatek. Jeśli stopień pomaga, jego efekty wracają dopiero, gdy klatek znów przybędzie.
+- Poprawka, powinna pomóc, jeszcze niesprawdzona: W atakach twojego okrętu podwodnego okręty, które widzi peryskop, są teraz rysowane. Znikają, gdy okręt podwodny schodzi głęboko, chyba że widzi je ktoś inny po twojej stronie.
+
+NA CO WARTO ZWRÓCIĆ UWAGĘ
+- Duża bitwa z nisko ustawioną kamerą: czy odbicia okrętów zostają i ile masz klatek z F10 678 i bez niego.
+- Dziób i burty okrętu przy spokojnym morzu i w sztormie: czy widać rozbryzgi tam, gdzie nie ma wody.
+- Bitwa, w której liczba klatek spada, a potem rośnie: czy piana, ślady i odbicia wracają.
+- Atak twojego okrętu podwodnego: czy widać cel i czy znika, gdy okręt podwodny jest głęboko.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.8. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
+<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
 <link rel="alternate" type="text/markdown" href="Changelog-EN.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog EN &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-EN">this page on GitHub</a> &middot; <a href="Changelog-EN.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.79 / beta 1.2.80-beta.8</p>
+stable 1.2.79 / beta 1.2.80-beta.9</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -380,7 +380,7 @@ stable 1.2.79 / beta 1.2.80-beta.8</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.8. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -17003,6 +17003,23 @@ PLEASE LOOK AT
 - The Finances window: do all sliders fit, and is the price of the two new ones fair.
 - After a battle: do ships lie in a port of their own nation or of an ally.
 - The designer: a new empty hull and the refit of a captured ship, without foreign parts.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1769. IRON ADMIRAL 1.2.80-BETA.9 (DIP_GG_FIXES 1.11.2379) - MIRROR, SPRAY AND PICTURE STEPS - 2026-12-30
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried yet: Ships mirrored in the sea (F10 678) no longer go dark for the rest of a large battle. When the mirror costs too much, it is first drawn less often and with fewer details, then only for ships within 700 m. It goes off only when it is still far too slow.
+- Fixed, not tried yet: Bursts of spray no longer appear beside the hull in a calm sea. Water breaks on superstructures and turrets only when the sea comes up to about the deck, and it flies in the direction in which the game made it (F10 447).
+- Fixed, not tried yet: When the frame rate falls, the automatic picture steps (F10 328) no longer switch foam, wakes and mirror off for the rest of the battle without checking whether that helps. When it falls much further, they try the effects of the mod again, one step after the other, and look each time at the frame rate. If a step helps, its effects stay off until the frame rate recovers.
+- Fixed, should help, not tried yet: In attacks by your own submarine the ships that the periscope sees are now drawn. They disappear again when the boat goes deep, unless somebody else on your side sees them.
+
+PLEASE LOOK AT
+- A large battle with the camera low: do the mirrored ships stay, and what is your frame rate with F10 678 on and off.
+- The bow and the sides of a ship in a calm sea and in a storm: is there spray where no water is.
+- A battle in which the frame rate falls and recovers: do foam, wakes and mirror come back.
+- An attack by your own submarine: do you see the target, and is she gone when the boat is deep.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

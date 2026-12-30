@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Campaign guide - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of GUIDEEN.md from the repository, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.8. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Campaign-guide.html">
+<title>Campaign guide - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of GUIDEEN.md from the repository, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Campaign-guide.html">
 <link rel="alternate" type="text/markdown" href="Campaign-guide.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Campaign guide &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Campaign-guide">this page on GitHub</a> &middot; <a href="Campaign-guide.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.79 / beta 1.2.80-beta.8</p>
+stable 1.2.79 / beta 1.2.80-beta.9</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -379,7 +379,7 @@ stable 1.2.79 / beta 1.2.80-beta.8</p>
 </ul>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><div class="markdown-heading"><h1 class="heading-element">Campaign guide</h1><a id="campaign-guide" class="anchor" aria-label="Permalink: Campaign guide" href="#campaign-guide"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><em>Mirror of <code>GUIDE_EN.md</code> from the <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">repository</a>, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.8. The repository file is the source of truth.</em></p>
+<p><em>Mirror of <code>GUIDE_EN.md</code> from the <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">repository</a>, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth.</em></p>
 <p><em>Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.79; latest beta: 1.2.78-beta.827. Updated with every release.</em></p>
 <blockquote>
 <p><strong>Iron Admiral</strong> is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game: a battle and campaign AI that fights back, a deeper economy and historical data. Download, source code and full changelog: <strong><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">https://github.com/KlaudiuszLedwoch/Iron-Admiral</a></strong> (latest packages in <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/releases">releases</a>).</p>
@@ -1279,8 +1279,14 @@ stable 1.2.79 / beta 1.2.80-beta.8</p>
 <li>VisualWakeBatch (673): The wake of a ship lasts longer, opens behind the stern and breaks into patches as it gets old. The hulls of ships near the camera have a line of foam at the water. An enemy you do not see leaves no wake. With more than 64 ships in sight the wakes of before are drawn.</li>
 <li>VisualCombatLook (674): Smoke of black powder and of funnels is denser, smoke of smokeless powder is thinner. Fires and explosions are brighter, and guns and fires give more light at night. This is only the picture, damage and sight are not changed.</li>
 <li>VisualFoamMap (676): Whitecaps leave foam on the water. It drifts with the wind and fades, thick foam fast and thin foam slowly.</li>
-<li>VisualShipReflect (678): Ships within 900 m of the camera are mirrored in the sea. From high above there is no mirror picture. Smoke and fires are not in it. Of the new graphics this one costs the most, 2 to 3 ms of the processor at each update. Switch it off first if battles get slower.</li>
+<li>VisualShipReflect (678): Ships within 900 m of the camera are mirrored in the sea, in a heavy battle only those within 700 m. From high above there is no mirror picture. Smoke and fires are not in it. Of the new graphics this one costs the most, 2 to 3 ms of the processor at each update. Switch it off first if battles get slower.</li>
 <li>VisualWaterHullLook (679): The hulls have a higher and darker wet belt above the water, clearer plates and rivets, more rust and duller dry paint. The mirror picture in the sea is calmer.</li>
 </ul>
+<p><strong>What has not been tried in the game yet</strong> stands in the changelog line by line.</p>
+<div class="markdown-heading"><h2 class="heading-element">30. The picture in large battles (1.2.80-beta.9)</h2><a id="30-the-picture-in-large-battles-1280-beta9" class="anchor" aria-label="Permalink: 30. The picture in large battles (1.2.80-beta.9)" href="#30-the-picture-in-large-battles-1280-beta9"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><strong>Mirrored ships.</strong> When the mirror (F10 678) costs too much, it is first drawn less often and with fewer details, then only for ships within 700 m of the camera. It goes off for the battle only when it is still far too slow.</p>
+<p><strong>Water on the upper works.</strong> Water breaks on superstructures and turrets only when the sea comes up to about the deck (F10 447).</p>
+<p><strong>Automatic picture steps.</strong> When the frame rate falls much further after foam, wakes and mirror turned out not to be the cause, the steps (F10 328) try the effects of the mod again, one step after the other. What helps stays off until the frame rate recovers.</p>
+<p><strong>Targets of your own submarine.</strong> The ships that the periscope sees should now be drawn. They disappear again when the boat goes deep, unless somebody else on your side sees them.</p>
 <p><strong>What has not been tried in the game yet</strong> stands in the changelog line by line.</p>
 </main></div></body></html>
