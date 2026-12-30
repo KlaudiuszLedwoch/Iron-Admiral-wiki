@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.6. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.7. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16544,6 +16544,30 @@ ZMIANY
 - Poprawka, jeszcze niesprawdzona w długiej kampanii: Po otwarciu drugiej kampanii bez zamykania gry jej okręty zachowują rdzę ze swoich miesięcy na morzu. Dotąd licznik zaczynał od nowa.
 - Poprawka, jeszcze niesprawdzona w grze: Gdy komputer wbuduje nową katapultę w starszy gotowy projekt, projekt liczy się jako tak nowy jak katapulta.
 - Wiadomo: Utraconych tokenów nie da się odtworzyć. Gdy mod nie wie, czy kampania miała tokeny, nie nadaje żadnych, dopóki gracz nie rozpocznie nowej księgi.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1767. IRON ADMIRAL 1.2.80-BETA.7 (DIP_GG_FIXES 1.11.2377) - WYSZUKIWANIE PORTU, TONĄCE OKRĘTY, TORPEDY LOTNICZE - 2026-12-30
+--------------------------------------------------------------------------
+
+ZMIANY
+- Nowość: Okno wyboru portu (Select port) ma pole wyszukiwania. Wystarczy wpisać część nazwy, a na liście zostaną tylko pasujące porty. Wielkość liter i znaki diakrytyczne nie mają znaczenia. Filtr sprawdzono na mapie, ale jeszcze bez pisania ręcznego i bez naciśnięcia Select. Przełącznik: F10 660.
+- Zmiana: Duży okręt, który tonie bez wybuchu i się nie przewraca, idzie pod wodę zalanym końcem i znika po około 90 sekundach do 4 minut czasu bitwy. Duży to pancernik, krążownik liniowy, krążownik ciężki albo każdy okręt od 9000 t. Zaczyna z przechyłem, który już ma. Widziane na zdjęciach z jednym lotniskowcem, zmierzone przy trzech: około 90 do 100 sekund. Jego ostatni koniec może być widoczny o kilka sekund dłużej. Gra kończy bitwę jak dotąd, więc ostatniego okrętu można nie zobaczyć do końca. Przełącznik: F10 661.
+- Zmiana: Duży okręt, który się przewraca, zawsze obraca się na burtę, na którą ma przechył, i znika pod wodą po około 1 do 2,5 minuty czasu bitwy. Widziane na zdjęciach z jednym pancernikiem, któremu przechył nadał test, i prześledzone w logu z drugim, który przewrócił się po sześciu trafieniach torped. Ostatniej części u obu nie widziano. Zmienia się tylko obraz, a nie chwila utraty okrętu. Po wybuchu magazynu okręt tonie jak dotąd.
+- Poprawka: W statystykach okrętów trafienia torped lotniczych dostaje lotniskowiec, którego samoloty je zrzuciły, z obrażeniami naprawdę zadanymi. Okręt, z którego danych torped korzystają samoloty, zachowuje trafienia własnych dział i torped. Trafiony okręt nadal pokazuje jako obrażenia otrzymane liczbę podaną przez grę, więc obie liczby mogą się różnić. Sprawdzone w jednej bitwie w logu.
+- Zmiana, jeszcze niesprawdzona w grze: Raport lotniczy i radio podają eskadrę, która zrzuciła torpedę, a nie tę, która atakowała ostatnia.
+- Poprawka: Pasek wybranej eskadry leży nisko nad kartami jednostek i nie zasłania już okrętów na środku ekranu. Gdy zaznaczony jest też okręt, może zasłaniać prawy koniec paska rozkazów. Sprawdzone na jednym rozmiarze ekranu.
+- Zmiana, jeszcze niesprawdzona w grze: Pasek wybranego okrętu podwodnego leży w tym samym miejscu. Podpowiedź obu pasków widać tylko wtedy, gdy mysz jest na pasku.
+- Zmiana, jeszcze niesprawdzona w grze: Rok końcowy i ustawienie lotnictwa jednej kampanii nie przechodzą już do innej. Warto sprawdzić starsze kampanie: kampania bez zapisanych własnych ustawień nie ma teraz roku końcowego i ma pełne lotnictwo, także dla państw komputera, bez względu na to, co wcześniej pokazywało F10. Aby ustawić oba ponownie, otwórz tę kampanię, naciśnij F10, ustaw AviationMode (511) i CampaignEndYear (512) przed zakończeniem tury, a potem zapisz grę. Błędny rok końcowy, który jest już zapisany w kampanii, zostaje, dopóki go tam nie zmienisz.
+- Zmiana, jeszcze niesprawdzona w grze: Jeśli do marca pierwszego roku nie odpowiesz na pytania na początku nowej kampanii, kampania ma pełne lotnictwo, okręty podwodne, miny i nie ma roku końcowego.
+- Zmiana, jeszcze niesprawdzona w grze: Lotniskowiec dostaje doświadczenie załogi za trafienia swoich samolotów najwyżej raz za każdą bitwę, po powrocie na mapę.
+- Zmiana, jeszcze niesprawdzona w grze: Podpisy samolotów nie zachodzą już na obraz okrętu w prawym górnym rogu, na karty jednostek, na pasek eskadry ani na wyniki bitwy. Nadal mogą zachodzić na panele w lewym górnym rogu.
+- Zmiana, jeszcze niesprawdzona w grze: Cel wybrany dla eskadry lub okrętu podwodnego w jednej bitwie nie przechodzi do następnej.
+- Zmiana, jeszcze niesprawdzona w grze: Kliknięcie na małej mapie nie otwiera już wiadomości, która leży niewidoczna pod nią.
+- Zmiana, jeszcze niesprawdzona w grze: Blade nazwy państw są ciemniejsze na jasnym papierze okna wiadomości, żeby dało się je przeczytać.
+- Zmiana, jeszcze niesprawdzona w grze: Wroga poza zasięgiem wzroku twoich okrętów samoloty meldują tylko wtedy, gdy któryś ma go w polu widzenia.
+- Zmiana, jeszcze niesprawdzona w grze: Twoje loty z lądu nazywają się w raportach lotami z baz lądowych, a nie lotami lotniskowca.
+- Zmiana: Liczenie wszystkich obiektów sceny raz na minutę bitwy, potrzebne tylko do mojej diagnostyki, jest wyłączone. Za każdym razem mogło powodować krótkie przycięcie.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

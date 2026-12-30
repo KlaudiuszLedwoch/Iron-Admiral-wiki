@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.6. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.7. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16549,6 +16549,30 @@ CHANGES
 - Fixed, not tried in a long campaign yet: When you open a second campaign without closing the game, its ships keep the rust of their own months at sea. Until now the count began anew.
 - Fixed, not tried in the game yet: When the computer builds the new catapult into an older ready design, the design counts as new as the catapult.
 - Known: Tokens that were lost cannot be made again. When the mod cannot tell whether a campaign had tokens, it gives none until you start a new book.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1767. IRON ADMIRAL 1.2.80-BETA.7 (DIP_GG_FIXES 1.11.2377) - SEARCH FOR A PORT, SINKING SHIPS, AERIAL TORPEDOES - 2026-12-30
+--------------------------------------------------------------------------
+
+CHANGES
+- New: The window Select port has a search field. Write a part of the name and only the ports that fit stay in the list. Capitals and accents do not matter. The filter was tried on the map, typing by hand and pressing Select not yet. Switch: F10 660.
+- Changed: A large ship that sinks without an explosion and does not capsize goes down by the end that is flooded and is below the surface after about 90 seconds to 4 minutes of battle time. Large means a battleship, a battlecruiser, a heavy cruiser or any ship from 9000 t. She begins with the list she already has. Seen in pictures with one carrier, timed with three: about 90 to 100 seconds. Her last end can stay in sight for some seconds longer. The game ends a battle as before, so the last ship may not be seen to the end. Switch: F10 661.
+- Changed: A large ship that capsizes always rolls over to the side of her list and is below the surface after about 1 to 2.5 minutes of battle time. Seen in pictures with one battleship whose list was made by the test, and followed in the log with a second one that capsized after six torpedo hits. The last part of both was not seen. This changes only the picture, not when a ship is lost. After a magazine explosion a ship goes down as before.
+- Fixed: In the statistics of the ships, hits of aerial torpedoes go to the carrier whose aircraft dropped them, with the damage really done. The ship whose torpedo data the aircraft use keeps the hits of her own guns and torpedoes. The ship that was hit still shows the number of the game as damage received, so the two numbers can differ. Checked in one battle by the log.
+- Changed, not tried in the game yet: The air report and the radio name the flight that dropped the torpedo, not the flight that attacked last.
+- Fixed: The strip of the selected squadron lies low above the unit cards and no longer covers the ships in the middle of the screen. It can cover the right end of the order bar when a ship is selected as well. Tried on one screen size.
+- Changed, not tried in the game yet: The strip of a selected submarine lies in the same place. The hint of both strips shows only while the mouse is on the strip.
+- Changed, not tried in the game yet: The end year and the aviation setting of one campaign no longer pass to another. Please check older campaigns: a campaign that has no settings of its own saved now has no end year and full aviation, for the computer nations too, whatever F10 showed before. To set both again, open that campaign, press F10, set AviationMode (511) and CampaignEndYear (512) before you end the turn, then save the game. A wrong end year that is already saved in a campaign stays until you change it there.
+- Changed, not tried in the game yet: If the questions at the start of a new campaign are not answered by March of the first year, the campaign has full aviation, submarines, mines and no end year.
+- Changed, not tried in the game yet: A carrier gets crew experience for the hits of her aircraft at most once for each battle, after the return to the map.
+- Changed, not tried in the game yet: Labels of aircraft no longer lie over the ship picture at the top right, the unit cards, the strip of the squadron or the results of a battle. They can still lie over the panels at the top left.
+- Changed, not tried in the game yet: A target chosen for a squadron or a submarine in one battle is not carried over into the next one.
+- Changed, not tried in the game yet: A click on the small map no longer opens a message that lies unseen below it.
+- Changed, not tried in the game yet: Pale names of nations are darker on the light paper of the message window, so that they can be read.
+- Changed, not tried in the game yet: An enemy beyond the sight of your ships is reported by aircraft only when an aircraft has him in view.
+- Changed, not tried in the game yet: Your flights from the shore are called shore-based flights in the reports, not flights of a carrier.
+- Changed: A count of all objects of the scene, made once a minute in a battle for my own diagnostics, is off. It could cause a short hitch each time.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
