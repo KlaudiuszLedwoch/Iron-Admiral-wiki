@@ -47,3 +47,14 @@ No single effect dominates any more.
 Most of the processor time in a battle goes to the game itself - the number of ships and shells at once. Graphics settings change that only a little.
 
 Still slow? Post the log as described in [Reporting problems](Reporting-problems).
+
+## DirectX 12 (experimental)
+
+The game normally draws with DirectX 11. Since 1.2.80-beta.10 you can try DirectX 12.
+
+- **Turn it on:** F10 681, tab Ministry of Pretty Pictures (graphics), then start the game again from Steam. The main menu asks whether to keep DirectX 12.
+- **The game goes back by itself:** if the menu is not reached, or the question is not answered, the next start uses DirectX 11.
+- **Frames:** please do not expect more. In my tests it was as fast as DirectX 11 at best, and often slower.
+- **Tested on** one NVIDIA card only. Not tested yet: the overlay and the cloud saves of Steam with DirectX 12. Not available under Linux.
+- **If you see nothing:** put `-force-d3d11` into the launch options of the game in Steam. The next start uses DirectX 11.
+- **Something looks wrong?** Please name DirectX 12 and your graphics card in the report.

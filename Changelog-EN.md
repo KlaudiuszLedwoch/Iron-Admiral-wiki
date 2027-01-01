@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.10. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.11. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16677,6 +16677,36 @@ PLEASE LOOK AT
 - Wakes in a storm near the camera: are they whole, and do they stay off the hulls.
 - A campaign with conquered provinces: the industrial fund before and after a load in the same month.
 - DirectX 12, if you try it: which graphics card you have, whether the game starts, and whether anything looks wrong. Please name DirectX 12 in your report.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1772. IRON ADMIRAL 1.2.80-BETA.11 (DIP_GG_FIXES 1.11.2387) - WRECKS, CARRIERS OUT OF ACTION, LARGE BATTLES, RESULTS OF CAMPAIGN BATTLES - 2027-01-01
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, not tried yet: A wreck whose citadel is still closed now sinks 3 minutes after half of her lower sections are flooded. Until now her crew gave her up only after 10 minutes, and that stays the longest time. The minutes are battle time, and the rule is the same for both sides and for all ships except destroyers and torpedo boats (see the next line). You can turn this off with F10 682, tab Ministry of Cunning Tactics.
+- Changed, tried in my test battles with destroyers only: Destroyers and torpedo boats now sink as soon as their structure is down to 0 %. Until now they could stay afloat for up to 10 minutes, keep moving and keep firing. This is the same for your ships and for those of the enemy. Larger ships keep the old rule. It belongs to F10 453, tab Ministry of Cunning Tactics.
+- Fixed, not tried yet: A ship that stays afloat as a wreck, or only by her reserve of buoyancy, now really slows down: within about a minute of battle time she is down to the speed her damage still allows. Until now she could go on at high speed for several minutes.
+- Changed, not tried yet: A carrier with so much water in her that only her reserve of buoyancy keeps her afloat no longer flies off or recovers aircraft. Her aircraft in the air, apart from scouts, come down in the sea. You can turn this off with F10 683, tab Ministry of Cunning Tactics.
+- Changed, not tried yet: A carrier that is a wreck, or that can no longer fly for this reason, is no longer the first choice of guns and torpedoes. Ships can still fire at her.
+- Changed, tried only in my test battles: The freeze at the start of a large battle is shorter, in my test battles by about 1 second. The divisions of the computer now take up their positions one after another and not all at once. You can turn this off with F10 684, tab Ministry of Cunning Tactics.
+- Changed, runs in my test battles, the gain is not measured: In large battles the ships of the computer should need less processor time when they look for the best distance to fight at. What they decide is the same as before.
+- Changed, not tried yet: Aiming and the flight of shells should need less processor time in battle. The results are the same as before.
+- Fixed, not tried yet: The space bar no longer starts the battle behind the panel Start Battle while that panel is still open (F10 362).
+- Should help, not proven: After some campaign battles the result was lost and the battle did not count. It should now be booked. In my test a campaign battle was booked to its end, but I have not proven that this cures the fault. If it still happens to you, please send me the log: turn on Share logs (F10, tab Ministry of News) or use Create problem report.
+- Fixed, not tried yet: When you load a campaign with a saved battle, the record of the ammunition used in it is kept. Only the entries of ships that are gone are left out. Until now the whole record of that battle was dropped in such a case.
+- Fixed, not tried yet: The dispatches no longer report a carrier as lost while she is out of action but still afloat. They now say that she can no longer fly aircraft.
+- Fixed, not tried yet: The note on DirectX 12 (F10 681) now names the tab of the switch as you see it: Ministry of Pretty Pictures.
+- F10 453 and F10 362 are switched on once for everybody with this version, because both have changed. If you had turned them off, please do it again.
+- Guide: It now explains why research dates change with the priorities (#751).
+
+PLEASE LOOK AT
+- A large battle: does the computer fight differently, or too well, since its divisions take up their positions one after another (F10 684).
+- The start of a large battle: how long does the game still stop, and what is your frame rate afterwards.
+- A destroyer or torpedo boat at 0 % structure: does she sink at once. A larger wreck: does she slow down within about a minute.
+- A wreck that stays afloat: how long does it take until she sinks, and does she go down too early for your taste.
+- A carrier that is badly flooded: does she stop flying, and do the dispatches say the right thing about her.
+- A campaign battle: do the losses, the report and the war score come after it. If not, please send the log of that game.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

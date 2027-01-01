@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.10. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.11. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16672,6 +16672,36 @@ NA CO WARTO ZWRÓCIĆ UWAGĘ
 - Ślady w sztormie blisko kamery: czy są całe i czy nie wchodzą na kadłuby.
 - Kampania z podbitymi prowincjami: fundusz przemysłowy przed wczytaniem i po nim w tym samym miesiącu.
 - DirectX 12, jeśli go wypróbujesz: jaką masz kartę graficzną, czy gra się uruchamia i czy coś wygląda źle. Proszę napisać w zgłoszeniu, że to DirectX 12.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1772. IRON ADMIRAL 1.2.80-BETA.11 (DIP_GG_FIXES 1.11.2387) - WRAKI, LOTNISKOWCE WYŁĄCZONE Z WALKI, DUŻE BITWY, WYNIKI BITEW KAMPANII - 2027-01-01
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmiana, jeszcze niesprawdzona: Wrak z zamkniętą cytadelą tonie teraz 3 minuty po zalaniu połowy dolnych przedziałów. Dotąd załoga opuszczała go dopiero po 10 minutach i to pozostaje najdłuższym czasem. Minuty liczą się w czasie bitwy, a zasada jest taka sama dla obu stron i wszystkich okrętów oprócz niszczycieli i torpedowców (patrz następna linia). Można to wyłączyć w F10 682, zakładka Ministry of Cunning Tactics.
+- Zmiana, sprawdzona w moich bitwach testowych tylko na niszczycielach: Niszczyciele i torpedowce toną teraz, gdy tylko ich struktura spadnie do 0 %. Dotąd mogły jeszcze do 10 minut utrzymywać się na wodzie, płynąć i strzelać. Dotyczy to tak samo okrętów gracza i przeciwnika. Dla większych okrętów zostaje dotychczasowa zasada. Należy to do F10 453, zakładka Ministry of Cunning Tactics.
+- Poprawka, jeszcze niesprawdzona: Okręt, który utrzymuje się na wodzie jako wrak albo tylko dzięki zapasowi pływalności, teraz naprawdę zwalnia: w ciągu około minuty czasu bitwy schodzi do prędkości, na jaką pozwalają jego uszkodzenia. Dotąd mógł jeszcze przez kilka minut płynąć bardzo szybko.
+- Zmiana, jeszcze niesprawdzona: Lotniskowiec, który nabrał tyle wody, że unosi się już tylko dzięki zapasowi pływalności, nie wypuszcza i nie przyjmuje samolotów. Jego samoloty będące w powietrzu, poza zwiadowczymi, wodują. Można to wyłączyć w F10 683, zakładka Ministry of Cunning Tactics.
+- Zmiana, jeszcze niesprawdzona: Lotniskowiec, który jest wrakiem albo z tego powodu nie może już latać, przestaje być pierwszym celem dział i torped. Okręty nadal mogą do niego strzelać.
+- Zmiana, sprawdzona tylko w moich bitwach testowych: Zacięcie na początku dużej bitwy jest krótsze, w moich bitwach testowych o około 1 sekundę. Dywizjony komputera zajmują teraz pozycje jeden po drugim, a nie wszystkie naraz. Można to wyłączyć w F10 684, zakładka Ministry of Cunning Tactics.
+- Zmiana, działa w moich bitwach testowych, zysk niezmierzony: W dużych bitwach okręty komputera powinny potrzebować mniej czasu procesora, gdy szukają najlepszej odległości do walki. Ich decyzje są takie same jak dotąd.
+- Zmiana, jeszcze niesprawdzona: Celowanie i lot pocisków powinny zajmować w bitwie mniej czasu procesora. Wyniki są takie same jak dotąd.
+- Poprawka, jeszcze niesprawdzona: Spacja nie rozpoczyna już bitwy za oknem Start Battle, dopóki to okno jest otwarte (F10 362).
+- Powinno pomóc, niepotwierdzone: Po niektórych bitwach kampanii wynik przepadał i bitwa się nie liczyła. Teraz powinien być zapisywany. W moim teście bitwa kampanii została zapisana do końca, ale nie mam potwierdzenia, że to usuwa ten błąd. Jeśli nadal się to zdarzy, proszę przysłać log: włącz Share logs (F10, zakładka Ministry of News) albo użyj Create problem report.
+- Poprawka, jeszcze niesprawdzona: Po wczytaniu kampanii z zapisaną bitwą zostaje zapis zużytej w niej amunicji. Pomijane są tylko wpisy okrętów, których już nie ma. Dotąd w takim przypadku przepadał cały zapis tej bitwy.
+- Poprawka, jeszcze niesprawdzona: Meldunki nie podają już lotniskowca jako straconego, gdy jest wyłączony z walki, ale nadal pływa. Teraz mówią, że nie może już wypuszczać samolotów.
+- Poprawka, jeszcze niesprawdzona: Informacja o DirectX 12 (F10 681) podaje teraz zakładkę tak, jak ją widać w grze: Ministry of Pretty Pictures.
+- F10 453 i F10 362 włączają się z tą wersją jednorazowo u wszystkich, bo obie funkcje się zmieniły. Jeśli były wyłączone, trzeba je wyłączyć ponownie.
+- Przewodnik: Wyjaśnia teraz, dlaczego daty badań zmieniają się wraz z priorytetami (#751).
+
+NA CO WARTO ZWRÓCIĆ UWAGĘ
+- Duża bitwa: czy komputer walczy inaczej albo zbyt dobrze, odkąd jego dywizjony zajmują pozycje jeden po drugim (F10 684).
+- Początek dużej bitwy: na jak długo gra jeszcze się zatrzymuje i ile jest potem klatek na sekundę.
+- Niszczyciel lub torpedowiec ze strukturą 0 %: czy od razu tonie. Większy wrak: czy zwalnia w ciągu około minuty.
+- Wrak, który utrzymuje się na wodzie: po jakim czasie tonie i czy nie dzieje się to zbyt wcześnie.
+- Mocno zalany lotniskowiec: czy przestaje wypuszczać samoloty i czy meldunki podają o nim prawdę.
+- Bitwa w kampanii: czy po niej pojawiają się straty, raport i wynik wojny. Jeśli nie, proszę przysłać log z tej gry.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
