@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
+<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.10. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
 <link rel="alternate" type="text/markdown" href="Changelog-EN.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog EN &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-EN">this page on GitHub</a> &middot; <a href="Changelog-EN.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.79 / beta 1.2.80-beta.9</p>
+stable 1.2.79.1 / beta 1.2.80-beta.10</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -380,7 +380,7 @@ stable 1.2.79 / beta 1.2.80-beta.9</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.10. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -17020,6 +17020,43 @@ PLEASE LOOK AT
 - The bow and the sides of a ship in a calm sea and in a storm: is there spray where no water is.
 - A battle in which the frame rate falls and recovers: do foam, wakes and mirror come back.
 - An attack by your own submarine: do you see the target, and is she gone when the boat is deep.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1770. IRON ADMIRAL 1.2.79.1 (DIP_GG_FIXES 1.11.2380) - STABLE FIX: DATA OF A CAMPAIGN, JOINED WARS - 2026-12-31
+--------------------------------------------------------------------------
+- Fixed (issue 547): The data that Iron Admiral keeps for a campaign are now matched to the save you load. This holds for the treasury, orders to task forces and their names, orders for ships built abroad and the slider for garrisons. Until now a campaign could start without them, or with older ones. Campaigns already saved with wrong or empty data are not repaired. The switches in F10 are not part of this, they hold for all campaigns as before.
+- Changed: Wars that a nation joined on the side of an ally, and in which it fought little, now end when the main war really ends, and no longer before it. If the main war goes on, they go on too, so they can last longer than before. If the main war ends more than three turns after the last agreed peace, a joined war can go on by itself until a new peace. This holds for all nations. No message in the game tells you which wars are waiting.
+- Changed: An order for a ship built in the yard of another nation is dropped when the ship is not found, without money back and without a message. Relations no longer fall because of it. When the yard scraps the ship, what was paid is returned and relations fall, as before. If you load a save before that turn ends, such an order can also be dropped without the money.
+- Fixed: Risings already put down in an occupied province are remembered after a load. The next one can therefore cost more, and so can the garrison. The same holds for the computer nations.
+- Known, as before: Each load can pay the share of the month from conquered provinces into the treasury, or into the industrial fund if that is switched on, once more, and shrink the economy of those provinces a little. This holds for all great powers.
+- Tried in one test: A campaign saved with 1.2.79 was loaded, played for one turn, saved and loaded again, and all sections of its data were kept. After saving and loading again, ships, crews, wars, options and the data of Iron Admiral that were compared were the same. Only the share from conquered provinces was paid once more. Two different campaigns in one session, and a peace with joined wars, have not been tried in the game.
+--------------------------------------------------------------------------
+1771. IRON ADMIRAL 1.2.80-BETA.10 (DIP_GG_FIXES 1.11.2382) - LARGE BATTLES, ORDERS IN LARGE FLEETS, CONQUERED PROVINCES, DIRECTX 12 AS AN EXPERIMENT - 2027-01-01
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, tried only in large test battles: In large battles the wakes of ships take less processor time. The choice of targets should take less too. The rules by which ships choose their targets and aim are the same as before.
+- Changed, tried only in large test battles: In battle the outline of the ship under the mouse pointer takes much less time to draw. Apart from small gaps that are now filled the picture looks the same.
+- Changed, not tried yet (#749): When your fleet is over the command limit (12, 16 or 24 ships, depending on the wireless and staff technologies of your nation), a late course should no longer come after a newer order of yours. The dispatch log tells you once in a battle that some divisions carry out a new course later. Divisions with ships beyond the limit still turn later than the others.
+- Changed, not tried yet: Battles with a submarine should need a little less time as long as no submarine can be in the picture.
+- Changed, not tried yet: Wakes and spray of ships outside the picture are worked out less often. When the camera comes back to them, they are drawn anew. At fast game speed, spray on the upper works and the look of funnel smoke follow less often too.
+- Fixed, not tried yet: The mirror of ships in the sea (F10 678) no longer gets coarser or switches itself off when it is not the mirror that is slow. When the frame rate is low, it is drawn at most in every second frame.
+- Fixed, not tried yet: In a rough sea the waves should no longer cut hard edges into the wakes of ships near the camera (F10 673).
+- Fixed, not tried yet: The income from conquered provinces is paid once a month, also after you load a save, and those provinces shrink only once for it. The first load of a save from an older version can still pay one month once more. This holds for all great powers.
+- Fixed, not tried yet (#750): Three hulls that came before their first secondary tower now have one: Dreadnought III (USA, Scandinavia), an early light cruiser (Spain) and a scout cruiser (Britain, the Netherlands, Greece). The small Dido tower and the New York cage mast are therefore available earlier, for the computer too.
+- Experimental, off by default: The game can draw with DirectX 12. You turn it on with F10 681, tab Ministry of Pretty Pictures (graphics), and it works from the next start on, when you start the game from Steam. In the main menu the game asks once whether to keep it. If the menu is not reached, or if nobody answers within 20 seconds, the game goes back to DirectX 11 by itself at the start after that.
+- Please do not expect more frames from DirectX 12: in my tests it was as fast as DirectX 11 at best, and often slower. I have tested it on one NVIDIA card only. I have not tested how Steam takes the second start: its overlay, the time played and the cloud saves. It is not available under Linux.
+- The way out if you see nothing with DirectX 12: put -force-d3d11 into the launch options of the game in Steam. The next start then uses DirectX 11.
+
+PLEASE LOOK AT
+- A large battle: your frame rate, and whether anything is missing when you turn the camera quickly.
+- The outline of the ship under the mouse pointer: it may look fuller than before at nets, rigging and masts. Please tell me if it is missing, lies on the wrong ship or stays on parts that are lost, best with a picture.
+- A fleet over the command limit: does any division still turn to an old course after a newer order.
+- The mirror in a large battle: does it stay.
+- Wakes in a storm near the camera: are they whole, and do they stay off the hulls.
+- A campaign with conquered provinces: the industrial fund before and after a load in the same month.
+- DirectX 12, if you try it: which graphics card you have, whether the game starts, and whether anything looks wrong. Please name DirectX 12 in your report.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 30 December 2026. Stable: 1.2.79, beta: 1.2.80-beta.9. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.10. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16635,6 +16635,43 @@ NA CO WARTO ZWRÓCIĆ UWAGĘ
 - Dziób i burty okrętu przy spokojnym morzu i w sztormie: czy widać rozbryzgi tam, gdzie nie ma wody.
 - Bitwa, w której liczba klatek spada, a potem rośnie: czy piana, ślady i odbicia wracają.
 - Atak twojego okrętu podwodnego: czy widać cel i czy znika, gdy okręt podwodny jest głęboko.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1770. IRON ADMIRAL 1.2.79.1 (DIP_GG_FIXES 1.11.2380) - POPRAWKA STABILNEJ: DANE KAMPANII, DOŁĄCZONE WOJNY - 2026-12-31
+--------------------------------------------------------------------------
+- Poprawka (zgłoszenie 547): Dane, które Iron Admiral przechowuje dla kampanii, są teraz dopasowywane do wczytanego zapisu. Dotyczy to skarbu, rozkazów dla zespołów i ich nazw, zamówień na okręty budowane za granicą i suwaka garnizonów. Dotąd kampania mogła zacząć się bez nich albo ze starszymi. Kampanie zapisane już ze złymi albo pustymi danymi nie zostaną naprawione. Nie dotyczy to przełączników w F10, które jak dotąd obowiązują we wszystkich kampaniach.
+- Zmiana: Wojny, do których państwo dołączyło po stronie sojusznika i w których mało walczyło, kończą się teraz, gdy naprawdę kończy się główna wojna, a nie wcześniej. Jeśli główna wojna trwa, one też trwają, więc mogą być dłuższe niż dotąd. Jeśli główna wojna skończy się później niż trzy tury po ostatnim uzgodnionym pokoju, dołączona wojna może trwać dalej sama, aż do nowego pokoju. Dotyczy to wszystkich państw. Gra nie pokazuje, które wojny czekają.
+- Zmiana: Zamówienie na okręt budowany w stoczni innego państwa przepada, gdy okrętu nie znaleziono, bez zwrotu pieniędzy i bez wiadomości. Relacje już przez to nie spadają. Gdy stocznia zezłomuje okręt, wpłacone pieniądze wracają, a relacje spadają, jak dotąd. Jeśli przed końcem tej tury wczytasz zapis, takie zamówienie także może przepaść bez zwrotu pieniędzy.
+- Poprawka: Powstania już stłumione w okupowanej prowincji są pamiętane po wczytaniu gry. Następne może więc kosztować więcej, podobnie jak garnizon. Tak samo jest u państw komputera.
+- Znane, jak dotąd: Każde wczytanie może jeszcze raz wypłacić miesięczny udział z podbitych prowincji, do skarbu albo do funduszu przemysłowego, jeśli jest włączony, i trochę zmniejszyć ich gospodarkę. Dotyczy to wszystkich mocarstw.
+- Sprawdzone w jednym teście: Kampania zapisana w wersji 1.2.79 została wczytana, rozegrana przez jedną turę, zapisana i wczytana ponownie, a wszystkie części jej danych zostały zachowane. Po zapisie i ponownym wczytaniu okręty, załogi, wojny, opcje i porównane dane Iron Admirala były takie same. Jeszcze raz wypłacono tylko udział z podbitych prowincji. Dwóch różnych kampanii w jednej sesji ani pokoju z dołączonymi wojnami nie sprawdzono w grze.
+--------------------------------------------------------------------------
+1771. IRON ADMIRAL 1.2.80-BETA.10 (DIP_GG_FIXES 1.11.2382) - DUŻE BITWY, ROZKAZY W DUŻEJ FLOCIE, PODBITE PROWINCJE, DIRECTX 12 NA PRÓBĘ - 2027-01-01
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmiana, sprawdzona tylko w dużych bitwach testowych: W dużych bitwach ślady okrętów na wodzie zajmują mniej czasu procesora. Wybór celów też powinien zajmować go mniej. Zasady, według których okręty wybierają cele i celują, są takie jak dotąd.
+- Zmiana, sprawdzona tylko w dużych bitwach testowych: W bitwie rysowanie obrysu okrętu pod kursorem myszy zajmuje dużo mniej czasu. Poza małymi lukami, które są teraz wypełnione, obraz wygląda tak samo.
+- Zmiana, jeszcze niesprawdzona (#749): Gdy twoja flota przekracza limit dowodzenia (12, 16 lub 24 okręty, zależnie od technologii łączności i sztabu twojego państwa), spóźniony kurs nie powinien już przychodzić po twoim nowszym rozkazie. Dziennik meldunków raz w bitwie informuje, że część dywizjonów wykonuje nowy kurs później. Dywizjony z okrętami ponad limit nadal skręcają później niż pozostałe.
+- Zmiana, jeszcze niesprawdzona: Bitwy z okrętem podwodnym powinny potrzebować trochę mniej czasu, dopóki żaden okręt podwodny nie może znaleźć się w obrazie.
+- Zmiana, jeszcze niesprawdzona: Ślady i rozbryzgi okrętów poza obrazem są liczone rzadziej. Gdy kamera do nich wraca, są rysowane od nowa. Przy szybkim czasie gry rzadziej odświeżają się też rozbryzgi na nadbudówkach i wygląd dymu z kominów.
+- Poprawka, jeszcze niesprawdzona: Odbicia okrętów w morzu (F10 678) nie stają się już mniej dokładne i nie wyłączają się same, gdy to nie one są wolne. Przy małej liczbie klatek są rysowane najwyżej w co drugiej klatce.
+- Poprawka, jeszcze niesprawdzona: Na wzburzonym morzu fale nie powinny już wycinać ostrych krawędzi w śladach okrętów blisko kamery (F10 673).
+- Poprawka, jeszcze niesprawdzona: Dochód z podbitych prowincji jest wypłacany raz w miesiącu, także po wczytaniu zapisu, i tylko raz zmniejsza ich gospodarkę. Pierwsze wczytanie zapisu ze starszej wersji może jeszcze raz wypłacić jeden miesiąc. Dotyczy to wszystkich mocarstw.
+- Poprawka, jeszcze niesprawdzona (#750): Trzy kadłuby, które pojawiały się przed swoją drugą nadbudówką (secondary tower), teraz ją mają: Dreadnought III (USA, Skandynawia), wczesny lekki krążownik (Hiszpania) i krążownik zwiadowczy (Wielka Brytania, Holandia, Grecja). Mała nadbudówka Dido i maszt kratowy New York są przez to dostępne wcześniej, także dla komputera.
+- Eksperyment, domyślnie wyłączony: Gra może rysować przez DirectX 12. Włącza się to w F10 681, zakładka Ministry of Pretty Pictures (grafika), i działa od następnego uruchomienia, gdy włączasz grę przez Steam. W menu głównym gra pyta raz, czy tak zostawić. Jeśli menu się nie pojawi albo nikt nie odpowie w ciągu 20 sekund, przy kolejnym uruchomieniu gra sama wraca do DirectX 11.
+- Proszę nie oczekiwać od DirectX 12 większej liczby klatek: w moich testach był najwyżej tak szybki jak DirectX 11, a często wolniejszy. Sprawdziłem go tylko na jednej karcie NVIDIA. Nie sprawdziłem, jak Steam znosi drugie uruchomienie: nakładki, czasu gry i zapisów w chmurze. Pod Linuksem jest niedostępny.
+- Wyjście awaryjne, gdy z DirectX 12 nic nie widać: wpisz -force-d3d11 w opcjach uruchamiania gry w Steam. Następne uruchomienie użyje DirectX 11.
+
+NA CO WARTO ZWRÓCIĆ UWAGĘ
+- Duża bitwa: liczba klatek na sekundę i to, czy czegoś brakuje, gdy szybko obracasz kamerę.
+- Obrys okrętu pod kursorem myszy: przy sieciach, olinowaniu i masztach może wyglądać pełniej niż dotąd. Proszę napisać, jeśli go brakuje, jeśli leży na niewłaściwym okręcie albo zostaje na utraconych częściach, najlepiej ze zrzutem ekranu.
+- Flota ponad limit dowodzenia: czy jakiś dywizjon nadal skręca na stary kurs po nowszym rozkazie.
+- Odbicia w dużej bitwie: czy zostają.
+- Ślady w sztormie blisko kamery: czy są całe i czy nie wchodzą na kadłuby.
+- Kampania z podbitymi prowincjami: fundusz przemysłowy przed wczytaniem i po nim w tym samym miesiącu.
+- DirectX 12, jeśli go wypróbujesz: jaką masz kartę graficzną, czy gra się uruchamia i czy coś wygląda źle. Proszę napisać w zgłoszeniu, że to DirectX 12.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
