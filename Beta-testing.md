@@ -2,7 +2,7 @@
 
 _Reference: Iron Admiral 1.2.80-beta.11 (DIP_GG_Fixes 1.11.2387) / stable 1.2.79, 25 December 2026._
 
-_Current beta: **1.2.80-beta.11** (1 January 2027). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
+_Current beta: **1.2.80-beta.12** (1 January 2027). Download: [GitHub releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) or the *Beta updates* switch in the F10 panel (the beta is not on Nexus)._
 
 Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` saved right after the problem; the log contains the mod's own battle summaries (hit rates, ballistics, hit types, damage by place, generator times), which is what I calibrate from.
 
@@ -1538,6 +1538,7 @@ Reports: the Nexus Posts tab or GitHub Issues. Attach `MelonLoader\Latest.log` s
 | 1.2.80-beta.9 | Mirror, spray and picture steps (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.80-beta.10 | Large battles, orders in large fleets, conquered provinces, directx 12 as an experiment (changelog: [EN](Changelog-EN)) | new - reports welcome |
 | 1.2.80-beta.11 | Wrecks, carriers out of action, large battles, results of campaign battles (changelog: [EN](Changelog-EN)) | new - reports welcome |
+| 1.2.80-beta.12 | Shorter loading, saved battles, results of campaign battles, a shorter log (changelog: [EN](Changelog-EN)) | new - reports welcome |
 
 ## Earlier betas, now in the stable line
 

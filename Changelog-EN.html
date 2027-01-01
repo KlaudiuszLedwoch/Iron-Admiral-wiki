@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.11. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
+<title>Changelog EN - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Mirror of CHANGELOGEN.txt from the repository, 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.12. The repository file is the source of truth."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral-wiki/Changelog-EN.html">
 <link rel="alternate" type="text/markdown" href="Changelog-EN.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
 .wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
 main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
@@ -9,7 +9,7 @@ img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
 <header><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral">Iron Admiral</a> / <a href="index.html">Wiki</a> / Changelog EN &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Changelog-EN">this page on GitHub</a> &middot; <a href="Changelog-EN.md">Markdown</a></header>
 <div class="wrap"><nav><p><strong>Iron Admiral</strong>
-stable 1.2.79.1 / beta 1.2.80-beta.11</p>
+stable 1.2.79.1 / beta 1.2.80-beta.12</p>
 <p><strong>Start</strong></p>
 <ul>
 <li>
@@ -381,7 +381,7 @@ stable 1.2.79.1 / beta 1.2.80-beta.11</p>
 <p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
 </nav><main><pre class="long"># Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.11. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.12. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -17088,6 +17088,26 @@ PLEASE LOOK AT
 - A wreck that stays afloat: how long does it take until she sinks, and does she go down too early for your taste.
 - A carrier that is badly flooded: does she stop flying, and do the dispatches say the right thing about her.
 - A campaign battle: do the losses, the report and the war score come after it. If not, please send the log of that game.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1773. IRON ADMIRAL 1.2.80-BETA.12 (DIP_GG_FIXES 1.11.2390) - SHORTER LOADING, SAVED BATTLES, RESULTS OF CAMPAIGN BATTLES, A SHORTER LOG - 2027-01-01
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, tried in my tests, the gain is not measured yet: The start of the game and the first moment of a battle should be shorter, because the mod no longer writes lists for my own research to the log. How much you gain depends on your computer. In the logs these lists took about 1 second on mine and a few tenths of a second for players.
+- Fixed, saving and loading tried in my tests, a damaged record not yet: A saved battle keeps every part of its ammunition record that can be read, down to single guns. Only what cannot be read is left out. If nothing in it can be read, the whole record of that battle is still dropped, and the ships keep the ammunition they have.
+- Should help, not proven: One more gap is closed through which the result of a campaign battle could get lost. The log now also tells when the record of a battle breaks. In my test a campaign battle was saved and booked to its end, but the fault did not appear there, so I cannot say that it is cured. I do not know yet why the record breaks. If a result is still lost, please send me that log: turn on Share logs (F10, tab Ministry of News) or use Create problem report.
+- Fixed, not tried yet: The window for moving ships no longer shows the picture of another ship for a submarine.
+- Fixed, not tried yet (#408): An order to a division whose last ship has struck her colours or sunk is left out. Until now it could cause an error in the log.
+- Changed, tried in my tests: The log repeats fewer lines in battle. Lines from tasks in the background should no longer get lost or broken.
+- Changed, not tried yet: Two diagnostics that only write to the log are switched off once for everybody: the build costs (F10 264, tab Ministry of Logs) and the test of the inner armour layers. You can turn them on again, and then they stay on.
+
+PLEASE LOOK AT
+- The start of the game and of a large battle: is it shorter than in beta 11, and is anything missing in the picture.
+- A campaign with a saved battle: does it load, and is the ammunition of the ships right.
+- A campaign battle: do the losses, the report and the war score come after it. If not, please send the log of that game.
+- The window for moving ships with submarines in it: does each row show the right ship, and no ship for a submarine.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

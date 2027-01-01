@@ -1,6 +1,6 @@
 # Changelog (polski)
 
-_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.11. The repository file is the source of truth._
+_Mirror of `CHANGELOG_PL.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.12. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16702,6 +16702,26 @@ NA CO WARTO ZWRÓCIĆ UWAGĘ
 - Wrak, który utrzymuje się na wodzie: po jakim czasie tonie i czy nie dzieje się to zbyt wcześnie.
 - Mocno zalany lotniskowiec: czy przestaje wypuszczać samoloty i czy meldunki podają o nim prawdę.
 - Bitwa w kampanii: czy po niej pojawiają się straty, raport i wynik wojny. Jeśli nie, proszę przysłać log z tej gry.
+
+To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1773. IRON ADMIRAL 1.2.80-BETA.12 (DIP_GG_FIXES 1.11.2390) - KRÓTSZE WCZYTYWANIE, ZAPISANE BITWY, WYNIKI BITEW KAMPANII, KRÓTSZY LOG - 2027-01-01
+--------------------------------------------------------------------------
+
+ZMIANY
+- Zmiana, sprawdzona w moich testach, zysk jeszcze niezmierzony: Uruchamianie gry i pierwsza chwila bitwy powinny trwać krócej, bo mod nie zapisuje już w logu list do moich własnych badań. Zysk zależy od komputera. W logach te listy zajmowały około 1 sekundy u mnie i kilka dziesiątych sekundy u graczy.
+- Poprawka, zapis i wczytanie sprawdzone w moich testach, uszkodzony zapis amunicji jeszcze nie: Zapisana bitwa zachowuje każdą część zapisu amunicji, którą da się odczytać, nawet pojedyncze działa. Pomijane jest tylko to, czego odczytać się nie da. Jeśli nie da się odczytać niczego, nadal przepada cały zapis amunicji tej bitwy, a okręty zachowują amunicję, którą mają.
+- Powinno pomóc, niepotwierdzone: Zamknięta jest kolejna luka, przez którą mógł przepaść wynik bitwy kampanii. Log podaje teraz także, kiedy zapis bitwy się psuje. W moim teście bitwa kampanii została zapisana i rozliczona do końca, ale błąd się tam nie pojawił, więc nie wiem, czy jest usunięty. Nie wiem jeszcze, dlaczego zapis się psuje. Jeśli wynik nadal przepadnie, proszę przysłać ten log: włącz Share logs (F10, zakładka Ministry of News) albo użyj Create problem report.
+- Poprawka, jeszcze niesprawdzona: Okno przenoszenia okrętów nie pokazuje już przy okręcie podwodnym obrazka innego okrętu.
+- Poprawka, jeszcze niesprawdzona (#408): Rozkaz dla dywizjonu, którego ostatni okręt poddał się albo zatonął, jest pomijany. Dotąd mógł powodować błąd w logu.
+- Zmiana, sprawdzona w moich testach: W bitwie log powtarza mniej linii. Linie z zadań w tle nie powinny już ginąć ani się psuć.
+- Zmiana, jeszcze niesprawdzona: Dwie diagnostyki, które tylko piszą do logu, są raz wyłączane u wszystkich: koszty budowy (F10 264, zakładka Ministry of Logs) i test wewnętrznych warstw pancerza. Można je włączyć ponownie i wtedy pozostaną włączone.
+
+NA CO WARTO ZWRÓCIĆ UWAGĘ
+- Uruchamianie gry i początek dużej bitwy: czy trwa krócej niż w becie 11 i czy niczego nie brakuje w obrazie.
+- Kampania z zapisaną bitwą: czy się wczytuje i czy amunicja okrętów się zgadza.
+- Bitwa w kampanii: czy po niej pojawiają się straty, raport i wynik wojny. Jeśli nie, proszę przysłać log z tej gry.
+- Okno przenoszenia okrętów z okrętami podwodnymi: czy każdy wiersz pokazuje właściwy okręt, a przy okręcie podwodnym żadnego.
 
 To wersja beta: zgłoszenia błędów proszę przysyłać z logiem (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------

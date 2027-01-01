@@ -1,6 +1,6 @@
 # Changelog (English)
 
-_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.11. The repository file is the source of truth._
+_Mirror of `CHANGELOG_EN.txt` from the [repository](https://github.com/KlaudiuszLedwoch/Iron-Admiral), 1 January 2027. Stable: 1.2.79.1, beta: 1.2.80-beta.12. The repository file is the source of truth._
 
 ```text
 ==========================================================================
@@ -16707,6 +16707,26 @@ PLEASE LOOK AT
 - A wreck that stays afloat: how long does it take until she sinks, and does she go down too early for your taste.
 - A carrier that is badly flooded: does she stop flying, and do the dispatches say the right thing about her.
 - A campaign battle: do the losses, the report and the war score come after it. If not, please send the log of that game.
+
+A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
+--------------------------------------------------------------------------
+1773. IRON ADMIRAL 1.2.80-BETA.12 (DIP_GG_FIXES 1.11.2390) - SHORTER LOADING, SAVED BATTLES, RESULTS OF CAMPAIGN BATTLES, A SHORTER LOG - 2027-01-01
+--------------------------------------------------------------------------
+
+CHANGES
+- Changed, tried in my tests, the gain is not measured yet: The start of the game and the first moment of a battle should be shorter, because the mod no longer writes lists for my own research to the log. How much you gain depends on your computer. In the logs these lists took about 1 second on mine and a few tenths of a second for players.
+- Fixed, saving and loading tried in my tests, a damaged record not yet: A saved battle keeps every part of its ammunition record that can be read, down to single guns. Only what cannot be read is left out. If nothing in it can be read, the whole record of that battle is still dropped, and the ships keep the ammunition they have.
+- Should help, not proven: One more gap is closed through which the result of a campaign battle could get lost. The log now also tells when the record of a battle breaks. In my test a campaign battle was saved and booked to its end, but the fault did not appear there, so I cannot say that it is cured. I do not know yet why the record breaks. If a result is still lost, please send me that log: turn on Share logs (F10, tab Ministry of News) or use Create problem report.
+- Fixed, not tried yet: The window for moving ships no longer shows the picture of another ship for a submarine.
+- Fixed, not tried yet (#408): An order to a division whose last ship has struck her colours or sunk is left out. Until now it could cause an error in the log.
+- Changed, tried in my tests: The log repeats fewer lines in battle. Lines from tasks in the background should no longer get lost or broken.
+- Changed, not tried yet: Two diagnostics that only write to the log are switched off once for everybody: the build costs (F10 264, tab Ministry of Logs) and the test of the inner armour layers. You can turn them on again, and then they stay on.
+
+PLEASE LOOK AT
+- The start of the game and of a large battle: is it shorter than in beta 11, and is anything missing in the picture.
+- A campaign with a saved battle: does it load, and is the ammunition of the ships right.
+- A campaign battle: do the losses, the report and the war score come after it. If not, please send the log of that game.
+- The window for moving ships with submarines in it: does each row show the right ship, and no ship for a submarine.
 
 A beta: please report anything odd, with the log (F10, Ministry of Spanners, Create problem report).
 --------------------------------------------------------------------------
